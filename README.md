@@ -1,0 +1,19 @@
+# Imperial Chronologer — Warhammer 40,000 Canon Lore Timeline
+
+An offline-ready, grimdark interactive chronological timeline of canon **Warhammer 40,000** lore creations across all mediums (Codices, Novels, Novellas, Short Stories including unpacked compilation entries, Audio Dramas, Comics / Graphic Novels, Animated Series, Animated Episodes, Animated Shorts, Movies, and Video Games) spanning **c. 60,000,000 BCE (The War in Heaven)** through **Era Indomitus (M42)**.
+
+**Live Site (GitHub Pages):** https://boyko-karadzhov.github.io/imperial-chronologer/
+
+## Features
+- **Chronological Ordering**: Works are positioned by in-universe date rather than publication date (from the War in Heaven and Great Crusade through the Horus Heresy, Siege of Terra, Scouring, Inquisition, Sabbat Worlds, Fall of Cadia, and Era Indomitus).
+- **Series Hover Highlighting**: Hovering or focusing on any node highlights every other entry in the same series with glowing Bézier connector arcs along the timeline spine and full-span minimap beacons.
+- **Unpacked Compilations**: Independent stories from anthologies (*Tales of Heresy*, *Age of Darkness*, *Shadows of Treachery*, *Mark of Calth*, *Era of Ruin*, *The Magos*, *Let the Galaxy Burn*, *Hammer and Bolter*, *The Tithes*, *Secret Level*) receive their own chronological timeline nodes while preserving their parent compilation metadata.
+- **100% Local Offline Support**: Open `index.html` directly via `file://` without a local web server, or edit `wh40k-lore.json` and load it directly in the UI via **Load JSON**.
+
+## Updating the Archive
+1. Edit `wh40k-lore.json` (or `scripts/build-data.mjs` and run `node scripts/build-data.mjs`).
+2. Sync the offline `file://` mirror locally with:
+   ```bash
+   node scripts/sync-data.mjs
+   ```
+3. Push to `main` — GitHub Actions automatically validates/syncs the data and deploys the static site to GitHub Pages.

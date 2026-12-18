@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Imperial Chronologer — Warhammer 40,000 Canon Lore Timeline</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to timeline content</a>
+
+  <header class="imperial-header">
+    <div class="header-frame">
+      <div class="brand-block">
+        <svg class="aquila-crest" aria-hidden="true" viewBox="0 0 120 56" width="84" height="39">
+          <!-- Stylized Imperial Double-Headed Aquila & Cogitator Halo -->
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M60 8 L67 16 L60 22 L53 16 Z" fill="currentColor" fill-opacity="0.25"/>
+            <path d="M52 18 L43 13 L48 21 L38 22 L49 27"/>
+            <path d="M68 18 L77 13 L72 21 L82 22 L71 27"/>
+            <!-- Left Wing Feathers -->
+            <path d="M50 22 L10 10 L16 20 L6 23 L19 29 L12 36 L28 36 L24 43 L48 34 Z" fill="currentColor" fill-opacity="0.14"/>
+            <!-- Right Wing Feathers -->
+            <path d="M70 22 L110 10 L104 20 L114 23 L101 29 L108 36 L92 36 L96 43 L72 34 Z" fill="currentColor" fill-opacity="0.14"/>
+            <!-- Central Shield / Inquisition I -->
+            <path d="M54 24 L66 24 L64 46 L60 51 L56 46 Z" fill="#8b1e24" stroke="currentColor"/>
+            <line x1="60" y1="28" x2="60" y2="44" stroke="#e6c36a" stroke-width="2.2"/>
+            <line x1="56" y1="31" x2="64" y2="31" stroke="#e6c36a" stroke-width="1.6"/>
+            <line x1="56" y1="41" x2="64" y2="41" stroke="#e6c36a" stroke-width="1.6"/>
+          </g>
+        </svg>
+        <div class="brand-titles">
+          <p class="cogitator-tag">ORDO CHRONOS // ADEPTUS ADMINISTRATUM ARCHIVE</p>
+          <h1>Imperial Chronologer</h1>
+          <p class="brand-subtitle">Canon Warhammer 40,000 Lore Timeline Across All Mediums (c. 60M BCE – M42)</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="archive-stats" aria-label="Archive statistics">
+          <div class="stat-pill">
+            <span class="stat-value" id="stat-visible">0</span>
+            <span class="stat-label">Chronicles</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-value" id="stat-series">0</span>
+            <span class="stat-label">Series</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-value" id="stat-mediums">0</span>
+            <span class="stat-label">Mediums</span>
+          </div>
+        </div>
+
+        <div class="utility-controls">
+          <label class="btn btn-secondary file-upload-btn" for="json-file-input">
+            <svg aria-hidden="true" viewBox="0 0 20 20" width="15" height="15">
+              <path fill="currentColor" d="M10 2l4.5 4.5-1.4 1.4L11 5.8V13H9V5.8L6.9 7.9 5.5 6.5 10 2zm-6 12h12v3H4v-3z"/>
+            </svg>
+            <span>Load JSON</span>
+          </label>
+          <input id="json-file-input" type="file" accept=".json,application/json" class="visually-hidden">
+          <span class="status-beacon" id="archive-source-status" title="Data loaded locally without network requests">
+            <span class="beacon-dot" aria-hidden="true"></span>
+            <span id="archive-source-label">LOCAL COGITATOR</span>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Era Quick-Jump Bar -->
+    <nav class="era-nav" aria-label="Jump to Imperial era">
+      <span class="era-nav-label">ERA JUMP:</span>
+      <ul class="era-chip-list" id="era-jump-list" role="list"></ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Filter & View Control Deck -->
+    <section class="control-deck" aria-label="Archive filters and controls">
+      <div class="control-row">
+        <div class="field-group field-search">
+          <label for="search-input">Search Archive</label>
+          <div class="search-wrap">
+            <input id="search-input" type="search" placeholder="Title, author, series, compilation, faction…" autocomplete="off">
+            <button type="button" id="clear-search-btn" class="icon-clear-btn" aria-label="Clear search" hidden>&times;</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="era-filter">Era</label>
+          <select id="era-filter">
+            <option value="all">All Imperial Eras</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="series-filter">Series</label>
+          <select id="series-filter">
+            <option value="all">All Series &amp; Standalones</option>
+            <option value="__series_only__">Only Multi-Entry Series</option>
+            <option value="__standalone__">Standalones Only</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="compilation-filter">Compilation / Anthology</label>
+          <select id="compilation-filter">
+            <option value="all">All Sources</option>
+            <option value="__compiled_only__">Unpacked Anthology Stories Only</option>
+          </select>
+        </div>
+
+        <div class="field-group field-actions">
+          <span class="field-spacer-label" aria-hidden="true">View Mode</span>
+          <div class="segmented-control" role="group" aria-label="Display mode">
+            <button type="button" id="view-timeline-btn" class="seg-btn is-active" aria-pressed="true">Chrono Track</button>
+            <button type="button" id="view-ledger-btn" class="seg-btn" aria-pressed="false">Era Ledger</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="control-row control-row-secondary">
+        <div class="medium-filter-bar" role="group" aria-label="Filter by medium">
+          <span class="filter-bar-title">MEDIUMS:</span>
+          <div class="medium-chips" id="medium-chips"></div>
+        </div>
+
+        <div class="timeline-toolbar" id="timeline-toolbar">
+          <div class="zoom-control">
+            <label for="zoom-select">Density</label>
+            <select id="zoom-select">
+              <option value="compact">Compact</option>
+              <option value="standard" selected>Standard</option>
+              <option value="expanded">Expanded</option>
+            </select>
+          </div>
+          <button type="button" id="unpin-series-btn" class="btn btn-crimson" hidden>
+            Clear Pinned Series
+          </button>
+          <button type="button" id="reset-filters-btn" class="btn btn-ghost">
+            Reset All
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Series / Hover Telemetry Ribbon -->
+    <section class="telemetry-ribbon" aria-label="Hovered chronicle readout">
+      <div class="telemetry-left">
+        <span class="telemetry-badge" id="telemetry-mode">AWAITING SELECTION</span>
+        <div class="telemetry-main">
+          <strong id="telemetry-title">Hover or focus any node on the timeline to highlight its entire series chronologically</strong>
+          <span id="telemetry-meta">Click any point to open its full Administratum dossier, or drag the track to traverse 11,000 years of war.</span>
+        </div>
+      </div>
+      <div class="telemetry-right" id="telemetry-series-box" hidden>
+        <span class="series-pill" id="telemetry-series-name"></span>
+        <span class="series-count-tag" id="telemetry-series-count"></span>
+      </div>
+    </section>
+
+    <!-- Polite screen reader status announcer -->
+    <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- PRIMARY VIEW: HORIZONTAL CHRONOLOGICAL TIMELINE -->
+    <section id="timeline-view" class="timeline-shell" aria-label="Chronological timeline visualization">
+      <div class="timeline-viewport" id="timeline-viewport" tabindex="0" aria-label="Scrollable Warhammer 40,000 timeline. Drag horizontally or use arrow keys to pan.">
+        <div class="timeline-stage" id="timeline-stage">
+          <div class="era-bands-layer" id="era-bands-layer" aria-hidden="true"></div>
+          <svg class="series-arcs-layer" id="series-arcs-layer" aria-hidden="true"></svg>
+          <div class="chronos-spine" aria-hidden="true"></div>
+          <ol class="timeline-nodes-layer" id="timeline-nodes-layer" role="list"></ol>
+        </div>
+      </div>
+
+      <!-- Full-Timeline Interactive Minimap & Scrubber -->
+      <div class="minimap-deck" aria-label="Timeline overview minimap">
+        <div class="minimap-header">
+          <span class="minimap-label">GALACTIC CHRONOLOGY OVERVIEW (60M BCE → M42)</span>
+          <span class="minimap-hint">Click or drag minimap to scrub • Highlighted pins show full series span</span>
+        </div>
+        <div class="minimap-track" id="minimap-track">
+          <div class="minimap-eras" id="minimap-eras" aria-hidden="true"></div>
+          <div class="minimap-dots" id="minimap-dots" aria-hidden="true"></div>
+          <div class="minimap-viewport-box" id="minimap-viewport-box" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECONDARY VIEW: ACCESSIBLE ERA LEDGER -->
+    <section id="ledger-view" class="ledger-shell" aria-label="Chronological era ledger" hidden>
+      <div id="ledger-container" class="ledger-container"></div>
+    </section>
+
+    <!-- Empty State -->
+    <section id="empty-state" class="empty-state" hidden>
+      <h2>No Records Found in the Imperial Archives</h2>
+      <p>The Inquisition has either redacted these chronicles, or your current filter parameters match zero entries.</p>
+      <button type="button" id="empty-reset-btn" class="btn btn-gold">Restore All Archives</button>
+    </section>
+  </main>
+
+  <footer class="imperial-footer">
+    <p>
+      <strong>IMPERIAL CHRONOLOGER</strong> — Local Offline Archive • Dates follow the Imperial Dating System (<code>YYY.M##</code>); many 40k dates are deliberately approximate per Ordo Chronos canon.
+    </p>
+    <p class="footer-note">
+      Unpacked compilation stories receive independent chronological nodes while preserving their parent anthology reference.
+    </p>
+  </footer>
+
+  <!-- NATIVE MODAL DIALOG FOR FULL CHRONICLE DOSSIER -->
+  <dialog id="entry-dialog" class="dossier-dialog" closedby="any" aria-labelledby="dossier-title">
+    <div class="dossier-chrome">
+      <header class="dossier-header">
+        <div class="dossier-header-meta">
+          <span class="dossier-era-tag" id="dossier-era"></span>
+          <span class="dossier-medium-tag" id="dossier-medium"></span>
+        </div>
+        <button type="button" class="dossier-close-btn" id="dossier-close-top" aria-label="Close dossier">&times;</button>
+      </header>
+
+      <div class="dossier-body">
+        <div class="dossier-title-row">
+          <div>
+            <h1 id="dossier-title">Chronicle Title</h1>
+            <p class="dossier-series-subtitle" id="dossier-series-subtitle"></p>
+          </div>
+          <div class="purity-seal" aria-hidden="true">
+            <div class="wax-disc">
+              <span class="wax-glyph">I</span>
+            </div>
+            <div class="seal-ribbon"></div>
+          </div>
+        </div>
+
+        <dl class="dossier-facts" id="dossier-facts"></dl>
+
+        <div class="dossier-compilation-banner" id="dossier-compilation-banner" hidden></div>
+
+        <section class="dossier-section">
+          <h2>Archival Summary</h2>
+          <p id="dossier-summary" class="dossier-summary"></p>
+          <p id="dossier-time-notes" class="dossier-time-notes"></p>
+        </section>
+
+        <section class="dossier-section" id="dossier-factions-section">
+          <h2>Involved Factions</h2>
+          <ul class="faction-list" id="dossier-factions" role="list"></ul>
+        </section>
+
+        <section class="dossier-section" id="dossier-series-section" hidden>
+          <div class="dossier-section-head">
+            <h2 id="dossier-series-heading">Chronological Series Sequence</h2>
+            <button type="button" id="dossier-pin-series-btn" class="btn btn-gold btn-sm">Pin Series on Timeline</button>
+          </div>
+          <ol class="series-thread-list" id="dossier-series-list" role="list"></ol>
+        </section>
+      </div>
+
+      <footer class="dossier-footer">
+        <button type="button" id="dossier-locate-btn" class="btn btn-secondary">Locate on Timeline</button>
+        <form method="dialog">
+          <button type="submit" value="close" class="btn btn-gold" autofocus>Close Dossier</button>
+        </form>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- Floating Hover Tooltip Card (Non-blocking, follows hovered node on timeline) -->
+  <div id="hover-card" class="hover-card" role="status" aria-hidden="true" hidden>
+    <div class="hover-card-top">
+      <span class="hover-date" id="hc-date"></span>
+      <span class="hover-medium" id="hc-medium"></span>
+    </div>
+    <div class="hover-title" id="hc-title"></div>
+    <div class="hover-author" id="hc-author"></div>
+    <div class="hover-series" id="hc-series"></div>
+    <div class="hover-compilation" id="hc-compilation"></div>
+    <div class="hover-release" id="hc-release"></div>
+  </div>
+
+  <!-- Local offline dataset mirror (eliminates file:// fetch CORS issues) -->
+  <script src="wh40k-lore-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
