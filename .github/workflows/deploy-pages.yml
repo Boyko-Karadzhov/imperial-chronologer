@@ -33,7 +33,7 @@ jobs:
       - name: Stage static site bundle
         run: |
           mkdir -p _site
-          cp index.html styles.css app.js wh40k-lore.json wh40k-lore-data.js _site/
+          cp index.html styles.css app.js favicon.svg wh40k-lore.json wh40k-lore-data.js _site/
           touch _site/.nojekyll
 
       - name: Setup GitHub Pages
