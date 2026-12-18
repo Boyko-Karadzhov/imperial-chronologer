@@ -17,3 +17,9 @@ An offline-ready, grimdark interactive chronological timeline of canon **Warhamm
    node scripts/sync-data.mjs
    ```
 3. Push to `main` — GitHub Actions automatically validates/syncs the data and deploys the static site to GitHub Pages.
+
+## Disclaimer & Copyright Notice
+This repository and website are an **unofficial, non-commercial fan project** created strictly for informational and bibliographic reference. It is not affiliated with, endorsed by, sponsored by, or associated with **Games Workshop Group PLC**, **Black Library**, or any of their licensors or partners.
+
+*Warhammer*, *Warhammer 40,000*, *40K*, *The Horus Heresy*, *Black Library*, *Citadel*, *Dawn of War*, *Space Marine*, and all associated logos, titles, characters, factions, and marks are either ®, TM, and/or © Games Workshop Limited, variably registered around the world, or the property of their respective copyright holders. No copyrighted prose, artwork, or full-text content is reproduced here.
+

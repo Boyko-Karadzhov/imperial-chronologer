@@ -1411,19 +1411,50 @@ input[type="search"]:hover {
   margin-top: auto;
   border-top: 1px solid var(--brass-border);
   background: #100d0b;
-  padding: 0.85rem 1.4rem;
+  padding: 1rem 1.4rem 1.2rem;
   text-align: center;
   font-size: 0.76rem;
   color: var(--text-muted);
 }
 
+.footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
 .imperial-footer p {
-  margin: 0.2rem 0;
+  margin: 0;
+}
+
+.imperial-footer a {
+  color: var(--gold-imperial);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.imperial-footer a:hover {
+  color: var(--gold-bright);
 }
 
 .imperial-footer code {
   font-family: var(--font-mono);
   color: var(--gold-imperial);
+}
+
+.footer-disclaimer {
+  margin-top: 0.35rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(201, 162, 75, 0.16);
+  font-size: 0.7rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.footer-disclaimer strong {
+  color: var(--text-secondary);
 }
 
 /* ==========================================================================

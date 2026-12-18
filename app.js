@@ -1418,8 +1418,9 @@
     setupTimelinePanAndMinimap();
     setupDialogFallbacks();
 
+    const isLocalFile = window.location.protocol === 'file:';
     if (window.WH40K_LORE_DATA && Array.isArray(window.WH40K_LORE_DATA.entries)) {
-      loadDataset(window.WH40K_LORE_DATA, 'LOCAL COGITATOR');
+      loadDataset(window.WH40K_LORE_DATA, isLocalFile ? 'LOCAL COGITATOR' : 'COGITATOR ONLINE');
       return;
     }
 
