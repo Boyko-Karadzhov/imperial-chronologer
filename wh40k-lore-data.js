@@ -8,7 +8,7 @@ window.WH40K_LORE_DATA = {
   "stats": {
     "totalEntries": 289,
     "totalEras": 12,
-    "totalSeries": 41,
+    "totalSeries": 45,
     "totalCompilations": 10,
     "mediums": [
       "Animated Episode",
@@ -200,8 +200,8 @@ window.WH40K_LORE_DATA = {
     {
       "id": "the-magos-anthology",
       "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
       "seriesOrder": 4,
       "editors": [
         "Dan Abnett"
@@ -249,8 +249,8 @@ window.WH40K_LORE_DATA = {
     {
       "id": "secret-level-s1",
       "title": "Secret Level (Season 1)",
-      "seriesId": "space-marine-game",
-      "series": "Space Marine (Titus Saga)",
+      "seriesId": null,
+      "series": null,
       "seriesOrder": null,
       "editors": [
         "Tim Miller",
@@ -331,13 +331,31 @@ window.WH40K_LORE_DATA = {
       "id": "gothic-war",
       "name": "Gothic War",
       "category": "Imperial Navy",
-      "description": "The 12th Black Crusade fought across the void of the Gothic Sector."
+      "description": "Gordon Rennie’s two-novel Imperial Navy saga set during the 12th Black Crusade in the Gothic Sector."
     },
     {
-      "id": "inquisition-eisenhorn",
-      "name": "Inquisition: Eisenhorn / Ravenor / Bequin",
+      "id": "battlefleet-gothic-armada",
+      "name": "Battlefleet Gothic: Armada",
+      "category": "Video Game Saga",
+      "description": "Tindalos Interactive’s void-warfare strategy games following Admiral Spire from the 12th Black Crusade to the Fall of Cadia."
+    },
+    {
+      "id": "eisenhorn",
+      "name": "Eisenhorn",
       "category": "Inquisition",
-      "description": "Dan Abnett’s interconnected Inquisition saga following Gregor Eisenhorn, Gideon Ravenor, and Alizebeth Bequin."
+      "description": "Dan Abnett’s flagship Inquisition series chronicling Inquisitor Gregor Eisenhorn’s centuries-long descent from puritan to radical."
+    },
+    {
+      "id": "ravenor",
+      "name": "Ravenor",
+      "category": "Inquisition",
+      "description": "Dan Abnett’s trilogy following Eisenhorn’s former protégé, psyker-Inquisitor Gideon Ravenor, and his retinue."
+    },
+    {
+      "id": "bequin",
+      "name": "Bequin",
+      "category": "Inquisition",
+      "description": "Dan Abnett’s trilogy starring psychic blank Beta Bequin in Queen Mab, uniting the Eisenhorn and Ravenor arcs."
     },
     {
       "id": "macharian-crusade",
@@ -353,9 +371,15 @@ window.WH40K_LORE_DATA = {
     },
     {
       "id": "gaunts-ghosts",
-      "name": "Gaunt's Ghosts & Sabbat Worlds",
+      "name": "Gaunt's Ghosts",
       "category": "Astra Militarum",
-      "description": "Commissar Ibram Gaunt and the Tanith First-and-Only in the Sabbat Worlds Crusade, plus spin-off aviation & Titan wars."
+      "description": "Commissar Ibram Gaunt and the Tanith First-and-Only throughout the Sabbat Worlds Crusade."
+    },
+    {
+      "id": "double-eagle",
+      "name": "Double Eagle (Phantine Air Corps)",
+      "category": "Imperial Navy",
+      "description": "Dan Abnett’s fighter-ace Sabbat Worlds aviation novels following the Phantine XX Fighter Corps and Bree Jagdea."
     },
     {
       "id": "ciaphas-cain",
@@ -419,9 +443,9 @@ window.WH40K_LORE_DATA = {
     },
     {
       "id": "space-marine-game",
-      "name": "Space Marine (Titus Saga)",
-      "category": "Video Game & Animation",
-      "description": "Demetrian Titus of the Ultramarines across Graia, the Fourth Tyrannic War, and Secret Level."
+      "name": "Warhammer 40,000: Space Marine",
+      "category": "Video Game Saga",
+      "description": "Relic and Saber Interactive’s action games following Ultramarine Demetrian Titus across Forge World Graia and the Fourth Tyrannic War."
     },
     {
       "id": "vaults-of-terra",
@@ -839,9 +863,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "valdor-birth-of-the-imperium",
       "title": "Valdor: Birth of the Imperium",
-      "seriesId": "horus-heresy-primarchs",
-      "series": "Horus Heresy: The Primarchs",
-      "seriesOrder": 13,
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
       "authors": [
         "Chris Wraight"
       ],
@@ -855,7 +879,7 @@ window.WH40K_LORE_DATA = {
         "year": 798,
         "sortYear": 29798.1,
         "isApproximate": true,
-        "notes": "Set on Terra just as the Thunder Warriors are purged and the first Legiones Astartes deploy."
+        "notes": "Published in The Horus Heresy: Characters imprint (separate from The Primarchs series); set on Terra as the Thunder Warriors are purged."
       },
       "factions": [
         "Adeptus Custodes",
@@ -1889,9 +1913,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "macragges-honour",
       "title": "Macragge's Honour",
-      "seriesId": "horus-heresy",
-      "series": "The Horus Heresy",
-      "seriesOrder": 25.5,
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
       "authors": [
         "Dan Abnett",
         "Neil Roberts"
@@ -1906,7 +1930,7 @@ window.WH40K_LORE_DATA = {
         "year": 7,
         "sortYear": 30007.15,
         "isApproximate": false,
-        "notes": "Immediate void-war sequel to Know No Fear."
+        "notes": "Standalone Horus Heresy graphic novel (outside the numbered 54-book series) serving as an immediate void-war sequel to Know No Fear."
       },
       "factions": [
         "Ultramarines",
@@ -3670,9 +3694,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "battlefleet-gothic-armada",
       "title": "Battlefleet Gothic: Armada",
-      "seriesId": "gothic-war",
-      "series": "Gothic War",
-      "seriesOrder": 1.5,
+      "seriesId": "battlefleet-gothic-armada",
+      "series": "Battlefleet Gothic: Armada",
+      "seriesOrder": 1,
       "authors": [
         "Tindalos Interactive"
       ],
@@ -3727,8 +3751,8 @@ window.WH40K_LORE_DATA = {
     {
       "id": "regia-occulta",
       "title": "Regia Occulta",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
       "seriesOrder": 0.5,
       "authors": [
         "Dan Abnett"
@@ -3757,8 +3781,8 @@ window.WH40K_LORE_DATA = {
     {
       "id": "eisenhorn-xenos",
       "title": "Xenos",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
       "seriesOrder": 1,
       "authors": [
         "Dan Abnett"
@@ -3785,8 +3809,8 @@ window.WH40K_LORE_DATA = {
     {
       "id": "missing-in-action",
       "title": "Missing in Action",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
       "seriesOrder": 1.5,
       "authors": [
         "Dan Abnett"
@@ -3816,8 +3840,8 @@ window.WH40K_LORE_DATA = {
     {
       "id": "eisenhorn-malleus",
       "title": "Malleus",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
       "seriesOrder": 2,
       "authors": [
         "Dan Abnett"
@@ -3844,8 +3868,8 @@ window.WH40K_LORE_DATA = {
     {
       "id": "backcloth-for-a-crown-additional",
       "title": "Backcloth for a Crown Additional",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
       "seriesOrder": 2.5,
       "authors": [
         "Dan Abnett"
@@ -3874,8 +3898,8 @@ window.WH40K_LORE_DATA = {
     {
       "id": "strange-demise-of-titus-endor",
       "title": "The Strange Demise of Titus Endor",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
       "seriesOrder": 2.8,
       "authors": [
         "Dan Abnett"
@@ -3904,8 +3928,8 @@ window.WH40K_LORE_DATA = {
     {
       "id": "eisenhorn-hereticus",
       "title": "Hereticus",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
       "seriesOrder": 3,
       "authors": [
         "Dan Abnett"
@@ -4014,9 +4038,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "thorn-wishes-talon",
       "title": "Thorn Wishes Talon",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
-      "seriesOrder": 3.5,
+      "seriesId": "ravenor",
+      "series": "Ravenor",
+      "seriesOrder": 0.5,
       "authors": [
         "Dan Abnett"
       ],
@@ -4044,9 +4068,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "ravenor",
       "title": "Ravenor",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
-      "seriesOrder": 4,
+      "seriesId": "ravenor",
+      "series": "Ravenor",
+      "seriesOrder": 1,
       "authors": [
         "Dan Abnett"
       ],
@@ -4071,9 +4095,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "playing-patience",
       "title": "Playing Patience",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
-      "seriesOrder": 4.5,
+      "seriesId": "ravenor",
+      "series": "Ravenor",
+      "seriesOrder": 1.5,
       "authors": [
         "Dan Abnett"
       ],
@@ -4101,9 +4125,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "ravenor-returned",
       "title": "Ravenor Returned",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
-      "seriesOrder": 5,
+      "seriesId": "ravenor",
+      "series": "Ravenor",
+      "seriesOrder": 2,
       "authors": [
         "Dan Abnett"
       ],
@@ -4128,9 +4152,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "ravenor-rogue",
       "title": "Ravenor Rogue",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
-      "seriesOrder": 6,
+      "seriesId": "ravenor",
+      "series": "Ravenor",
+      "seriesOrder": 3,
       "authors": [
         "Dan Abnett"
       ],
@@ -4185,9 +4209,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "master-imus-transgression",
       "title": "Master Imus's Transgression",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
-      "seriesOrder": 6.5,
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
+      "seriesOrder": 3.5,
       "authors": [
         "Dan Abnett"
       ],
@@ -4215,9 +4239,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "the-magos",
       "title": "The Magos",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
-      "seriesOrder": 7,
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
+      "seriesOrder": 4,
       "authors": [
         "Dan Abnett"
       ],
@@ -4247,9 +4271,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "bequin-pariah",
       "title": "Pariah",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
-      "seriesOrder": 8,
+      "seriesId": "bequin",
+      "series": "Bequin",
+      "seriesOrder": 1,
       "authors": [
         "Dan Abnett"
       ],
@@ -4275,9 +4299,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "bequin-penitent",
       "title": "Penitent",
-      "seriesId": "inquisition-eisenhorn",
-      "series": "Inquisition: Eisenhorn / Ravenor / Bequin",
-      "seriesOrder": 9,
+      "seriesId": "bequin",
+      "series": "Bequin",
+      "seriesOrder": 2,
       "authors": [
         "Dan Abnett"
       ],
@@ -4361,7 +4385,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-first-and-only",
       "title": "First and Only",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 1,
       "authors": [
         "Dan Abnett"
@@ -4388,7 +4412,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-ghostmaker",
       "title": "Ghostmaker",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 2,
       "authors": [
         "Dan Abnett"
@@ -4416,7 +4440,7 @@ window.WH40K_LORE_DATA = {
       "id": "vincula-insurgency",
       "title": "The Vincula Insurgency",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 2.5,
       "authors": [
         "Dan Abnett"
@@ -4443,7 +4467,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-necropolis",
       "title": "Necropolis",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 3,
       "authors": [
         "Dan Abnett"
@@ -4470,7 +4494,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-honour-guard",
       "title": "Honour Guard",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 4,
       "authors": [
         "Dan Abnett"
@@ -4497,7 +4521,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-guns-of-tanith",
       "title": "The Guns of Tanith",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 5,
       "authors": [
         "Dan Abnett"
@@ -4524,7 +4548,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-straight-silver",
       "title": "Straight Silver",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 6,
       "authors": [
         "Dan Abnett"
@@ -4551,7 +4575,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-sabbat-martyr",
       "title": "Sabbat Martyr",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 7,
       "authors": [
         "Dan Abnett"
@@ -4577,9 +4601,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "double-eagle",
       "title": "Double Eagle",
-      "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
-      "seriesOrder": 7.5,
+      "seriesId": "double-eagle",
+      "series": "Double Eagle (Phantine Air Corps)",
+      "seriesOrder": 1,
       "authors": [
         "Dan Abnett"
       ],
@@ -4605,7 +4629,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-traitor-general",
       "title": "Traitor General",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 8,
       "authors": [
         "Dan Abnett"
@@ -4632,7 +4656,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-his-last-command",
       "title": "His Last Command",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 9,
       "authors": [
         "Dan Abnett"
@@ -4659,7 +4683,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-armour-of-contempt",
       "title": "The Armour of Contempt",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 10,
       "authors": [
         "Dan Abnett"
@@ -4686,7 +4710,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-only-in-death",
       "title": "Only in Death",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 11,
       "authors": [
         "Dan Abnett"
@@ -4712,9 +4736,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "titanicus",
       "title": "Titanicus",
-      "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
-      "seriesOrder": 11.5,
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
       "authors": [
         "Dan Abnett"
       ],
@@ -4741,7 +4765,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-blood-pact",
       "title": "Blood Pact",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 12,
       "authors": [
         "Dan Abnett"
@@ -4768,7 +4792,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-salvations-reach",
       "title": "Salvation's Reach",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 13,
       "authors": [
         "Dan Abnett"
@@ -4796,7 +4820,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-the-warmaster",
       "title": "The Warmaster",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 14,
       "authors": [
         "Dan Abnett"
@@ -4823,7 +4847,7 @@ window.WH40K_LORE_DATA = {
       "id": "gaunts-the-anarch",
       "title": "The Anarch",
       "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
+      "series": "Gaunt's Ghosts",
       "seriesOrder": 15,
       "authors": [
         "Dan Abnett"
@@ -4849,9 +4873,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "interceptor-city",
       "title": "Interceptor City",
-      "seriesId": "gaunts-ghosts",
-      "series": "Gaunt's Ghosts & Sabbat Worlds",
-      "seriesOrder": 15.5,
+      "seriesId": "double-eagle",
+      "series": "Double Eagle (Phantine Air Corps)",
+      "seriesOrder": 2,
       "authors": [
         "Dan Abnett"
       ],
@@ -5686,7 +5710,7 @@ window.WH40K_LORE_DATA = {
       "id": "space-marine-1",
       "title": "Warhammer 40,000: Space Marine",
       "seriesId": "space-marine-game",
-      "series": "Space Marine (Titus Saga)",
+      "series": "Warhammer 40,000: Space Marine",
       "seriesOrder": 1,
       "authors": [
         "Relic Entertainment"
@@ -5917,9 +5941,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "boltgun-game",
       "title": "Warhammer 40,000: Boltgun",
-      "seriesId": "space-marine-game",
-      "series": "Space Marine (Titus Saga)",
-      "seriesOrder": 1.5,
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
       "authors": [
         "Auroch Digital"
       ],
@@ -6400,9 +6424,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "storm-of-iron",
       "title": "Storm of Iron",
-      "seriesId": "ultramarines",
-      "series": "Ultramarines (Uriel Ventris)",
-      "seriesOrder": 2.5,
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
       "authors": [
         "Graham McNeill"
       ],
@@ -7028,9 +7052,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "battlefleet-gothic-armada-2",
       "title": "Battlefleet Gothic: Armada 2",
-      "seriesId": "gothic-war",
-      "series": "Gothic War",
-      "seriesOrder": 3,
+      "seriesId": "battlefleet-gothic-armada",
+      "series": "Battlefleet Gothic: Armada",
+      "seriesOrder": 2,
       "authors": [
         "Tindalos Interactive"
       ],
@@ -7172,9 +7196,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "battlesector-game",
       "title": "Warhammer 40,000: Battlesector",
-      "seriesId": "blood-angels-baal",
-      "series": "Blood Angels (Baal Saga)",
-      "seriesOrder": 2.5,
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
       "authors": [
         "Black Lab Games"
       ],
@@ -8519,7 +8543,7 @@ window.WH40K_LORE_DATA = {
       "id": "space-marine-2-game",
       "title": "Warhammer 40,000: Space Marine 2",
       "seriesId": "space-marine-game",
-      "series": "Space Marine (Titus Saga)",
+      "series": "Warhammer 40,000: Space Marine",
       "seriesOrder": 2,
       "authors": [
         "Saber Interactive"
@@ -8547,9 +8571,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "secret-level-wh40k",
       "title": "Secret Level: And They Shall Know No Fear",
-      "seriesId": "space-marine-game",
-      "series": "Space Marine (Titus Saga)",
-      "seriesOrder": 2.5,
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
       "authors": [
         "Blur Studio",
         "Tim Miller",
