@@ -1747,8 +1747,8 @@ const entries = [
   entry({
     id: 'kill-lupercal',
     title: 'Kill Lupercal',
-    seriesId: 'siege-of-terra',
-    seriesOrder: 5.2,
+    seriesId: null,
+    seriesOrder: null,
     authors: ['Warhammer Animation'],
     releaseDate: '2025-05-28',
     medium: 'Animated Series',
@@ -1758,7 +1758,7 @@ const entries = [
     year: 14,
     sortYear: 30014.48,
     isApproximate: false,
-    timeNotes: 'Three-part Warhammer+ Horus Heresy animated series following a loyalist Titan crew during the Siege of Terra.',
+    timeNotes: 'Standalone three-part Warhammer+ animated series set during the Siege of Terra (outside Black Library’s Siege of Terra novel series), following a loyalist Titan crew.',
     factions: ['Collegia Titanica', 'Sons of Horus'],
     summary: 'Amidst the apocalyptic Titan battles of the Siege of Terra, a loyalist Warlord Titan crew undertakes a suicidal push to bring down the Warmaster.'
   }),

@@ -2775,9 +2775,9 @@ window.WH40K_LORE_DATA = {
     {
       "id": "kill-lupercal",
       "title": "Kill Lupercal",
-      "seriesId": "siege-of-terra",
-      "series": "The Siege of Terra",
-      "seriesOrder": 5.2,
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
       "authors": [
         "Warhammer Animation"
       ],
@@ -2791,7 +2791,7 @@ window.WH40K_LORE_DATA = {
         "year": 14,
         "sortYear": 30014.48,
         "isApproximate": false,
-        "notes": "Three-part Warhammer+ Horus Heresy animated series following a loyalist Titan crew during the Siege of Terra."
+        "notes": "Standalone three-part Warhammer+ animated series set during the Siege of Terra (outside Black Library’s Siege of Terra novel series), following a loyalist Titan crew."
       },
       "factions": [
         "Collegia Titanica",
