@@ -6,9 +6,9 @@ window.WH40K_LORE_DATA = {
   "description": "Chronologically ordered canon Warhammer 40,000 archive spanning novels, novellas, short stories (with anthology compilations unpacked into individual timeline entries), audio dramas, comics, graphic novels, animated series, standalone episodes, films, and video games.",
   "lastUpdated": "2026-12-17",
   "stats": {
-    "totalEntries": 289,
+    "totalEntries": 290,
     "totalEras": 12,
-    "totalSeries": 45,
+    "totalSeries": 46,
     "totalCompilations": 10,
     "mediums": [
       "Animated Episode",
@@ -494,6 +494,12 @@ window.WH40K_LORE_DATA = {
       "name": "Ufthak Blackhawk",
       "category": "Orks",
       "description": "Mike Brooks’s anarchic Ork saga from Hephaesto to Commorragh."
+    },
+    {
+      "id": "astartes",
+      "name": "Astartes",
+      "category": "Warhammer+ Animation",
+      "description": "Syama Pedersen’s stark, dialogue-free Space Marine animated series spanning the Retributors boarding raid and a Deathwatch Terminator Space Hulk incursion."
     },
     {
       "id": "hammer-and-bolter",
@@ -5651,16 +5657,16 @@ window.WH40K_LORE_DATA = {
       "summary": "A Sister Hospitaller, a disgraced Guardsman, and a witch-hunter converge on a storm-wracked monastery harboring a monstrous Warp parasite."
     },
     {
-      "id": "astartes-short",
+      "id": "astartes-s1",
       "title": "Astartes",
-      "seriesId": null,
-      "series": null,
-      "seriesOrder": null,
+      "seriesId": "astartes",
+      "series": "Astartes",
+      "seriesOrder": 1,
       "authors": [
         "Syama Pedersen"
       ],
       "releaseDate": "2018-03-19",
-      "medium": "Animated Short",
+      "medium": "Animated Series",
       "containedIn": null,
       "eraId": "late-m41",
       "inGameTime": {
@@ -5669,13 +5675,14 @@ window.WH40K_LORE_DATA = {
         "year": 996,
         "sortYear": 40996.05,
         "isApproximate": true,
-        "notes": "Five-part animated short canonized by Games Workshop; Retributors Chapter."
+        "notes": "Five-part animated series created by Syama Pedersen and canonized by Games Workshop; introduces the Retributors Chapter."
       },
       "factions": [
+        "Retributors",
         "Space Marines",
         "Chaos"
       ],
-      "summary": "A Retributors Space Marine boarding squad executes a surgical strike onto a rebel cruiser to neutralize two psykers worshipping an enigmatic xenos orb."
+      "summary": "A Retributors Space Marine boarding squad executes a ruthless, surgical strike onto a rebel cruiser to neutralize two psykers worshipping an enigmatic xenos orb."
     },
     {
       "id": "dawn-of-war-1",
@@ -5907,6 +5914,37 @@ window.WH40K_LORE_DATA = {
         "Chaos"
       ],
       "summary": "Inside the luminous, dream-haunted monastery of the Angels Resplendent, a tragic Chapter faces the dark cost of its artistic obsession."
+    },
+    {
+      "id": "astartes-s2",
+      "title": "Astartes II",
+      "seriesId": "astartes",
+      "series": "Astartes",
+      "seriesOrder": 2,
+      "authors": [
+        "Syama Pedersen",
+        "Warhammer Animation"
+      ],
+      "releaseDate": "2026-12-18",
+      "medium": "Animated Series",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Space Hulk)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.02,
+        "isApproximate": true,
+        "notes": "Official two-part Warhammer+ sequel series (Part One released Dec 18, 2026; Part Two Dec 24, 2026) featuring Firstborn Deathwatch Terminators drawn from the Retributors, Scythes of the Emperor, Blood Angels, Mortifactors, and Sons of Medusa."
+      },
+      "factions": [
+        "Deathwatch",
+        "Retributors",
+        "Scythes of the Emperor",
+        "Blood Angels",
+        "Tyranids"
+      ],
+      "summary": "A specialized Firstborn Deathwatch Terminator kill team boards a derelict Space Hulk drifting through the void, confronting Genestealers and eldritch xenos anomalies in the dark."
     },
     {
       "id": "dawn-of-war-winter-assault",
