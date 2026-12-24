@@ -2695,9 +2695,9 @@ export function getHhSotAdditions(entry) {
       year: 14,
       sortYear: 30014.935,
       isApproximate: false,
-      timeNotes: 'Unpacked from the Siege of Terra epilogue anthology Era of Ruin.',
-      factions: ['Salamanders', 'Imperium of Man'],
-      summary: 'In the charred wasteland of post-Siege Terra, survivors confront the lingering psychic residue and shattered relics left behind by the final battle.'
+      timeNotes: 'Unpacked from the Siege of Terra epilogue anthology Era of Ruin; follows rogue Word Bearer Barthusa Narek.',
+      factions: ['Word Bearers', 'Imperium of Man'],
+      summary: 'Armed with shards of Emperor-forged fulgurite amid the smoking ruins of post-Siege Terra, rogue Word Bearer Barthusa Narek pursues his final reckoning.'
     }),
     entry({
       id: 'era-of-ruin-fragments',
@@ -2714,9 +2714,9 @@ export function getHhSotAdditions(entry) {
       year: 14,
       sortYear: 30014.945,
       isApproximate: false,
-      timeNotes: 'Unpacked from Era of Ruin; Dan Abnett’s elegiac coda to the characters who survived The End and the Death.',
-      factions: ['Imperium of Man', 'Perpetuals'],
-      summary: 'Across the broken ruins of the Imperial Palace, scattered survivors sift through memory and ash to reckon with everything lost during the Siege.'
+      timeNotes: 'Unpacked from Era of Ruin; Dan Abnett’s elegiac coda told through a Sister of Silence navigating the shattered Imperial Palace.',
+      factions: ['Sisters of Silence', 'Imperium of Man'],
+      summary: 'Walking through the scorched silence of the ruined Imperial Palace, a Sister of Silence gathers memory and ash to reckon with everything lost during the Siege.'
     }),
     entry({
       id: 'era-of-ruin-system-purge',
@@ -2733,9 +2733,9 @@ export function getHhSotAdditions(entry) {
       year: 14,
       sortYear: 30014.955,
       isApproximate: false,
-      timeNotes: 'Unpacked from Era of Ruin; chronicles the brutal orbital clearance of traitor stragglers around devastated Terra.',
-      factions: ['Imperium of Man', 'Imperial Fists', 'Ultramarines'],
-      summary: 'Above the burning surface of Terra, loyalist void-fleets and orbital dockyards undertake the grim, methodical purge of Horus’s fleeing armada.'
+      timeNotes: 'Unpacked from Era of Ruin; chronicles the Adeptus Mechanicus cleansing Dark Mechanicum scrapcode and taint around Lion’s Gate.',
+      factions: ['Adeptus Mechanicus', 'Dark Mechanicum', 'Imperium of Man'],
+      summary: 'In the devastated wreckage around Lion’s Gate Spaceport, loyalist tech-priests wage a perilous purge to eradicate lingering Dark Mechanicum taint and scrapcode.'
     }),
     entry({
       id: 'era-of-ruin-after-the-dawn',

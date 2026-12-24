@@ -4,10 +4,10 @@
   "description": "Chronologically ordered canon Warhammer 40,000 archive spanning novels, novellas, short stories (with anthology compilations unpacked into individual timeline entries), audio dramas, comics, graphic novels, animated series, standalone episodes, films, and video games.",
   "lastUpdated": "2026-12-24",
   "stats": {
-    "totalEntries": 443,
+    "totalEntries": 586,
     "totalEras": 12,
-    "totalSeries": 46,
-    "totalCompilations": 22,
+    "totalSeries": 48,
+    "totalCompilations": 34,
     "mediums": [
       "Animated Episode",
       "Animated Series",
@@ -341,6 +341,150 @@
       "medium": "Anthology"
     },
     {
+      "id": "sons-of-the-emperor",
+      "title": "Sons of the Emperor",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 18,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2018-02-24",
+      "medium": "Anthology"
+    },
+    {
+      "id": "the-lords-of-terra",
+      "title": "The Lords of Terra",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 19,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2018-11-17",
+      "medium": "Anthology"
+    },
+    {
+      "id": "scions-of-the-emperor",
+      "title": "Scions of the Emperor",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 20,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2019-02-23",
+      "medium": "Anthology"
+    },
+    {
+      "id": "blood-of-the-emperor",
+      "title": "Blood of the Emperor",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 21,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2021-02-27",
+      "medium": "Anthology"
+    },
+    {
+      "id": "sabbat-worlds-anthology",
+      "title": "Sabbat Worlds",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 16,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2010-10-26",
+      "medium": "Anthology"
+    },
+    {
+      "id": "sabbat-crusade-anthology",
+      "title": "Sabbat Crusade",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Anthology"
+    },
+    {
+      "id": "sabbat-war-anthology",
+      "title": "Sabbat War",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Anthology"
+    },
+    {
+      "id": "no-good-men",
+      "title": "No Good Men",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 6,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2020-08-15",
+      "medium": "Anthology"
+    },
+    {
+      "id": "broken-city",
+      "title": "Broken City",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 7,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2021-08-14",
+      "medium": "Anthology"
+    },
+    {
+      "id": "sanction-and-sin",
+      "title": "Sanction & Sin",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Anthology"
+    },
+    {
+      "id": "the-vorbis-conspiracy",
+      "title": "The Vorbis Conspiracy",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 9,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2022-09-17",
+      "medium": "Anthology"
+    },
+    {
+      "id": "once-a-killer",
+      "title": "Once a Killer",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 10,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2023-10-21",
+      "medium": "Anthology"
+    },
+    {
       "id": "the-magos-anthology",
       "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
       "seriesId": "eisenhorn",
@@ -432,7 +576,19 @@
       "id": "horus-heresy-primarchs",
       "name": "Horus Heresy: The Primarchs",
       "category": "Age of Darkness",
-      "description": "Character-focused novels chronicling the Primarchs and key figures during the Great Crusade and Scouring."
+      "description": "Character-focused novels and anthologies chronicling the Primarchs during the Great Crusade, Heresy, and Scouring."
+    },
+    {
+      "id": "horus-heresy-characters",
+      "name": "Horus Heresy: Characters",
+      "category": "Age of Darkness",
+      "description": "Character-focused novels exploring pivotal non-Primarch champions of the Age of Darkness—Valdor, Luther, Sigismund, Eidolon, Zardu Layak, and Raldoron."
+    },
+    {
+      "id": "horus-heresy-blackshields",
+      "name": "Horus Heresy: Blackshields",
+      "category": "Age of Darkness",
+      "description": "Josh Reynolds’s audio drama trilogy following renegade World Eater Endryd Haar and his heraldry-stripped Blackshields."
     },
     {
       "id": "siege-of-terra",
@@ -984,9 +1140,9 @@
     {
       "id": "valdor-birth-of-the-imperium",
       "title": "Valdor: Birth of the Imperium",
-      "seriesId": null,
-      "series": null,
-      "seriesOrder": null,
+      "seriesId": "horus-heresy-characters",
+      "series": "Horus Heresy: Characters",
+      "seriesOrder": 1,
       "authors": [
         "Chris Wraight"
       ],
@@ -1000,7 +1156,7 @@
         "year": 798,
         "sortYear": 29798.1,
         "isApproximate": true,
-        "notes": "Published in The Horus Heresy: Characters imprint (separate from The Primarchs series); set on Terra as the Thunder Warriors are purged."
+        "notes": "Book 1 of The Horus Heresy: Characters series; set on Terra as the Thunder Warriors are purged."
       },
       "factions": [
         "Adeptus Custodes",
@@ -1041,6 +1197,36 @@
       "summary": "A mysterious visitor debates theology, reason, and destiny with Uriah Olathaire inside the very last church remaining on Terra."
     },
     {
+      "id": "lupus-daemonis",
+      "title": "Lupus Daemonis",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 21.1,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2021-02-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "blood-of-the-emperor",
+        "title": "Blood of the Emperor",
+        "releaseDate": "2021-02-27"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 801.M30 (Cthonia)",
+        "millennium": 30,
+        "year": 801,
+        "sortYear": 29801,
+        "isApproximate": true,
+        "notes": "Unpacked from Blood of the Emperor; depicts Horus’s harsh youth as gang warrior Nergüi in the tunnels of Cthonia."
+      },
+      "factions": [
+        "Luna Wolves"
+      ],
+      "summary": "Before becoming the favored son of the Emperor, young Horus fights for survival in the cutthroat subterranean gang wars of Cthonia."
+    },
+    {
       "id": "alpharius-head-of-the-hydra",
       "title": "Alpharius: Head of the Hydra",
       "seriesId": "horus-heresy-primarchs",
@@ -1068,6 +1254,124 @@
       "summary": "An unreliable memoir of the first-found yet last-revealed Primarch, beginning with a covert infiltration of the Imperial Palace."
     },
     {
+      "id": "canticle-primarchs",
+      "title": "Canticle",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 20.1,
+      "authors": [
+        "David Guymer"
+      ],
+      "releaseDate": "2019-02-23",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "scions-of-the-emperor",
+        "title": "Scions of the Emperor",
+        "releaseDate": "2019-02-23"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 824.M30 (Medusa)",
+        "millennium": 30,
+        "year": 824,
+        "sortYear": 29824,
+        "isApproximate": true,
+        "notes": "Unpacked from Scions of the Emperor; recounts Ferrus Manus’s legendary youth on Medusa and his battle with the silver wyrm Asirnoth."
+      },
+      "factions": [
+        "Iron Hands"
+      ],
+      "summary": "Roaming the frozen, monster-haunted wastes of Medusa before the Imperium’s arrival, young Ferrus Manus tracks the living-metal wyrm Asirnoth to forge his iron hands."
+    },
+    {
+      "id": "mercy-of-the-dragon",
+      "title": "Mercy of the Dragon",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 18.3,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2018-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sons-of-the-emperor",
+        "title": "Sons of the Emperor",
+        "releaseDate": "2018-02-24"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 832.M30 (Nocturne)",
+        "millennium": 30,
+        "year": 832,
+        "sortYear": 29832,
+        "isApproximate": true,
+        "notes": "Unpacked from Sons of the Emperor; recounts the Emperor’s legendary arrival on Nocturne and His contest with Vulkan."
+      },
+      "factions": [
+        "Salamanders",
+        "The Emperor"
+      ],
+      "summary": "When a mysterious stranger challenges Vulkan to a smithing and hunting contest on volcanic Nocturne, the Primarch’s choice of mercy over glory reveals his father’s true identity."
+    },
+    {
+      "id": "the-sinew-of-war",
+      "title": "The Sinew of War",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 20.6,
+      "authors": [
+        "Darius Hinks"
+      ],
+      "releaseDate": "2019-02-23",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "scions-of-the-emperor",
+        "title": "Scions of the Emperor",
+        "releaseDate": "2019-02-23"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 835.M30 (Macragge)",
+        "millennium": 30,
+        "year": 835,
+        "sortYear": 29835,
+        "isApproximate": true,
+        "notes": "Unpacked from Scions of the Emperor; young Roboute Guilliman learns logistics and statecraft under Konor on Macragge."
+      },
+      "factions": [
+        "Ultramarines"
+      ],
+      "summary": "Before the Emperor ever arrives on Macragge, young Roboute Guilliman campaigns in the icy northern wilds of Illyrium and masters the logistics that will forge Ultramar."
+    },
+    {
+      "id": "vulkan-lord-of-drakes",
+      "title": "Vulkan: Lord of Drakes",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 9,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2018-08-25",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 840.M30 (Reunification of the XVIII Legion)",
+        "millennium": 30,
+        "year": 840,
+        "sortYear": 29840,
+        "isApproximate": true,
+        "notes": "Book 9 of Horus Heresy: The Primarchs; chronicles Vulkan’s first campaign leading his newly united Legion against the Orks of Taras."
+      },
+      "factions": [
+        "Salamanders",
+        "Orks"
+      ],
+      "summary": "Having forged the Nocturnean Salamanders into a new breed of warrior, Vulkan races to rescue the beleaguered Terran veterans of the XVIII Legion from a massive Ork Waaagh!."
+    },
+    {
       "id": "perturabo-hammer-of-olympia",
       "title": "Perturabo: The Hammer of Olympia",
       "seriesId": "horus-heresy-primarchs",
@@ -1093,6 +1397,37 @@
         "Hrud"
       ],
       "summary": "Chronicles Perturabo’s bitter genius during the Sak’trada Deeps campaign against the time-warping Hrud and the tragic fate of Olympia."
+    },
+    {
+      "id": "the-emperors-architect",
+      "title": "The Emperor's Architect",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 18.5,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2018-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sons-of-the-emperor",
+        "title": "Sons of the Emperor",
+        "releaseDate": "2018-02-24"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 849.M30 (Olympia)",
+        "millennium": 30,
+        "year": 849,
+        "sortYear": 29849.5,
+        "isApproximate": true,
+        "notes": "Unpacked from Sons of the Emperor; examines Perturabo’s bitter first meeting with the Emperor on Olympia."
+      },
+      "factions": [
+        "Iron Warriors",
+        "The Emperor"
+      ],
+      "summary": "Dreaming of building wonders for mankind, Perturabo greets the Emperor on Olympia—only to realize his father sees him merely as a tool for siege and destruction."
     },
     {
       "id": "lorgar-bearer-of-the-word",
@@ -1289,6 +1624,32 @@
       "summary": "Fulgrim vows to bring the proud world of Byzas into Imperial compliance with only seven Space Marines at his side."
     },
     {
+      "id": "corax-lord-of-shadows",
+      "title": "Corax: Lord of Shadows",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 10,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2018-10-27",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 935.M30 (Carinae & Kiavahr)",
+        "millennium": 30,
+        "year": 935,
+        "sortYear": 29935,
+        "isApproximate": true,
+        "notes": "Book 10 of Horus Heresy: The Primarchs; interweaves Corvus Corax’s youth on Deliverance with a Great Crusade campaign."
+      },
+      "factions": [
+        "Raven Guard"
+      ],
+      "summary": "Struggling to reconcile his rebel ideals from Lycaeus with the brutal imperatives of Imperial conquest, Corax conducts a ruthless shadow campaign to bring a defiant civilization to heel."
+    },
+    {
       "id": "scions-of-the-storm",
       "title": "Scions of the Storm",
       "seriesId": "horus-heresy",
@@ -1319,6 +1680,62 @@
       "summary": "Word Bearers assault the world of Forty-Seven Sixteen, revealing the seeds of fanaticism already taking root in the XVII Legion."
     },
     {
+      "id": "mortarion-the-pale-king",
+      "title": "Mortarion: The Pale King",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 15,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2022-04-30",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 960.M30 (Galaspar)",
+        "millennium": 30,
+        "year": 960,
+        "sortYear": 29960,
+        "isApproximate": true,
+        "notes": "Book 15 of Horus Heresy: The Primarchs; Mortarion’s first solo compliance campaign against the tyrants of the Order on Galaspar."
+      },
+      "factions": [
+        "Death Guard"
+      ],
+      "summary": "Eager to prove the Death Guard’s grim doctrine to his skeptical brothers, Mortarion wages an uncompromising war of attrition to crush the despotic overlords of Galaspar."
+    },
+    {
+      "id": "the-verdict-of-the-scythe",
+      "title": "The Verdict of the Scythe",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 20.2,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2019-02-23",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "scions-of-the-emperor",
+        "title": "Scions of the Emperor",
+        "releaseDate": "2019-02-23"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 962.M30",
+        "millennium": 30,
+        "year": 962,
+        "sortYear": 29962,
+        "isApproximate": true,
+        "notes": "Unpacked from Scions of the Emperor; Mortarion delivers ruthless judgement against a psyker-ruled world during the Great Crusade."
+      },
+      "factions": [
+        "Death Guard"
+      ],
+      "summary": "Confronting a civilization governed by witch-kings reminiscent of Barbarus’s overlords, Mortarion unleashes the Death Guard’s chemical fury without mercy."
+    },
+    {
       "id": "the-first-heretic",
       "title": "The First Heretic",
       "seriesId": "horus-heresy",
@@ -1345,6 +1762,65 @@
         "Chaos"
       ],
       "summary": "After the Emperor humiliates Lorgar at Monarchia, Argel Tal and the Word Bearers seek older gods in the Eye of Terror and ignite the Heresy."
+    },
+    {
+      "id": "ferrus-manus-gorgon-of-medusa",
+      "title": "Ferrus Manus: Gorgon of Medusa",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 7,
+      "authors": [
+        "David Guymer"
+      ],
+      "releaseDate": "2018-01-27",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 965.M30 (Gardinaal Compliance)",
+        "millennium": 30,
+        "year": 965,
+        "sortYear": 29965,
+        "isApproximate": true,
+        "notes": "Book 7 of Horus Heresy: The Primarchs; Ferrus Manus leads an alliance of Legions against the Gardinaal."
+      },
+      "factions": [
+        "Iron Hands",
+        "Emperor's Children",
+        "Ultramarines",
+        "Thousand Sons"
+      ],
+      "summary": "Determined to prove himself worthy of leading the Great Crusade, Ferrus Manus prosecutes a relentless campaign against the proud Gardinaal empire alongside his brothers’ Legions."
+    },
+    {
+      "id": "perturabo-stone-and-iron",
+      "title": "Perturabo: Stone and Iron",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 19.1,
+      "authors": [
+        "Robbie MacNiven"
+      ],
+      "releaseDate": "2018-11-17",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-lords-of-terra",
+        "title": "The Lords of Terra",
+        "releaseDate": "2018-11-17"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 968.M30",
+        "millennium": 30,
+        "year": 968,
+        "sortYear": 29968,
+        "isApproximate": true,
+        "notes": "Unpacked from The Lords of Terra audio anthology; Perturabo engineers a grueling fortress assault during the Great Crusade."
+      },
+      "factions": [
+        "Iron Warriors"
+      ],
+      "summary": "Faced with an impregnable rebel citadel, Perturabo applies cold mathematical precision and merciless attrition to demonstrate the supremacy of the IV Legion."
     },
     {
       "id": "leman-russ-great-wolf",
@@ -1374,6 +1850,95 @@
       "summary": "Space Wolves and Dark Angels clash in pride and blood during the assault on the Tyrant of Dulan."
     },
     {
+      "id": "skjalds",
+      "title": "Skjalds",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 21.2,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2021-02-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "blood-of-the-emperor",
+        "title": "Blood of the Emperor",
+        "releaseDate": "2021-02-27"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 971.M30",
+        "millennium": 30,
+        "year": 971,
+        "sortYear": 29971,
+        "isApproximate": true,
+        "notes": "Unpacked from Blood of the Emperor; examines the myth and brutal reality of Leman Russ through Fenrisian saga-tellers."
+      },
+      "factions": [
+        "Space Wolves"
+      ],
+      "summary": "Gathering around the hearth-fires of Fenris, Space Wolves skjalds recount the deeds of Leman Russ—revealing the calculated mind hidden behind the Wolf King’s savagery."
+    },
+    {
+      "id": "jaghatai-khan-warhawk-of-chogoris",
+      "title": "Jaghatai Khan: Warhawk of Chogoris",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 8,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2018-06-30",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 972.M30",
+        "millennium": 30,
+        "year": 972,
+        "sortYear": 29972,
+        "isApproximate": true,
+        "notes": "Book 8 of Horus Heresy: The Primarchs; explores Jaghatai Khan’s role in creating the Librarius and his uneasy place in the Imperium."
+      },
+      "factions": [
+        "White Scars",
+        "Thousand Sons",
+        "Blood Angels",
+        "Orks"
+      ],
+      "summary": "As the White Scars ride against the Ork empires of the void, Jaghatai Khan navigates the fractious politics of his brothers over the newly formed Librarius."
+    },
+    {
+      "id": "konrad-curze-a-lesson-in-darkness",
+      "title": "Konrad Curze: A Lesson in Darkness",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 19.3,
+      "authors": [
+        "Ian St. Martin"
+      ],
+      "releaseDate": "2018-11-17",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-lords-of-terra",
+        "title": "The Lords of Terra",
+        "releaseDate": "2018-11-17"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 973.M30",
+        "millennium": 30,
+        "year": 973,
+        "sortYear": 29973,
+        "isApproximate": true,
+        "notes": "Unpacked from The Lords of Terra; Konrad Curze showcases his terror compliance methods to an uneasy Imperial diplomat."
+      },
+      "factions": [
+        "Night Lords"
+      ],
+      "summary": "Bringing a compliant-in-name-only world to heel through televised atrocity, Konrad Curze defends fear as the quickest mercy in the Great Crusade."
+    },
+    {
       "id": "magnus-master-of-prospero",
       "title": "Magnus the Red: Master of Prospero",
       "seriesId": "horus-heresy-primarchs",
@@ -1401,6 +1966,93 @@
       "summary": "Magnus and Perturabo cooperate to save a dying world while the Crimson King grapples with the perils of the Warp."
     },
     {
+      "id": "a-game-of-opposites",
+      "title": "A Game of Opposites",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 20.3,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2019-02-23",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "scions-of-the-emperor",
+        "title": "Scions of the Emperor",
+        "releaseDate": "2019-02-23"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 976.M30",
+        "millennium": 30,
+        "year": 976,
+        "sortYear": 29976,
+        "isApproximate": true,
+        "notes": "Unpacked from Scions of the Emperor; Jaghatai Khan conducts a lightning strike while reflecting on speed, philosophy, and war."
+      },
+      "factions": [
+        "White Scars"
+      ],
+      "summary": "Pitted against an entrenched xenos bastion, Jaghatai Khan turns strategy into a deadly game of feints and lightning maneuvers."
+    },
+    {
+      "id": "the-sixth-cult-of-the-denied",
+      "title": "The Sixth Cult of the Denied",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 21.3,
+      "authors": [
+        "David Guymer"
+      ],
+      "releaseDate": "2021-02-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "blood-of-the-emperor",
+        "title": "Blood of the Emperor",
+        "releaseDate": "2021-02-27"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 977.M30",
+        "millennium": 30,
+        "year": 977,
+        "sortYear": 29977,
+        "isApproximate": true,
+        "notes": "Unpacked from Blood of the Emperor; Magnus the Red confronts a hidden faction within the Thousand Sons."
+      },
+      "factions": [
+        "Thousand Sons"
+      ],
+      "summary": "Investigating an unauthorized esoteric sect rising among his own Legion, Magnus the Red faces the perilous price of boundless curiosity."
+    },
+    {
+      "id": "rogal-dorn-the-emperors-crusader",
+      "title": "Rogal Dorn: The Emperor's Crusader",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 17,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2022-11-19",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 978.M30 (Occluda Noctis)",
+        "millennium": 30,
+        "year": 978,
+        "sortYear": 29978,
+        "isApproximate": true,
+        "notes": "Book 17 of Horus Heresy: The Primarchs; Rogal Dorn leads the Imperial Fists into the starless void of the Occluda Noctis."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Imperium of Man"
+      ],
+      "summary": "Commanding the Phalanx into a pitch-black stellar anomaly known as the Occluda Noctis, Rogal Dorn demonstrates the iron resolve that will earn him the title Praetorian of Terra."
+    },
+    {
       "id": "roboute-guilliman-lord-of-ultramar",
       "title": "Roboute Guilliman: Lord of Ultramar",
       "seriesId": "horus-heresy-primarchs",
@@ -1426,6 +2078,97 @@
         "Orks"
       ],
       "summary": "Guilliman leads the XIII Legion against a vast Ork empire while refining the strategic doctrine that will become the Codex Astartes."
+    },
+    {
+      "id": "the-will-of-the-legion",
+      "title": "The Will of the Legion",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 21.4,
+      "authors": [
+        "Andy Clark"
+      ],
+      "releaseDate": "2021-02-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "blood-of-the-emperor",
+        "title": "Blood of the Emperor",
+        "releaseDate": "2021-02-27"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 981.M30",
+        "millennium": 30,
+        "year": 981,
+        "sortYear": 29981,
+        "isApproximate": true,
+        "notes": "Unpacked from Blood of the Emperor; Rogal Dorn tests the unyielding stubbornness of the Imperial Fists."
+      },
+      "factions": [
+        "Imperial Fists"
+      ],
+      "summary": "Holding a crumbling frontier bastion against overwhelming xenos assaults, Rogal Dorn demonstrates why the VII Legion never yields a single foot of ground."
+    },
+    {
+      "id": "the-passing-of-angels",
+      "title": "The Passing of Angels",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 18.1,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2018-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sons-of-the-emperor",
+        "title": "Sons of the Emperor",
+        "releaseDate": "2018-02-24"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 982.M30",
+        "millennium": 30,
+        "year": 982,
+        "sortYear": 29982,
+        "isApproximate": true,
+        "notes": "Unpacked from Sons of the Emperor; Sanguinius unleashes the terrifying wrath of the Destroyer companies during a Great Crusade purge."
+      },
+      "factions": [
+        "Blood Angels"
+      ],
+      "summary": "When a rebellious civilization refuses Imperial compliance, Sanguinius reveals the terrible angelic fury concealed beneath his golden grace."
+    },
+    {
+      "id": "the-abyssal-edge",
+      "title": "The Abyssal Edge",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 18.2,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2018-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sons-of-the-emperor",
+        "title": "Sons of the Emperor",
+        "releaseDate": "2018-02-24"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 983.M30",
+        "millennium": 30,
+        "year": 983,
+        "sortYear": 29983,
+        "isApproximate": true,
+        "notes": "Unpacked from Sons of the Emperor; Konrad Curze and Magnus the Red debate truth, terror, and foresight."
+      },
+      "factions": [
+        "Night Lords",
+        "Thousand Sons"
+      ],
+      "summary": "Fighting alongside the Thousand Sons, Konrad Curze clashes with Magnus over the nature of justice, fear, and the curse of seeing the future."
     },
     {
       "id": "blood-games",
@@ -1456,6 +2199,67 @@
         "Adeptus Custodes"
       ],
       "summary": "A Custodian infiltrates the Imperial Palace in a lethal security exercise—only to uncover a genuine external threat."
+    },
+    {
+      "id": "better-angels",
+      "title": "Better Angels",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 20.4,
+      "authors": [
+        "Ian St. Martin"
+      ],
+      "releaseDate": "2019-02-23",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "scions-of-the-emperor",
+        "title": "Scions of the Emperor",
+        "releaseDate": "2019-02-23"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 986.M30",
+        "millennium": 30,
+        "year": 986,
+        "sortYear": 29986,
+        "isApproximate": true,
+        "notes": "Unpacked from Scions of the Emperor; follows Blood Angels aspirant Lucian grappling with art, nobility, and the hidden Red Thirst."
+      },
+      "factions": [
+        "Blood Angels"
+      ],
+      "summary": "Through the eyes of a Blood Angels legionary seeking beauty amidst carnage, Sanguinius’s struggle to elevate his violent sons shines in stark relief."
+    },
+    {
+      "id": "the-conquerors-truth",
+      "title": "The Conqueror's Truth",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 20.5,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2019-02-23",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "scions-of-the-emperor",
+        "title": "Scions of the Emperor",
+        "releaseDate": "2019-02-23"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 987.M30",
+        "millennium": 30,
+        "year": 987,
+        "sortYear": 29987,
+        "isApproximate": true,
+        "notes": "Unpacked from Scions of the Emperor; Konrad Curze forces an Imperial remembrancer to witness the brutal reality of the Great Crusade."
+      },
+      "factions": [
+        "Night Lords",
+        "Imperium of Man"
+      ],
+      "summary": "Capturing an idealistic remembrancer during a Night Lords compliance, Konrad Curze strips away every heroic myth of the Imperium’s conquest."
     },
     {
       "id": "promethean-sun",
@@ -1491,6 +2295,32 @@
       "summary": "Fighting alongside Ferrus Manus and Mortarion to purge an alien-dominated human world, Vulkan is haunted by the brutal price of Imperial compliance."
     },
     {
+      "id": "raldoron-revenant",
+      "title": "Raldoron: Revenant",
+      "seriesId": "horus-heresy-characters",
+      "series": "Horus Heresy: Characters",
+      "seriesOrder": 6,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2026-08-01",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 989.M30 (Great Crusade)",
+        "millennium": 30,
+        "year": 989,
+        "sortYear": 29989,
+        "isApproximate": true,
+        "notes": "Book 6 of Horus Heresy: Characters; chronicles First Captain Raldoron’s transformation from the savage Revenant Legion to the noble Blood Angels."
+      },
+      "factions": [
+        "Blood Angels"
+      ],
+      "summary": "Traces First Captain Raldoron’s journey from the blood-drenched days of the IX Revenant Legion to becoming Sanguinius’s steadfast right hand."
+    },
+    {
       "id": "wolf-at-the-door",
       "title": "Wolf at the Door",
       "seriesId": "horus-heresy",
@@ -1520,6 +2350,36 @@
         "Drukhari"
       ],
       "summary": "Space Wolves rescue a frontier human world from Dark Eldar raiders—before enforcing the uncompromising price of Imperial compliance."
+    },
+    {
+      "id": "council-of-truth",
+      "title": "Council of Truth",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 21.5,
+      "authors": [
+        "Mike Brooks"
+      ],
+      "releaseDate": "2021-02-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "blood-of-the-emperor",
+        "title": "Blood of the Emperor",
+        "releaseDate": "2021-02-27"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 991.M30",
+        "millennium": 30,
+        "year": 991,
+        "sortYear": 29991,
+        "isApproximate": true,
+        "notes": "Unpacked from Blood of the Emperor; Alpharius infiltrates a diplomatic summit to expose treachery from the inside."
+      },
+      "factions": [
+        "Alpha Legion"
+      ],
+      "summary": "Disguised among Imperial envoys at a delicate compliance summit, Alpharius proves that a single whispered lie can topple empires faster than a Legion fleet."
     },
     {
       "id": "feat-of-iron",
@@ -1553,6 +2413,66 @@
       "summary": "Leading the Iron Hands against an Eldar host, Ferrus Manus is confronted with disturbing psychic portents of betrayal and his own looming doom."
     },
     {
+      "id": "terminus-primarchs",
+      "title": "Terminus",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 21.6,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2021-02-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "blood-of-the-emperor",
+        "title": "Blood of the Emperor",
+        "releaseDate": "2021-02-27"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 993.M30",
+        "millennium": 30,
+        "year": 993,
+        "sortYear": 29993,
+        "isApproximate": true,
+        "notes": "Unpacked from Blood of the Emperor; Mortarion prosecutes a grim chemical campaign in the late Great Crusade."
+      },
+      "factions": [
+        "Death Guard"
+      ],
+      "summary": "Marching unbowed through toxic battlefields that break ordinary Space Marines, Mortarion presses his relentless war of endurance to its bitter terminus."
+    },
+    {
+      "id": "misbegotten",
+      "title": "Misbegotten",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 18.8,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2018-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sons-of-the-emperor",
+        "title": "Sons of the Emperor",
+        "releaseDate": "2018-02-24"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 994.M30",
+        "millennium": 30,
+        "year": 994,
+        "sortYear": 29994,
+        "isApproximate": true,
+        "notes": "Unpacked from Sons of the Emperor; Horus Lupercal confronts genetically engineered horrors while questioning the Emperor’s grand design."
+      },
+      "factions": [
+        "Luna Wolves"
+      ],
+      "summary": "Leading the Luna Wolves against a grotesque xeno-human empire, Horus Lupercal privately wrestles with the looming shadow of what the Great Crusade is turning him into."
+    },
+    {
       "id": "sanguinius-great-angel",
       "title": "Sanguinius: The Great Angel",
       "seriesId": "horus-heresy-primarchs",
@@ -1577,6 +2497,61 @@
         "Blood Angels"
       ],
       "summary": "A cynical chronicler embeds with the IX Legion to pierce the radiant myth of Sanguinius and glimpses the darkness beneath."
+    },
+    {
+      "id": "sigismund-the-eternal-crusader",
+      "title": "Sigismund: The Eternal Crusader",
+      "seriesId": "horus-heresy-characters",
+      "series": "Horus Heresy: Characters",
+      "seriesOrder": 3,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2022-05-28",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 996.M30 (Great Crusade)",
+        "millennium": 30,
+        "year": 996,
+        "sortYear": 29996,
+        "isApproximate": true,
+        "notes": "Book 3 of Horus Heresy: Characters; recounts Sigismund’s rise from Terran hive urchin to First Captain of the Imperial Fists."
+      },
+      "factions": [
+        "Imperial Fists",
+        "World Eaters",
+        "Luna Wolves"
+      ],
+      "summary": "Narrating his life to a remembrancer near the close of the Great Crusade, First Captain Sigismund traces his ascent from the dust of Terra to the deadliest duelist among the Legiones Astartes."
+    },
+    {
+      "id": "lion-el-jonson-lord-of-the-first",
+      "title": "Lion El'Jonson: Lord of the First",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 13,
+      "authors": [
+        "David Guymer"
+      ],
+      "releaseDate": "2020-07-04",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 997.M30 (Muspel Compliance)",
+        "millennium": 30,
+        "year": 997,
+        "sortYear": 29997,
+        "isApproximate": true,
+        "notes": "Book 13 of Horus Heresy: The Primarchs; the First Legion unleashes proscribed Dark Age weaponry against the psychic Khrave."
+      },
+      "factions": [
+        "Dark Angels",
+        "Khrave"
+      ],
+      "summary": "With the Khrave xenos consuming Imperial space, Lion El’Jonson deploys the forbidden Dreadwing arsenal of the First Legion to execute an extermination no other brother could stomach."
     },
     {
       "id": "the-wolf-of-ash-and-fire",
@@ -4147,6 +5122,60 @@
       "summary": "Leading his ragged band of Calth refugees with a stolen athame dagger, Perpetual Oll Persson slices open paths through space and time on the long road to Terra."
     },
     {
+      "id": "the-honoured",
+      "title": "The Honoured",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2015-11-14",
+      "medium": "Novella",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Battle of Calth)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.19,
+        "isApproximate": false,
+        "notes": "Standalone Horus Heresy novella (companion to Betrayal at Calth and The Unburdened); follows Ultramarines Captain Steloc Aethon."
+      },
+      "factions": [
+        "Ultramarines",
+        "Word Bearers"
+      ],
+      "summary": "As Calth burns beneath a poisoned sun, Ultramarines Captain Steloc Aethon leads his battered company into the subterranean war to hunt down Word Bearers Chaplain Kurtha Sedd."
+    },
+    {
+      "id": "the-unburdened",
+      "title": "The Unburdened",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2015-11-14",
+      "medium": "Novella",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Battle of Calth)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.195,
+        "isApproximate": false,
+        "notes": "Standalone Horus Heresy novella (companion to The Honoured); tells the Battle of Calth from Word Bearers Chaplain Kurtha Sedd’s viewpoint."
+      },
+      "factions": [
+        "Word Bearers",
+        "Ultramarines"
+      ],
+      "summary": "Torn between fanaticism and lingering brotherhood during the betrayal at Calth, Word Bearers Chaplain Kurtha Sedd descends into dark obsession beneath the ruined world."
+    },
+    {
       "id": "calth-that-was",
       "title": "Calth That Was",
       "seriesId": "horus-heresy",
@@ -5651,6 +6680,33 @@
       "summary": "With Sanguinius crowned Regent of Imperium Secundus amid constant assassination threats, Azkaellon chooses a warrior to bear the sacred mantle of the Sanguinor."
     },
     {
+      "id": "hubris-of-monarchia",
+      "title": "Hubris of Monarchia",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Andy Smillie"
+      ],
+      "releaseDate": "2018-12-08",
+      "medium": "Audio Drama",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 008.M31 (Ruins of Monarchia)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.72,
+        "isApproximate": true,
+        "notes": "Standalone Horus Heresy audio drama; Ultramarines survivors return to the glassed ruins of Monarchia."
+      },
+      "factions": [
+        "Ultramarines",
+        "Word Bearers"
+      ],
+      "summary": "Drawn back to the dead ashes of Monarchia—the city whose razing sparked the Heresy—Ultramarines warriors confront haunting echoes of the Word Bearers’ vengeance."
+    },
+    {
       "id": "guardian-of-order",
       "title": "Guardian of Order",
       "seriesId": "horus-heresy",
@@ -6239,6 +7295,34 @@
       "summary": "Fighting through traitor blockades to rescue the beleaguered Space Wolves, Corax confronts the final tragedy of the Raptors—paying a blood price that scars him forever."
     },
     {
+      "id": "blackshields-the-false-war",
+      "title": "Blackshields: The False War",
+      "seriesId": "horus-heresy-blackshields",
+      "series": "Horus Heresy: Blackshields",
+      "seriesOrder": 1,
+      "authors": [
+        "Josh Reynolds"
+      ],
+      "releaseDate": "2017-09-16",
+      "medium": "Audio Drama",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 009.M31",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.65,
+        "isApproximate": true,
+        "notes": "Part 1 of the Horus Heresy: Blackshields audio drama trilogy following loyalist World Eater Endryd Haar and the Fangs of the Emperor."
+      },
+      "factions": [
+        "Blackshields",
+        "World Eaters",
+        "Sons of Horus"
+      ],
+      "summary": "Having torn the heraldry of the World Eaters from his armor, Endryd Haar leads a warband of rogue Blackshields on a brutal raid against Horus’s recruitment worlds."
+    },
+    {
       "id": "pharos",
       "title": "Pharos",
       "seriesId": "horus-heresy",
@@ -6515,6 +7599,34 @@
       "summary": "Arriving on Terra with the White Scars while succumbing to the Flesh-Change, Revuel Arvida undergoes Malcador’s secret ritual to become Janus—first Supreme Grand Master of the Grey Knights."
     },
     {
+      "id": "blackshields-the-red-fief",
+      "title": "Blackshields: The Red Fief",
+      "seriesId": "horus-heresy-blackshields",
+      "series": "Horus Heresy: Blackshields",
+      "seriesOrder": 2,
+      "authors": [
+        "Josh Reynolds"
+      ],
+      "releaseDate": "2018-05-19",
+      "medium": "Audio Drama",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 010.M31",
+        "millennium": 31,
+        "year": 10,
+        "sortYear": 30010.35,
+        "isApproximate": true,
+        "notes": "Part 2 of the Horus Heresy: Blackshields audio drama trilogy."
+      },
+      "factions": [
+        "Blackshields",
+        "World Eaters",
+        "Death Guard"
+      ],
+      "summary": "Searching for allies and war materiel amid the chaos of the Heresy, Endryd Haar’s Blackshields clash with rival renegades on a blood-soaked world."
+    },
+    {
       "id": "the-crimson-king",
       "title": "The Crimson King",
       "seriesId": "horus-heresy",
@@ -6541,6 +7653,34 @@
         "Chaos"
       ],
       "summary": "With Magnus broken in body and spirit after Prospero, Ahzek Ahriman leads a cabal across realspace and the Warp to recover the Crimson King’s scattered shards—binding the XV Legion to Horus."
+    },
+    {
+      "id": "nightfane",
+      "title": "Nightfane",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2019-01-19",
+      "medium": "Audio Drama",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 010.M31",
+        "millennium": 31,
+        "year": 10,
+        "sortYear": 30010.55,
+        "isApproximate": true,
+        "notes": "Standalone Horus Heresy audio drama featuring Iron Hands and Salamanders confronting a mysterious traitor stronghold."
+      },
+      "factions": [
+        "Salamanders",
+        "Iron Hands",
+        "Night Lords"
+      ],
+      "summary": "Responding to a distress beacon from a darkened world, loyalist Space Marines uncover a sinister Night Lords ritual site shrouded in perpetual night."
     },
     {
       "id": "praetorian-of-dorn",
@@ -6726,6 +7866,34 @@
       "summary": "In the grim wake of the Webway’s collapse, Captain-General Constantin Valdor reflects on the founding of the Custodes and the gulf separating him from the Primarchs."
     },
     {
+      "id": "blackshields-the-broken-chain",
+      "title": "Blackshields: The Broken Chain",
+      "seriesId": "horus-heresy-blackshields",
+      "series": "Horus Heresy: Blackshields",
+      "seriesOrder": 3,
+      "authors": [
+        "Josh Reynolds"
+      ],
+      "releaseDate": "2019-07-20",
+      "medium": "Audio Drama",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 011.M31",
+        "millennium": 31,
+        "year": 11,
+        "sortYear": 30011.35,
+        "isApproximate": true,
+        "notes": "Conclusion of the Horus Heresy: Blackshields audio drama trilogy."
+      },
+      "factions": [
+        "Blackshields",
+        "World Eaters",
+        "Sons of Horus"
+      ],
+      "summary": "With traitor hunters closing in and his warband fraying at the seams, Endryd Haar makes a fateful choice that sets him on the road toward the Siege of Terra."
+    },
+    {
       "id": "into-exile",
       "title": "Into Exile",
       "seriesId": "horus-heresy",
@@ -6755,6 +7923,37 @@
         "Imperium of Man"
       ],
       "summary": "Shaken by the collapse of the Webway Project and the loss of his allies, technoarchaeologist Arkhan Land contemplates exile as Horus’s fleet closes on Sol."
+    },
+    {
+      "id": "the-chamber-at-the-end-of-memory",
+      "title": "The Chamber at the End of Memory",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 20.7,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2019-02-23",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "scions-of-the-emperor",
+        "title": "Scions of the Emperor",
+        "releaseDate": "2019-02-23"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 011.M31 (Imperial Palace)",
+        "millennium": 31,
+        "year": 11,
+        "sortYear": 30011.55,
+        "isApproximate": true,
+        "notes": "Unpacked from Scions of the Emperor; Rogal Dorn discovers the sealed tombs of the two Lost Primarchs and confronts Malcador over his wiped memories."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Imperium of Man"
+      ],
+      "summary": "Fortifying the deepest vaults of the Imperial Palace, Rogal Dorn uncovers the forbidden monuments to the two forgotten Primarchs—and forces Malcador to briefly restore what was erased."
     },
     {
       "id": "ruinstorm",
@@ -6814,6 +8013,33 @@
       "summary": "Reborn from the fires of Nocturne, Vulkan traverses the perilous Webway toward Holy Terra to receive the Emperor’s final failsafe—the Talisman of Seven Hammers."
     },
     {
+      "id": "zardu-layak-the-crimson-apostle",
+      "title": "Zardu Layak: The Crimson Apostle",
+      "seriesId": "horus-heresy-characters",
+      "series": "Horus Heresy: Characters",
+      "seriesOrder": 5,
+      "authors": [
+        "Rich McCormick"
+      ],
+      "releaseDate": "2026-03-01",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 011–013.M31",
+        "millennium": 31,
+        "year": 12,
+        "sortYear": 30012.1,
+        "isApproximate": true,
+        "notes": "Book 5 of Horus Heresy: Characters; explores the rise and dark devotion of Word Bearers Dark Apostle Zardu Layak."
+      },
+      "factions": [
+        "Word Bearers",
+        "Chaos"
+      ],
+      "summary": "Chronicles the fiery fanaticism of Zardu Layak, the Crimson Apostle who binds himself to the will of Chaos Undivided and leads the Word Bearers’ contingent to Terra."
+    },
+    {
       "id": "the-thirteenth-wolf",
       "title": "The Thirteenth Wolf",
       "seriesId": "horus-heresy",
@@ -6843,6 +8069,37 @@
         "Thousand Sons"
       ],
       "summary": "On the eve of Leman Russ’s fateful strike against Horus, a Space Wolves pack confronts echoes of the lost Thirteenth Company vanished into the Warp."
+    },
+    {
+      "id": "prince-of-blood",
+      "title": "Prince of Blood",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 18.6,
+      "authors": [
+        "L.J. Goulding"
+      ],
+      "releaseDate": "2018-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sons-of-the-emperor",
+        "title": "Sons of the Emperor",
+        "releaseDate": "2018-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 012.M31",
+        "millennium": 31,
+        "year": 12,
+        "sortYear": 30012.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Sons of the Emperor; Khârn confronts the caged, newly ascended Daemon Primarch Angron aboard the Conqueror."
+      },
+      "factions": [
+        "World Eaters",
+        "Khorne"
+      ],
+      "summary": "Descending into the bloody labyrinth beneath the Conqueror’s decks, Khârn tries to rouse the monstrous Daemon Primarch Angron ahead of the march on Terra."
     },
     {
       "id": "wolfsbane",
@@ -6931,6 +8188,34 @@
         "Slaanesh"
       ],
       "summary": "With Fulgrim lost to decadent isolation, Lord Commander Eidolon fights to hold the splintered III Legion together as the Warmaster summons all traitors to Terra."
+    },
+    {
+      "id": "eidolon-the-auric-hammer",
+      "title": "Eidolon: The Auric Hammer",
+      "seriesId": "horus-heresy-characters",
+      "series": "Horus Heresy: Characters",
+      "seriesOrder": 4,
+      "authors": [
+        "Marc Collins"
+      ],
+      "releaseDate": "2024-10-12",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 012–013.M31",
+        "millennium": 31,
+        "year": 12,
+        "sortYear": 30012.7,
+        "isApproximate": true,
+        "notes": "Book 4 of Horus Heresy: Characters; follows Lord Commander Eidolon leading the fractured Emperor’s Children on the road to the Siege of Terra."
+      },
+      "factions": [
+        "Emperor's Children",
+        "Slaanesh",
+        "Chaos"
+      ],
+      "summary": "Stranded on a daemon-haunted world on the eve of the Siege of Terra, Lord Commander Eidolon must confront ghosts of his own obsession to marshal the III Legion for war."
     },
     {
       "id": "valerius-audio",
@@ -7205,6 +8490,37 @@
         "Adeptus Custodes"
       ],
       "summary": "Hidden among Terra’s gladiatorial pits as Horus’s fleet nears, the last dying Thunder Warriors confront Custodians—and the bitter legacy of Unification."
+    },
+    {
+      "id": "malcador-first-lord-of-the-imperium",
+      "title": "Malcador: First Lord of the Imperium",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 19.2,
+      "authors": [
+        "L.J. Goulding"
+      ],
+      "releaseDate": "2018-11-17",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-lords-of-terra",
+        "title": "The Lords of Terra",
+        "releaseDate": "2018-11-17"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "c. 013.M31 (Terra)",
+        "millennium": 31,
+        "year": 13,
+        "sortYear": 30013.75,
+        "isApproximate": true,
+        "notes": "Unpacked from The Lords of Terra; Malcador makes a startling confession to a dying confidante about the true purpose of the Primarchs and the Heresy."
+      },
+      "factions": [
+        "Imperium of Man",
+        "The Emperor"
+      ],
+      "summary": "At the bedside of a dying astropath on the eve of the Siege, Malcador the Sigillite whispers dark truths about the Emperor’s plans—leaving open what is comfort and what is confession."
     },
     {
       "id": "duty-waits",
@@ -7776,13 +9092,13 @@
         "year": 14,
         "sortYear": 30014.935,
         "isApproximate": false,
-        "notes": "Unpacked from the Siege of Terra epilogue anthology Era of Ruin."
+        "notes": "Unpacked from the Siege of Terra epilogue anthology Era of Ruin; follows rogue Word Bearer Barthusa Narek."
       },
       "factions": [
-        "Salamanders",
+        "Word Bearers",
         "Imperium of Man"
       ],
-      "summary": "In the charred wasteland of post-Siege Terra, survivors confront the lingering psychic residue and shattered relics left behind by the final battle."
+      "summary": "Armed with shards of Emperor-forged fulgurite amid the smoking ruins of post-Siege Terra, rogue Word Bearer Barthusa Narek pursues his final reckoning."
     },
     {
       "id": "era-of-ruin-fragments",
@@ -7807,13 +9123,13 @@
         "year": 14,
         "sortYear": 30014.945,
         "isApproximate": false,
-        "notes": "Unpacked from Era of Ruin; Dan Abnett’s elegiac coda to the characters who survived The End and the Death."
+        "notes": "Unpacked from Era of Ruin; Dan Abnett’s elegiac coda told through a Sister of Silence navigating the shattered Imperial Palace."
       },
       "factions": [
-        "Imperium of Man",
-        "Perpetuals"
+        "Sisters of Silence",
+        "Imperium of Man"
       ],
-      "summary": "Across the broken ruins of the Imperial Palace, scattered survivors sift through memory and ash to reckon with everything lost during the Siege."
+      "summary": "Walking through the scorched silence of the ruined Imperial Palace, a Sister of Silence gathers memory and ash to reckon with everything lost during the Siege."
     },
     {
       "id": "era-of-ruin-ex-libris",
@@ -7869,14 +9185,14 @@
         "year": 14,
         "sortYear": 30014.955,
         "isApproximate": false,
-        "notes": "Unpacked from Era of Ruin; chronicles the brutal orbital clearance of traitor stragglers around devastated Terra."
+        "notes": "Unpacked from Era of Ruin; chronicles the Adeptus Mechanicus cleansing Dark Mechanicum scrapcode and taint around Lion’s Gate."
       },
       "factions": [
-        "Imperium of Man",
-        "Imperial Fists",
-        "Ultramarines"
+        "Adeptus Mechanicus",
+        "Dark Mechanicum",
+        "Imperium of Man"
       ],
-      "summary": "Above the burning surface of Terra, loyalist void-fleets and orbital dockyards undertake the grim, methodical purge of Horus’s fleeing armada."
+      "summary": "In the devastated wreckage around Lion’s Gate Spaceport, loyalist tech-priests wage a perilous purge to eradicate lingering Dark Mechanicum taint and scrapcode."
     },
     {
       "id": "era-of-ruin-after-the-dawn",
@@ -8142,6 +9458,38 @@
       "summary": "Archivist Trazyn the Infinite and chronomancer Orikan the Diviner wage a petty, millennia-spanning rivalry over an ancient Necron vault on Serenade."
     },
     {
+      "id": "shadow-of-the-past-hh",
+      "title": "Shadow of the Past",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 18.4,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2018-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sons-of-the-emperor",
+        "title": "Sons of the Emperor",
+        "releaseDate": "2018-02-24"
+      },
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "c. M32 (Eye of Terror)",
+        "millennium": 32,
+        "year": 100,
+        "sortYear": 31100,
+        "isApproximate": true,
+        "notes": "Unpacked from Sons of the Emperor; set post-Heresy inside the Eye of Terror as a mutated, Warp-empowered Corvus Corax hunts Daemon Primarch Lorgar."
+      },
+      "factions": [
+        "Raven Guard",
+        "Word Bearers",
+        "Chaos"
+      ],
+      "summary": "Deep inside the Eye of Terror, Word Bearers constructing a temple to Chaos are stalked by a living shadow—Corvus Corax, come to settle his blood debt with Lorgar."
+    },
+    {
       "id": "i-am-slaughter",
       "title": "I Am Slaughter",
       "seriesId": "the-beast-arises",
@@ -8223,6 +9571,237 @@
         "Orks"
       ],
       "summary": "Captain Koorland invokes Rogal Dorn’s secret Last Wall Protocol as humanity’s fleets clash with the greenskin moon above Terra."
+    },
+    {
+      "id": "the-last-wall",
+      "title": "The Last Wall",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": 4,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2016-04-02",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "544.M32 (War of the Beast)",
+        "millennium": 32,
+        "year": 544,
+        "sortYear": 31544.6,
+        "isApproximate": false,
+        "notes": "Book 4 of The Beast Arises; Chapter Master Koorland invokes Rogal Dorn’s secret Last Wall protocol."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Black Templars",
+        "Crimson Fists",
+        "Orks"
+      ],
+      "summary": "With an Ork Attack Moon looming directly over Holy Terra, sole surviving Imperial Fist Koorland summons all successor Chapters of Dorn under the secret Last Wall protocol."
+    },
+    {
+      "id": "throneworld",
+      "title": "Throneworld",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": 5,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2016-05-07",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "544–545.M32 (War of the Beast)",
+        "millennium": 32,
+        "year": 544,
+        "sortYear": 31544.75,
+        "isApproximate": false,
+        "notes": "Book 5 of The Beast Arises; features the infamous Harlequin incursion into the Imperial Palace and the Proletarian Crusade."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Adeptus Custodes",
+        "Aeldari",
+        "Orks"
+      ],
+      "summary": "As panicked mobs launch a doomed Proletarian Crusade against the Ork moon above Terra, Eldar Harlequins infiltrate the Imperial Palace bearing a dire warning."
+    },
+    {
+      "id": "echoes-of-the-long-war",
+      "title": "Echoes of the Long War",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": 6,
+      "authors": [
+        "David Guymer"
+      ],
+      "releaseDate": "2016-06-04",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "545.M32 (War of the Beast)",
+        "millennium": 32,
+        "year": 545,
+        "sortYear": 31545.05,
+        "isApproximate": false,
+        "notes": "Book 6 of The Beast Arises; Imperial Fists successors form an unthinkable temporary truce with Iron Warriors against the Orks."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Black Templars",
+        "Iron Warriors",
+        "Orks"
+      ],
+      "summary": "Outmatched across the galaxy by the Beast’s Waaagh!, Space Marines of Dorn’s bloodline face the unthinkable—fighting alongside veteran Iron Warriors to survive."
+    },
+    {
+      "id": "the-hunt-for-vulkan",
+      "title": "The Hunt for Vulkan",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": 7,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2016-07-02",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "545.M32 (War of the Beast)",
+        "millennium": 32,
+        "year": 545,
+        "sortYear": 31545.2,
+        "isApproximate": false,
+        "notes": "Book 7 of The Beast Arises; Koorland discovers the lost Primarch Vulkan defending the world of Caldera."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Salamanders",
+        "Orks"
+      ],
+      "summary": "Desperate for a Primarch to rally the collapsing Imperium, Lord Commander Koorland tracks a legend to Caldera—and finds Vulkan standing lone vigil against the Orks."
+    },
+    {
+      "id": "the-beast-must-die",
+      "title": "The Beast Must Die",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": 8,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2016-07-30",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "545.M32 (First Invasion of Ullanor)",
+        "millennium": 32,
+        "year": 545,
+        "sortYear": 31545.35,
+        "isApproximate": false,
+        "notes": "Book 8 of The Beast Arises; Vulkan leads the first Imperial invasion of the Beast’s homeworld on Ullanor."
+      },
+      "factions": [
+        "Salamanders",
+        "Imperial Fists",
+        "Imperium of Man",
+        "Orks"
+      ],
+      "summary": "Returning to Terra only to push immediately for the enemy’s heart, Vulkan leads an Imperial armada to Ullanor—where the true scale of the Beast’s empire is revealed."
+    },
+    {
+      "id": "watchers-in-death",
+      "title": "Watchers in Death",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": 9,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2016-08-27",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "545.M32 (Founding of the Deathwatch)",
+        "millennium": 32,
+        "year": 545,
+        "sortYear": 31545.5,
+        "isApproximate": false,
+        "notes": "Book 9 of The Beast Arises; chronicles the founding of the Deathwatch and the Ordo Xenos."
+      },
+      "factions": [
+        "Deathwatch",
+        "Inquisition",
+        "Imperial Fists",
+        "Orks"
+      ],
+      "summary": "Following the disaster on Ullanor, Koorland and Inquisitor Wienand forge a permanent xenos-hunting brotherhood from every Space Marine Chapter: the Deathwatch."
+    },
+    {
+      "id": "the-last-son-of-dorn",
+      "title": "The Last Son of Dorn",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": 10,
+      "authors": [
+        "David Guymer"
+      ],
+      "releaseDate": "2016-09-24",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "545.M32 (War of the Beast)",
+        "millennium": 32,
+        "year": 545,
+        "sortYear": 31545.65,
+        "isApproximate": false,
+        "notes": "Book 10 of The Beast Arises; Koorland leads the newly founded Deathwatch on a second strike toward Ullanor."
+      },
+      "factions": [
+        "Deathwatch",
+        "Imperial Fists",
+        "Sisters of Silence",
+        "Orks"
+      ],
+      "summary": "Tracking down the forgotten Sisters of Silence to weaponize psychic nulls against Ork weirdboyz, Koorland prepares the Imperium’s desperate second assault on Ullanor."
+    },
+    {
+      "id": "shadow-of-ullanor",
+      "title": "Shadow of Ullanor",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": 11,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2016-10-29",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "545–546.M32 (Final Battle of Ullanor)",
+        "millennium": 32,
+        "year": 545,
+        "sortYear": 31545.8,
+        "isApproximate": false,
+        "notes": "Book 11 of The Beast Arises; the final battle against the Prime-Orks on Ullanor, leading directly into The Beheading."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Deathwatch",
+        "Sisters of Silence",
+        "Orks"
+      ],
+      "summary": "In the climactic storming of Ullanor’s gargantuan Ork capital, Koorland and the Deathwatch shatter the Beast’s psychic Waaagh!—at a devastating cost."
     },
     {
       "id": "the-beheading",
@@ -8416,6 +9995,33 @@
       "summary": "When an uncorrupted clone of Fulgrim awakens, Fabius Bile journeys to Trazyn’s museum world of Solemnace to secure the future of his Legion."
     },
     {
+      "id": "luther-first-of-the-fallen",
+      "title": "Luther: First of the Fallen",
+      "seriesId": "horus-heresy-characters",
+      "series": "Horus Heresy: Characters",
+      "seriesOrder": 2,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2021-03-27",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "age-of-imperium",
+      "inGameTime": {
+        "display": "c. M31 – M41 (Ten Millennia of Captivity)",
+        "millennium": 35,
+        "year": 0,
+        "sortYear": 34500,
+        "isApproximate": true,
+        "notes": "Book 2 of Horus Heresy: Characters; spans ten thousand years as successive Dark Angels Supreme Grand Masters interrogate Luther inside the Rock."
+      },
+      "factions": [
+        "Dark Angels",
+        "Fallen Angels"
+      ],
+      "summary": "Imprisoned in stasis deep beneath the Rock for ten millennia, Luther recounts the tragic history of Caliban and Lion El’Jonson to successive Dark Angels Supreme Grand Masters."
+    },
+    {
       "id": "fabius-bile-manflayer",
       "title": "Fabius Bile: Manflayer",
       "seriesId": "fabius-bile",
@@ -8444,6 +10050,38 @@
       "summary": "Cornered by vengeful Drukhari Haemonculi of the Thirteen Scars, Fabius Bile makes an unthinkable pact to protect his creations."
     },
     {
+      "id": "the-ancient-awaits",
+      "title": "The Ancient Awaits",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": 18.7,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2018-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sons-of-the-emperor",
+        "title": "Sons of the Emperor",
+        "releaseDate": "2018-02-24"
+      },
+      "eraId": "age-of-imperium",
+      "inGameTime": {
+        "display": "c. M38 (Ruins of Isstvan III)",
+        "millennium": 38,
+        "year": 500,
+        "sortYear": 37500,
+        "isApproximate": true,
+        "notes": "Unpacked from Sons of the Emperor; iconic confrontation between Loyalist Emperor’s Children Dreadnought Rylanor and Daemon Primarch Fulgrim on Isstvan III."
+      },
+      "factions": [
+        "Emperor's Children",
+        "Thousand Sons",
+        "Slaanesh"
+      ],
+      "summary": "After ten millennia waiting beneath the dead ash of Isstvan III with an unexploded virus bomb, Ancient Rylanor lures Fulgrim back for one final act of unyielding defiance."
+    },
+    {
       "id": "ahriman-eternal",
       "title": "Ahriman: Eternal",
       "seriesId": "ahriman",
@@ -8469,6 +10107,34 @@
         "Necrons"
       ],
       "summary": "As his Rubricae begin turning to silent dust once more, Ahriman seeks a Necron artifact capable of rewriting history."
+    },
+    {
+      "id": "ahriman-undying",
+      "title": "Ahriman: Undying",
+      "seriesId": "ahriman",
+      "series": "Ahriman",
+      "seriesOrder": 5,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2025-05-10",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "age-of-imperium",
+      "inGameTime": {
+        "display": "c. M38 – M40",
+        "millennium": 38,
+        "year": 200,
+        "sortYear": 38200,
+        "isApproximate": true,
+        "notes": "Book 5 of John French’s Ahriman series; directly follows Ahriman: Eternal as Ahriman collides with Necron chronomancers over the Pyrodomon."
+      },
+      "factions": [
+        "Thousand Sons",
+        "Necrons",
+        "Tzeentch"
+      ],
+      "summary": "Pursuing the Necron time-weapon he believes can undo the Rubric of Ahriman, Ahzek Ahriman wages a labyrinthine war of sorcery and temporal paradox against immortal tomb lords."
     },
     {
       "id": "krieg-novel",
@@ -9298,6 +10964,35 @@
       "summary": "Confronting daemonic horrors on Arthas Moloch, Farsight claims the mysterious Dawn Blade and severs ties with the T’au Empire."
     },
     {
+      "id": "farsight-blade-of-truth",
+      "title": "Farsight: Blade of Truth",
+      "seriesId": "farsight",
+      "series": "Farsight",
+      "seriesOrder": 3,
+      "authors": [
+        "Phil Kelly"
+      ],
+      "releaseDate": "2025-04-12",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 746–760.M41 (Farsight Enclaves)",
+        "millennium": 41,
+        "year": 748,
+        "sortYear": 40748,
+        "isApproximate": true,
+        "notes": "Book 3 of Phil Kelly’s Farsight trilogy; chronicles Commander Farsight defending the independent Farsight Enclaves against Imperial and Tyranid threats."
+      },
+      "factions": [
+        "T'au Empire",
+        "Farsight Enclaves",
+        "Tyranids",
+        "Imperium of Man"
+      ],
+      "summary": "Having severed ties with the Ethereal caste after Arthas Moloch, Commander Farsight and the Eight forge the destiny of the Farsight Enclaves against relentless alien and Imperial foes."
+    },
+    {
       "id": "gaunts-first-and-only",
       "title": "First and Only",
       "seriesId": "gaunts-ghosts",
@@ -9515,6 +11210,37 @@
       "summary": "The Ghosts protect the miraculously reborn Saint Sabbat on Herodor against nine elite Chaos assassins and a planetary invasion."
     },
     {
+      "id": "sw-apostles-creed",
+      "title": "Apostle's Creed",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 16.1,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2010-10-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-worlds-anthology",
+        "title": "Sabbat Worlds",
+        "releaseDate": "2010-10-26"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 773.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 773,
+        "sortYear": 40773.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Worlds anthology; follows Phantine Air Corps ace Vander Jagdea in aerial combat."
+      },
+      "factions": [
+        "Imperial Navy",
+        "Chaos"
+      ],
+      "summary": "High above a storm-wracked Sabbat front, a Phantine Air Corps fighter pilot hunts a notorious Chaos ace known as the Apostle."
+    },
+    {
       "id": "double-eagle",
       "title": "Double Eagle",
       "seriesId": "double-eagle",
@@ -9569,6 +11295,67 @@
       "summary": "Gaunt leads a twelve-man kill team onto the Chaos-occupied swamp world of Gereon to assassinate a defected Imperial Lord General."
     },
     {
+      "id": "sw-regicide",
+      "title": "Regicide",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 16.2,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2010-10-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-worlds-anthology",
+        "title": "Sabbat Worlds",
+        "releaseDate": "2010-10-26"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 774.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 774,
+        "sortYear": 40774.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Worlds anthology; examines an Astra Militarum campaign through the grim metaphor of regicide."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "In the mud and wire of the Sabbat Worlds front, Imperial officers confront the cold calculus of sacrificing pawns to hold a crumbling line."
+    },
+    {
+      "id": "sw-you-never-know",
+      "title": "You Never Know",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 16.3,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2010-10-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-worlds-anthology",
+        "title": "Sabbat Worlds",
+        "releaseDate": "2010-10-26"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 774.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 774,
+        "sortYear": 40774.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Worlds anthology; Gaunt’s Ghosts scouts face an eerie nocturnal encounter."
+      },
+      "factions": [
+        "Astra Militarum"
+      ],
+      "summary": "On a quiet patrol behind the Sabbat lines, Tanith troopers discover that the strangest dangers of the Crusade rarely announce themselves."
+    },
+    {
       "id": "gaunts-his-last-command",
       "title": "His Last Command",
       "seriesId": "gaunts-ghosts",
@@ -9594,6 +11381,68 @@
         "Blood Pact"
       ],
       "summary": "Returning from Gereon under suspicion of Chaos taint, Gaunt fights to reunite his fractured regiment amid the step-cities of Ancreon Sextus."
+    },
+    {
+      "id": "sw-copper-and-iron",
+      "title": "Copper and Iron",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 16.4,
+      "authors": [
+        "Nik Vincent"
+      ],
+      "releaseDate": "2010-10-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-worlds-anthology",
+        "title": "Sabbat Worlds",
+        "releaseDate": "2010-10-26"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 775.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 775,
+        "sortYear": 40775.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Worlds anthology; follows an Imperial armored crew in the Sabbat Worlds Crusade."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Trapped inside a battered tank amid urban ruins, an Imperial Guard crew fights to hold its nerve against encroaching Archenemy infantry."
+    },
+    {
+      "id": "sw-blueblood",
+      "title": "Blueblood",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 16.5,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2010-10-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-worlds-anthology",
+        "title": "Sabbat Worlds",
+        "releaseDate": "2010-10-26"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 775.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 775,
+        "sortYear": 40775.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Worlds anthology; spotlights the aristocratic Royal Volpone Bluebloods."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Caught in a desperate siege, proud officers of the Royal Volpone 50th must prove their aristocratic pedigree in blood and mud."
     },
     {
       "id": "gaunts-armour-of-contempt",
@@ -9623,6 +11472,68 @@
       "summary": "Returning in force to liberate Gereon, Dalin Criid experiences the terrifying meat-grinder of an Imperial Guard planetary landing."
     },
     {
+      "id": "sw-headstone-hammerstone",
+      "title": "The Headstone and the Hammerstone Kings",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 16.6,
+      "authors": [
+        "Matthew Farrer"
+      ],
+      "releaseDate": "2010-10-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-worlds-anthology",
+        "title": "Sabbat Worlds",
+        "releaseDate": "2010-10-26"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 776.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 776,
+        "sortYear": 40776.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Worlds anthology; explores local myth and Imperial conquest on a Sabbat Crusade world."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Imperium of Man"
+      ],
+      "summary": "Amid ancient monumental ruins on a contested Sabbat world, Imperial troopers uncover the lingering resonance of a forgotten pre-Crusade legend."
+    },
+    {
+      "id": "sw-a-good-man",
+      "title": "A Good Man",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 16.7,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2010-10-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-worlds-anthology",
+        "title": "Sabbat Worlds",
+        "releaseDate": "2010-10-26"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 776.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 776,
+        "sortYear": 40776.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Worlds anthology; explores the moral weight of a Commissar’s duty on the Sabbat front."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Assigned to a battered regiment on a bitter Crusade theater, a Commissar learns how thin the line is between inspiring men and breaking them."
+    },
+    {
       "id": "gaunts-only-in-death",
       "title": "Only in Death",
       "seriesId": "gaunts-ghosts",
@@ -9648,6 +11559,66 @@
         "Blood Pact"
       ],
       "summary": "Posted to a remote desert fortress on Jago, the Ghosts endure relentless Blood Pact assaults while phantom voices whisper through the stone halls."
+    },
+    {
+      "id": "sw-the-iron-star",
+      "title": "The Iron Star",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 16.8,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2010-10-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-worlds-anthology",
+        "title": "Sabbat Worlds",
+        "releaseDate": "2010-10-26"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "777.M41 (Aftermath of Jago)",
+        "millennium": 41,
+        "year": 777,
+        "sortYear": 40777.4,
+        "isApproximate": false,
+        "notes": "Unpacked from Sabbat Worlds anthology; directly bridges Only in Death and Blood Pact as Ibram Gaunt recovers from blinding wounds."
+      },
+      "factions": [
+        "Astra Militarum"
+      ],
+      "summary": "Recovering in a military hospitaller after the nightmare of Hinzerhaus, Colonel-Commissar Ibram Gaunt confronts his grief and prepares to lead the Ghosts once more."
+    },
+    {
+      "id": "sc-family",
+      "title": "Family",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.01,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 778.M41 (Balhaut)",
+        "millennium": 41,
+        "year": 778,
+        "sortYear": 40778.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; follows the Tanith First-and-Only during garrison duty."
+      },
+      "factions": [
+        "Astra Militarum"
+      ],
+      "summary": "Away from the front lines, troopers of the Tanith First-and-Only navigate the fragile bonds of adopted family forged through years of war."
     },
     {
       "id": "titanicus",
@@ -9678,6 +11649,68 @@
       "summary": "Legio Invicta deploys to defend Forge World Orestes against Chaos Titans while a religious schism threatens the Mechanicus from within."
     },
     {
+      "id": "sc-the-inheritor-king",
+      "title": "The Inheritor King",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.02,
+      "authors": [
+        "Matthew Farrer"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 778.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 778,
+        "sortYear": 40778.2,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; political and military intrigue along the Crusade frontier."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Chaos"
+      ],
+      "summary": "As Imperial liberating armies sweep through a reclaimed sub-sector, old dynastic loyalties clash with the Crusade’s unforgiving demands."
+    },
+    {
+      "id": "sc-the-blood-bound",
+      "title": "The Blood Bound",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.03,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 778.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 778,
+        "sortYear": 40778.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; features Space Marines of the Iron Snakes battling the Blood Pact."
+      },
+      "factions": [
+        "Space Marines",
+        "Chaos"
+      ],
+      "summary": "A squad of Iron Snakes Space Marines deploys against disciplined Blood Pact shock troops in a savage close-quarters battle."
+    },
+    {
       "id": "gaunts-blood-pact",
       "title": "Blood Pact",
       "seriesId": "gaunts-ghosts",
@@ -9703,6 +11736,283 @@
         "Blood Pact"
       ],
       "summary": "Pulled off the front lines on Balhaut, the Ghosts face a deadly Blood Pact assassination squad hunting a high-value Chaos defector."
+    },
+    {
+      "id": "sc-arnogaur",
+      "title": "Arnogaur",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.04,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 779.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 779,
+        "sortYear": 40779.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; tells a chilling story from inside the ranks of the Chaos Sons of Sek."
+      },
+      "factions": [
+        "Chaos",
+        "Astra Militarum"
+      ],
+      "summary": "Through the eyes of a loyal warrior of Anakwanar Sek’s armies, the brutal discipline and dark devotion of the Archenemy come vividly to life."
+    },
+    {
+      "id": "sc-cell",
+      "title": "Cell",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.05,
+      "authors": [
+        "Nik Vincent"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 779.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 779,
+        "sortYear": 40779.2,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; espionage and resistance beneath Archenemy occupation."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Chaos"
+      ],
+      "summary": "Operating behind enemy lines on an occupied world, an underground Imperial resistance cell risks exposure to pass vital intelligence to Crusade command."
+    },
+    {
+      "id": "sc-tempest",
+      "title": "Tempest",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.06,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 779.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 779,
+        "sortYear": 40779.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; Dan Abnett’s tale of a storm-lashed Crusade engagement."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Caught in a violent planetary tempest during a Sabbat Worlds advance, Imperial soldiers fight both the elements and an unseen Chaos ambush."
+    },
+    {
+      "id": "sc-garden-of-ghosts",
+      "title": "Garden of Ghosts",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.07,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 780.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 780,
+        "sortYear": 40780.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; explores the haunted aftermath of an Imperial siege."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Patrolling a blasted necropolis reclaimed from the Archenemy, Imperial troopers discover that the battlefield still harbors deadly remnants."
+    },
+    {
+      "id": "sc-son-of-sek",
+      "title": "Son of Sek",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.08,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 780.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 780,
+        "sortYear": 40780.2,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; delves into the occult warfare of Anakwanar Sek’s elite cultists."
+      },
+      "factions": [
+        "Chaos"
+      ],
+      "summary": "Initiated into the whispered mysteries of Anakwanar Sek, a Chaos warrior confronts the terrifying price of the Anarch’s favor."
+    },
+    {
+      "id": "sc-the-deeper-wounds",
+      "title": "The Deeper Wounds",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.09,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 781.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 781,
+        "sortYear": 40781.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; psychological horror amid the grueling Crusade."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Inside a field hospital far from the front, medicae staff realize that the corruption brought back by wounded troopers runs deeper than flesh."
+    },
+    {
+      "id": "sc-ghosts-and-bad-shadows",
+      "title": "Ghosts and Bad Shadows",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.1,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 782.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 782,
+        "sortYear": 40782.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; follows Gaunt’s Ghosts during a tense reconnaissance mission."
+      },
+      "factions": [
+        "Astra Militarum"
+      ],
+      "summary": "Moving through mist-shrouded ruins, Tanith scouts confront sinister shadows that test even the Ghosts’ legendary woodland stealth."
+    },
+    {
+      "id": "sc-viduity",
+      "title": "Viduity",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.11,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 783.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 783,
+        "sortYear": 40783.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; focuses on the camp followers and widows of the Tanith First-and-Only."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Imperium of Man"
+      ],
+      "summary": "Behind the marching columns of Gaunt’s Ghosts, the regiment’s camp followers endure quiet loss and fiercely protect their own."
+    },
+    {
+      "id": "sc-killbox",
+      "title": "Killbox",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 17.12,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2014-12-09",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-crusade-anthology",
+        "title": "Sabbat Crusade",
+        "releaseDate": "2014-12-09"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 786.M41 (Pre-Salvation’s Reach)",
+        "millennium": 41,
+        "year": 786,
+        "sortYear": 40786.5,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat Crusade anthology; prelude to Salvation’s Reach featuring Mkoll and the Ghosts in live-fire training."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Space Marines"
+      ],
+      "summary": "During an intense shipboard kill-house exercise ahead of Salvation’s Reach, Chief Scout Oan Mkoll faces off against a visiting Space Marine."
     },
     {
       "id": "gaunts-salvations-reach",
@@ -9787,6 +12097,284 @@
       "summary": "As Anarch Sek’s forces close in on Warmaster Macaroth on Urdesh, the Ghosts uncover a monstrous secret hidden among their own ranks."
     },
     {
+      "id": "swar-this-is-what-victory-feels-like",
+      "title": "This is What Victory Feels Like (Forever the Same)",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.01,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "792.M41 (Aftermath of Urdesh)",
+        "millennium": 41,
+        "year": 792,
+        "sortYear": 40792.2,
+        "isApproximate": false,
+        "notes": "Unpacked from Sabbat War anthology; picks up immediately after The Anarch as the Ghosts reckon with their devastating losses on Urdesh."
+      },
+      "factions": [
+        "Astra Militarum"
+      ],
+      "summary": "In the hollow quiet following the bloody triumph on Urdesh, the surviving Tanith Ghosts confront the staggering price of victory."
+    },
+    {
+      "id": "swar-whose-voice-is-heard-no-more",
+      "title": "Whose Voice is Heard No More",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.02,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 792.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 792,
+        "sortYear": 40792.25,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat War anthology; explores the toll of the Crusade on Imperial vox and command lines."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Listening to fading distress calls across a contested Sabbat warzone, Imperial troops struggle to separate genuine survivors from Warp-born deception."
+    },
+    {
+      "id": "swar-glory-flight",
+      "title": "Glory Flight",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.03,
+      "authors": [
+        "Robert Rath"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 792.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 792,
+        "sortYear": 40792.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat War anthology; high-altitude Imperial Navy dogfighting over the Sabbat front."
+      },
+      "factions": [
+        "Imperial Navy",
+        "Chaos"
+      ],
+      "summary": "Scrambled on a desperate escort mission through flak-choked skies, Imperial Navy pilots push their Thunderbolts to the breaking point."
+    },
+    {
+      "id": "swar-the-death-of-the-prophet",
+      "title": "The Death of the Prophet",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.04,
+      "authors": [
+        "Marc Collins"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 792.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 792,
+        "sortYear": 40792.35,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat War anthology; chronicles a strike against a fanatical Archenemy demagogue."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Sent deep into Archenemy territory to silence a charismatic Chaos prophet, Imperial operatives discover that ideas are far harder to kill than men."
+    },
+    {
+      "id": "swar-nineteen-three-coreward",
+      "title": "Nineteen-Three Coreward, Resolved",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.05,
+      "authors": [
+        "Matthew Farrer"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 792.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 792,
+        "sortYear": 40792.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat War anthology; explores the labyrinthine bureaucracy and hidden campaigns of the Sabbat Crusade."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Astra Militarum"
+      ],
+      "summary": "A dry Crusade administrative file conceals the harrowing human sacrifice required to close a single contested coordinate on the Sabbat war map."
+    },
+    {
+      "id": "swar-the-tomb-of-vichres",
+      "title": "The Tomb of Vichres",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.06,
+      "authors": [
+        "Justin D. Hill"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 792.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 792,
+        "sortYear": 40792.45,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat War anthology; Imperial troops battle Chaos raiders inside an ancient shrine."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Trapped inside a crumbling mausoleum during a Sabbat Worlds offensive, Imperial guardsmen make a desperate stand against relentless Chaos cultists."
+    },
+    {
+      "id": "swar-deep",
+      "title": "Deep",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.07,
+      "authors": [
+        "Edoardo Albert"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 792.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 792,
+        "sortYear": 40792.5,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat War anthology; subterranean tunnel warfare on a contested Sabbat world."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Descending into pitch-black mine shafts beneath the trenches, Imperial sappers wage a claustrophobic war against Archenemy tunnelers."
+    },
+    {
+      "id": "swar-armaduke",
+      "title": "Armaduke",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.08,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 792.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 792,
+        "sortYear": 40792.55,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat War anthology; follows a legendary Imperial war machine and its crew in the Sabbat Crusade."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Pushing an ancient, scarred super-heavy armored vehicle into the teeth of an Archenemy counterattack, a veteran crew refuses to abandon its iron steed."
+    },
+    {
+      "id": "swar-indomitable-spirit",
+      "title": "Indomitable Spirit",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.09,
+      "authors": [
+        "Rachel Harrison"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "c. 792.M41 (Sabbat Worlds Crusade)",
+        "millennium": 41,
+        "year": 792,
+        "sortYear": 40792.6,
+        "isApproximate": true,
+        "notes": "Unpacked from Sabbat War anthology; explores resilience and faith among Astra Militarum soldiers on the Sabbat front."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Cut off from reinforcements during a brutal Chaos bombardment, a beleaguered Astra Militarum platoon clings to defiance and comradeship."
+    },
+    {
       "id": "interceptor-city",
       "title": "Interceptor City",
       "seriesId": "double-eagle",
@@ -9812,6 +12400,36 @@
         "Chaos"
       ],
       "summary": "Veteran fighter ace Bree Jagdea returns to the cockpit to fly perilous close-quarters urban dogfights inside the vast hive-canyons of Vesperus."
+    },
+    {
+      "id": "swar-from-there-to-here",
+      "title": "From There to Here",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": 18.1,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2021-08-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sabbat-war-anthology",
+        "title": "Sabbat War",
+        "releaseDate": "2021-08-21"
+      },
+      "eraId": "early-mid-m41",
+      "inGameTime": {
+        "display": "793.M41 (Post-Urdesh)",
+        "millennium": 41,
+        "year": 793,
+        "sortYear": 40793,
+        "isApproximate": false,
+        "notes": "Unpacked from Sabbat War anthology; Dan Abnett’s closing Sabbat War piece setting up the next phase of the Crusade."
+      },
+      "factions": [
+        "Astra Militarum"
+      ],
+      "summary": "Tracing the long road from the burning forests of Tanith to the shattered aftermath of Urdesh, Gaunt’s Ghosts steel themselves for the battles still ahead."
     },
     {
       "id": "siege-of-vraks",
@@ -9842,6 +12460,61 @@
       "summary": "Follows the Death Korps of Krieg through seventeen years of attrition, trench horror, and daemonic escalation on the rebel armoury world of Vraks."
     },
     {
+      "id": "cain-fight-or-flight",
+      "title": "Fight or Flight",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 0.1,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2002-11-01",
+      "medium": "Short Story",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "919.M41 (Desolatia IV)",
+        "millennium": 41,
+        "year": 919,
+        "sortYear": 40919,
+        "isApproximate": false,
+        "notes": "First published Ciaphas Cain story; recounts how young Commissar Cain accidentally became a Hero of the Imperium while fleeing Tyranids."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Tyranids"
+      ],
+      "summary": "Attempting to flee a Tyranid swarm in a Salamander scout vehicle with his aide Jurgen, young Commissar Ciaphas Cain accidentally blunders into ambushing a flanking brood—launching his unwanted heroic reputation."
+    },
+    {
+      "id": "cain-echoes-of-the-tomb",
+      "title": "Echoes of the Tomb",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 0.3,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2004-06-01",
+      "medium": "Short Story",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "921.M41 (Interitus Prime)",
+        "millennium": 41,
+        "year": 921,
+        "sortYear": 40921,
+        "isApproximate": false,
+        "notes": "Cain’s harrowing first encounter with Necrons while serving with the Valhallan 12th Field Artillery."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Necrons",
+        "Adeptus Mechanicus"
+      ],
+      "summary": "Investigating a silent Mechanicus excavation with Tech-Priest Felicia Tayber, Ciaphas Cain stumbles straight into an awakening Necron tomb."
+    },
+    {
       "id": "cain-death-or-glory",
       "title": "Death or Glory",
       "seriesId": "ciaphas-cain",
@@ -9867,6 +12540,34 @@
         "Orks"
       ],
       "summary": "Stranded behind Ork lines on Perlia with only his aide Jurgen, a young Commissar Ciaphas Cain accidentally builds a makeshift army and slays an Ork Warboss."
+    },
+    {
+      "id": "cain-the-beguiling",
+      "title": "The Beguiling",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 0.2,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2003-08-01",
+      "medium": "Short Story",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 924.M41 (Slawkenberg)",
+        "millennium": 41,
+        "year": 924,
+        "sortYear": 40924,
+        "isApproximate": true,
+        "notes": "Cain and Jurgen confront a Slaaneshi cult disguised as a charitable sanctuary."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Slaanesh",
+        "Chaos"
+      ],
+      "summary": "Seeking a comfortable billet away from the front on Slawkenberg, Ciaphas Cain walks straight into a Slaaneshi daemonette’s trap—saved only by Jurgen’s psychic blank aura."
     },
     {
       "id": "cain-for-the-emperor",
@@ -9925,6 +12626,33 @@
       "summary": "Attempting to avoid an Ork assault by hiding in ice caverns, Ciaphas Cain and Jurgen accidentally awaken a hidden Necron Tomb."
     },
     {
+      "id": "cain-sector-thirteen",
+      "title": "Sector Thirteen",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 1.5,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2005-09-01",
+      "medium": "Short Story",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 930.M41",
+        "millennium": 41,
+        "year": 930,
+        "sortYear": 40930,
+        "isApproximate": true,
+        "notes": "Cain and the Valhallan 597th uncover a Genestealer threat while on garrison duty."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Genestealer Cults"
+      ],
+      "summary": "Hoping for an easy garrison tour with the Valhallan 597th, Cain ends up hunting rogue Genestealers through an abandoned industrial sector."
+    },
+    {
       "id": "cain-traitors-hand",
       "title": "The Traitor's Hand",
       "seriesId": "ciaphas-cain",
@@ -9953,6 +12681,33 @@
       "summary": "Deployed to Adumbria during a Chaos raid, Cain uncovers a hidden Slaaneshi ritual aiming to summon a Daemon Princess."
     },
     {
+      "id": "cain-traitors-gambit",
+      "title": "Traitor's Gambit",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 3.5,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2009-09-01",
+      "medium": "Short Story",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 932.M41",
+        "millennium": 41,
+        "year": 932,
+        "sortYear": 40932,
+        "isApproximate": true,
+        "notes": "Ciaphas Cain uncovers a Chaos conspiracy during an Imperial diplomacy mission."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Tasked with escorting Imperial dignitaries, Commissar Cain smells treachery and once again improvises his way out of mortal peril."
+    },
+    {
       "id": "cain-duty-calls",
       "title": "Duty Calls",
       "seriesId": "ciaphas-cain",
@@ -9979,6 +12734,141 @@
         "Tyranids"
       ],
       "summary": "While fending off a Tyranid splinter fleet on Periremunda, Cain is pulled into Amberley Vail’s hunt for a rogue religious cult."
+    },
+    {
+      "id": "cain-dead-in-the-water",
+      "title": "Dead in the Water",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 5.5,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2011-05-01",
+      "medium": "Audio Drama",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 934.M41",
+        "millennium": 41,
+        "year": 934,
+        "sortYear": 40934,
+        "isApproximate": true,
+        "notes": "First Ciaphas Cain audio drama; riverine ambush on a jungle death world."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Sailing down a treacherous jungle river aboard an Imperial gunboat, Ciaphas Cain and Jurgen must survive a deadly Chaos ambush."
+    },
+    {
+      "id": "cain-a-mug-of-recaff",
+      "title": "A Mug of Recaff",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 5.6,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2012-03-01",
+      "medium": "Short Story",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 934.M41",
+        "millennium": 41,
+        "year": 934,
+        "sortYear": 40934.3,
+        "isApproximate": true,
+        "notes": "Told from Gunner Ferik Jurgen’s refreshingly literal perspective as he fetches Cain a mug of recaff during a battle."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Genestealer Cults"
+      ],
+      "summary": "Determined simply to bring Commissar Cain a hot mug of recaff, loyal aide Ferik Jurgen casually eliminates a deadly ambush along the way."
+    },
+    {
+      "id": "cain-the-smallest-detail",
+      "title": "The Smallest Detail",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 5.7,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2012-06-01",
+      "medium": "Short Story",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 935.M41",
+        "millennium": 41,
+        "year": 935,
+        "sortYear": 40935,
+        "isApproximate": true,
+        "notes": "Another Jurgen-perspective tale showcasing his unshakeable devotion to duty."
+      },
+      "factions": [
+        "Astra Militarum"
+      ],
+      "summary": "Even in the middle of a chaotic military campaign, Gunner Jurgen’s meticulous attention to mundane details saves Ciaphas Cain’s neck once again."
+    },
+    {
+      "id": "cain-the-little-things",
+      "title": "The Little Things",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 5.8,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2012-08-01",
+      "medium": "Short Story",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 935.M41",
+        "millennium": 41,
+        "year": 935,
+        "sortYear": 40935.4,
+        "isApproximate": true,
+        "notes": "Short story capturing Cain and Amberley Vail off-duty before trouble inevitably strikes."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Inquisition"
+      ],
+      "summary": "Enjoying a rare quiet evening away from the front lines, Ciaphas Cain discovers that peace never lasts long when Inquisitor Amberley Vail is involved."
+    },
+    {
+      "id": "cain-old-soldiers-never-die",
+      "title": "Old Soldiers Never Die",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 6.5,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2012-06-01",
+      "medium": "Novella",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 936.M41 (Perlia)",
+        "millennium": 41,
+        "year": 936,
+        "sortYear": 40936,
+        "isApproximate": true,
+        "notes": "Ciaphas Cain novella pitting the Valhallan 597th against a Nurgle zombie plague."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Nurgle",
+        "Chaos"
+      ],
+      "summary": "When a gruesome plague turns dead Imperial citizens into shambling horrors on a frontier world, Ciaphas Cain leads the Valhallan 597th to find its heretical source."
     },
     {
       "id": "cain-emperors-finest",
@@ -10066,6 +12956,33 @@
       "summary": "Cain brokers an uneasy truce with the T’au Empire to stop an approaching Tyranid splinter fleet—while something sinister lurks on a Mechanicus forge world."
     },
     {
+      "id": "cain-the-devil-you-know",
+      "title": "The Devil You Know",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 9.5,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2014-06-01",
+      "medium": "Audio Drama",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 940.M41",
+        "millennium": 41,
+        "year": 940,
+        "sortYear": 40940,
+        "isApproximate": true,
+        "notes": "Second Ciaphas Cain audio drama; Cain crosses paths with Drukhari raiders."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Drukhari"
+      ],
+      "summary": "Investigating mysterious disappearances on an Imperial frontier world, Commissar Cain and Jurgen run headlong into a sadistic Drukhari raid."
+    },
+    {
       "id": "hb-old-bale-eye",
       "title": "Old Bale Eye",
       "seriesId": "hammer-and-bolter",
@@ -10095,6 +13012,63 @@
         "Astra Militarum"
       ],
       "summary": "An aged Ork tells young boyz the terrifying greenskin legend of Commissar Sebastian Yarrick—Old Bale Eye—during the Second War for Armageddon."
+    },
+    {
+      "id": "cain-choose-your-enemies",
+      "title": "Choose Your Enemies",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 10,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2018-09-15",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 941.M41 (Drechia & Ironfound)",
+        "millennium": 41,
+        "year": 941,
+        "sortYear": 40941,
+        "isApproximate": true,
+        "notes": "Book 10 of Ciaphas Cain; Cain battles Genestealer Cults, Aeldari raiders, and a Chaos plot on a forge world."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Aeldari",
+        "Genestealer Cults",
+        "Chaos"
+      ],
+      "summary": "Dispatched with the Valhallan 597th to quell a mining uprising, Ciaphas Cain finds himself caught between Eldar pirates, Genestealers, and an ancient Chaos threat."
+    },
+    {
+      "id": "cain-vainglorious",
+      "title": "Vainglorious",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": 11,
+      "authors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2023-08-26",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 942.M41 (Forge World Desesperado)",
+        "millennium": 41,
+        "year": 942,
+        "sortYear": 40942,
+        "isApproximate": true,
+        "notes": "Book 11 of Ciaphas Cain; Cain and the Valhallan 597th defend a Mechanicus forge world from a hidden xenos and heretek threat."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Adeptus Mechanicus",
+        "Necrons"
+      ],
+      "summary": "Hoping for a quiet refit on a friendly forge world, Ciaphas Cain and the Valhallan 597th instead stumble into a deadly Mechanicus conspiracy and awakening horrors."
     },
     {
       "id": "brothers-of-the-snake",
@@ -10315,6 +13289,61 @@
       "summary": "Young farmboy Arvin Larn is misdirected by bureaucratic error to the besieged world of Broucheroc, where a Guardsman’s average life expectancy is fifteen hours."
     },
     {
+      "id": "sons-of-fenris",
+      "title": "Sons of Fenris",
+      "seriesId": "space-wolf",
+      "series": "Space Wolf",
+      "seriesOrder": 5,
+      "authors": [
+        "Lee Lightner"
+      ],
+      "releaseDate": "2007-01-30",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 990.M41",
+        "millennium": 41,
+        "year": 990,
+        "sortYear": 40990.1,
+        "isApproximate": true,
+        "notes": "Book 5 of the Space Wolf / Ragnar Blackmane series; Ragnar serves on Hyades and confronts a bitter feud with the Dark Angels."
+      },
+      "factions": [
+        "Space Wolves",
+        "Dark Angels",
+        "Chaos Space Marines"
+      ],
+      "summary": "Returning from Terra to rejoin his brothers on Hyades, Ragnar Blackmane uncovers a Chaos plot designed to ignite open bloodshed between the Space Wolves and Dark Angels."
+    },
+    {
+      "id": "asurmen-the-darker-road",
+      "title": "Asurmen: The Darker Road",
+      "seriesId": "phoenix-lords",
+      "series": "The Phoenix Lords",
+      "seriesOrder": 1.5,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2017-02-18",
+      "medium": "Audio Drama",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 990.M41",
+        "millennium": 41,
+        "year": 990,
+        "sortYear": 40990.4,
+        "isApproximate": true,
+        "notes": "Companion audio drama to Gav Thorpe’s Phoenix Lords novels; follows Asurmen intervening on an Imperial world to preserve an Aeldari prophecy."
+      },
+      "factions": [
+        "Aeldari",
+        "Imperium of Man"
+      ],
+      "summary": "Appearing like a mythic specter on a beleaguered human world, Phoenix Lord Asurmen walks a razor-thin path of bloodshed and mercy to avert a distant Craftworld disaster."
+    },
+    {
       "id": "fire-warrior-game",
       "title": "Warhammer 40,000: Fire Warrior",
       "seriesId": null,
@@ -10371,6 +13400,33 @@
       "summary": "When an awakening Necron tomb threatens a hive world, the emotionless Death Korps of Krieg deploy to wage an apocalyptic war of attrition."
     },
     {
+      "id": "wolfs-honour",
+      "title": "Wolf's Honour",
+      "seriesId": "space-wolf",
+      "series": "Space Wolf",
+      "seriesOrder": 6,
+      "authors": [
+        "Lee Lightner"
+      ],
+      "releaseDate": "2008-03-25",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 992.M41",
+        "millennium": 41,
+        "year": 992,
+        "sortYear": 40992,
+        "isApproximate": true,
+        "notes": "Book 6 of the Space Wolf / Ragnar Blackmane series; concludes Ragnar’s early saga with a decisive clash against the Thousand Sons."
+      },
+      "factions": [
+        "Space Wolves",
+        "Thousand Sons"
+      ],
+      "summary": "Hunting his Thousand Sons nemesis Madox to recover the stolen Spear of Russ, Ragnar Blackmane risks everything to reclaim his honor and defend Fenris."
+    },
+    {
       "id": "warhammer-crime-bloodlines",
       "title": "Bloodlines",
       "seriesId": "warhammer-crime",
@@ -10395,6 +13451,242 @@
         "Imperium of Man"
       ],
       "summary": "World-weary Probator Agusto Zidarov investigates a missing corporate heir in the rain-soaked slums and spires of Varangantua."
+    },
+    {
+      "id": "wc-aberrant",
+      "title": "Aberrant",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 6.1,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2020-08-15",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "no-good-men",
+        "title": "No Good Men",
+        "releaseDate": "2020-08-15"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 993.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 993,
+        "sortYear": 40993.1,
+        "isApproximate": true,
+        "notes": "Unpacked from No Good Men; features Probator Agusto Zidarov from Bloodlines."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Probator Agusto Zidarov investigates a strange disappearance in Varangantua that points toward illicit genetic tampering."
+    },
+    {
+      "id": "wc-exit-wound",
+      "title": "Exit Wound",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 6.2,
+      "authors": [
+        "Darius Hinks"
+      ],
+      "releaseDate": "2020-08-15",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "no-good-men",
+        "title": "No Good Men",
+        "releaseDate": "2020-08-15"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 993.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 993,
+        "sortYear": 40993.15,
+        "isApproximate": true,
+        "notes": "Unpacked from No Good Men; noir thriller in Varangantua’s lower districts."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "A hired killer in Varangantua takes one final contract that spirals into double-crosses across the hive’s shadowed alleys."
+    },
+    {
+      "id": "wc-the-view-from-olympus",
+      "title": "The View from Olympus",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 6.3,
+      "authors": [
+        "Gareth Hanrahan"
+      ],
+      "releaseDate": "2020-08-15",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "no-good-men",
+        "title": "No Good Men",
+        "releaseDate": "2020-08-15"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 993.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 993,
+        "sortYear": 40993.2,
+        "isApproximate": true,
+        "notes": "Unpacked from No Good Men; probes the lethal decadence of Varangantua’s elite spires."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "High above the smog of Varangantua, a murder inside an exclusive spire tower reveals how cheaply the rich value human lives."
+    },
+    {
+      "id": "wc-impurities",
+      "title": "Impurities",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 6.4,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2020-08-15",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "no-good-men",
+        "title": "No Good Men",
+        "releaseDate": "2020-08-15"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 993.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 993,
+        "sortYear": 40993.25,
+        "isApproximate": true,
+        "notes": "Unpacked from No Good Men; investigates tainted narcotics flooding Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Tracking a lethal batch of street stimms through Varangantua’s underbelly, an enforcer uncovers a sinister industrial supplier."
+    },
+    {
+      "id": "wc-no-use-for-good-men",
+      "title": "No Use for Good Men",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 6.5,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2020-08-15",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "no-good-men",
+        "title": "No Good Men",
+        "releaseDate": "2020-08-15"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 993.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 993,
+        "sortYear": 40993.3,
+        "isApproximate": true,
+        "notes": "Unpacked from No Good Men; features Probator Symeon Noctis from Flesh and Steel."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Probator Symeon Noctis takes on a hopeless case in Varangantua where doing the right thing carries the steepest penalty."
+    },
+    {
+      "id": "wc-cold-cases",
+      "title": "Cold Cases",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 6.6,
+      "authors": [
+        "Marc Collins"
+      ],
+      "releaseDate": "2020-08-15",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "no-good-men",
+        "title": "No Good Men",
+        "releaseDate": "2020-08-15"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 993.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 993,
+        "sortYear": 40993.35,
+        "isApproximate": true,
+        "notes": "Unpacked from No Good Men; introduces Probator Quillion Drask ahead of Grim Repast."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Reopening an unsolved file buried in Varangantua’s archives, Probator Quillion Drask stirs up a killer who never stopped hunting."
+    },
+    {
+      "id": "wc-against-the-grain",
+      "title": "Against the Grain",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 6.7,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2020-08-15",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "no-good-men",
+        "title": "No Good Men",
+        "releaseDate": "2020-08-15"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 993.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 993,
+        "sortYear": 40993.4,
+        "isApproximate": true,
+        "notes": "Unpacked from No Good Men; food-supply conspiracy in the sprawling hive city of Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "A routine inspection of Varangantua’s grain silos uncovers a deadly black-market racket feeding on the hive’s starving millions."
+    },
+    {
+      "id": "dredge-runners",
+      "title": "Dredge Runners",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 1.5,
+      "authors": [
+        "Alec Worley"
+      ],
+      "releaseDate": "2020-08-15",
+      "medium": "Audio Drama",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 993.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 993,
+        "sortYear": 40993.5,
+        "isApproximate": true,
+        "notes": "Warhammer Crime audio drama introducing Ratling sniper Baggit and Ogryn Clodde ahead of The Wraithbone Phoenix."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Ex-Imperial Guard deserters Baggit and Clodde take a shady smuggling job through the sump-tunnels of Varangantua—and walk straight into gang warfare."
     },
     {
       "id": "warhammer-crime-flesh-and-steel",
@@ -10424,6 +13716,186 @@
       "summary": "Disgraced noble Probator Symeon Noctis partners with Mechanicus Investigator Rho-1 Lux to track rogue servitors murdering citizens across the hive."
     },
     {
+      "id": "wc-bleedout",
+      "title": "Bleedout",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 7.1,
+      "authors": [
+        "Robert Rath"
+      ],
+      "releaseDate": "2021-08-14",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "broken-city",
+        "title": "Broken City",
+        "releaseDate": "2021-08-14"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 994.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 994,
+        "sortYear": 40994.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Broken City; gritty novella following a disgraced chirurgeon entangled in Varangantua’s black-market organ trade."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Operating an illicit back-alley clinic in Varangantua, an underground medicae gets pulled into a deadly syndicate war over stolen augmetics."
+    },
+    {
+      "id": "wc-the-verdant-sun",
+      "title": "The Verdant Sun",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 7.2,
+      "authors": [
+        "Gary Kloster"
+      ],
+      "releaseDate": "2021-08-14",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "broken-city",
+        "title": "Broken City",
+        "releaseDate": "2021-08-14"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 994.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 994,
+        "sortYear": 40994.15,
+        "isApproximate": true,
+        "notes": "Unpacked from Broken City; mystery set around an exclusive conservatory in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "A murder inside a rare botanical sanctuary exposes venomous rivalries among Varangantua’s merchant houses."
+    },
+    {
+      "id": "wc-sanctioner",
+      "title": "Sanctioner",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 7.3,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2021-08-14",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "broken-city",
+        "title": "Broken City",
+        "releaseDate": "2021-08-14"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 994.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 994,
+        "sortYear": 40994.2,
+        "isApproximate": true,
+        "notes": "Unpacked from Broken City; follows an enforcer navigating Varangantua’s brutal street justice."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Caught between precinct politics and syndicate muscle, a Varangantua Sanctioner learns how little law actually survives past the city’s lower tiers."
+    },
+    {
+      "id": "wc-old-instincts",
+      "title": "Old Instincts",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 7.4,
+      "authors": [
+        "Jonathan D. Beer"
+      ],
+      "releaseDate": "2021-08-14",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "broken-city",
+        "title": "Broken City",
+        "releaseDate": "2021-08-14"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 994.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 994,
+        "sortYear": 40994.25,
+        "isApproximate": true,
+        "notes": "Unpacked from Broken City; veteran detective story in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "An aging investigator relies on hard-won street instincts when a seemingly open-and-shut killing refuses to add up."
+    },
+    {
+      "id": "wc-rites-of-binding",
+      "title": "Rites of Binding",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 7.5,
+      "authors": [
+        "Gareth Hanrahan"
+      ],
+      "releaseDate": "2021-08-14",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "broken-city",
+        "title": "Broken City",
+        "releaseDate": "2021-08-14"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 994.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 994,
+        "sortYear": 40994.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Broken City; legalistic murder mystery in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Unraveling a contract dispute stained with blood, a Varangantua investigator discovers that some corporate oaths are enforced in lethal silence."
+    },
+    {
+      "id": "wc-no-third-chance",
+      "title": "No Third Chance",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 7.6,
+      "authors": [
+        "Noah Van Nguyen"
+      ],
+      "releaseDate": "2021-08-14",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "broken-city",
+        "title": "Broken City",
+        "releaseDate": "2021-08-14"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 994.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 994,
+        "sortYear": 40994.35,
+        "isApproximate": true,
+        "notes": "Unpacked from Broken City; underworld survival tale in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "With debts mounting and syndicate enforcers closing in, a desperate crook takes one last gamble in the neon-drenched slums of Varangantua."
+    },
+    {
       "id": "dark-coil-fire-caste",
       "title": "Fire Caste",
       "seriesId": "dark-coil",
@@ -10450,6 +13922,36 @@
         "Chaos"
       ],
       "summary": "The Arkan Confederates are fed into a surreal, unwinnable swamp war against the T’au on Phaedra—a planet rotting from an unseen metaphysical curse."
+    },
+    {
+      "id": "wc-extended-family",
+      "title": "Extended Family",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 7.7,
+      "authors": [
+        "J.C. Stearns"
+      ],
+      "releaseDate": "2021-08-14",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "broken-city",
+        "title": "Broken City",
+        "releaseDate": "2021-08-14"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 994.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 994,
+        "sortYear": 40994.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Broken City; explores gang kinship and betrayal in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Inside one of Varangantua’s tightly knit crime families, an unexpected betrayal forces a bloody reckoning over loyalty and inheritance."
     },
     {
       "id": "kal-jerico-comic",
@@ -10481,6 +13983,32 @@
       "summary": "Flamboyant bounty hunter Kal Jerico and his sidekick Scabbs dodge rival gangs, Spyrers, and Guilders across the deadly Underhive of Necromunda."
     },
     {
+      "id": "grim-repast",
+      "title": "Grim Repast",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 3,
+      "authors": [
+        "Marc Collins"
+      ],
+      "releaseDate": "2021-09-18",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995,
+        "isApproximate": true,
+        "notes": "Book 3 of Warhammer Crime; Probator Quillion Drask investigates a string of grisly murders in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Tasked with solving the ritualistic slaying of a prominent noble in Varangantua, veteran Probator Quillion Drask peels back layers of high-spire rot and dark obsession."
+    },
+    {
       "id": "ultramarines-movie",
       "title": "Ultramarines: A Warhammer 40,000 Movie",
       "seriesId": null,
@@ -10508,6 +14036,126 @@
         "Black Legion"
       ],
       "summary": "An Ultramarines squad answers a distress beacon on the shrine world Mithron, uncovering a Chaos Space Marine ambush around a sacred Imperial Fists relic."
+    },
+    {
+      "id": "wc-up-in-arms",
+      "title": "Up in Arms",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8.1,
+      "authors": [
+        "Mike Brooks"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sanction-and-sin",
+        "title": "Sanction & Sin",
+        "releaseDate": "2021-09-25"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Sanction & Sin; arms-trafficking investigation in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Following a trail of illegal military-grade weaponry across Varangantua, an investigator confronts a syndicate willing to burn a district to hide its stock."
+    },
+    {
+      "id": "wc-bracelet-of-bones",
+      "title": "Bracelet of Bones",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8.2,
+      "authors": [
+        "Danie Ware"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sanction-and-sin",
+        "title": "Sanction & Sin",
+        "releaseDate": "2021-09-25"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.15,
+        "isApproximate": true,
+        "notes": "Unpacked from Sanction & Sin; macabre relic mystery in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "A grim trophy recovered from a murder scene draws an enforcer into the superstitious shadows of Varangantua’s relic markets."
+    },
+    {
+      "id": "wc-blood-ballot",
+      "title": "Blood Ballot",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8.3,
+      "authors": [
+        "J.S. Collyer"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sanction-and-sin",
+        "title": "Sanction & Sin",
+        "releaseDate": "2021-09-25"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.2,
+        "isApproximate": true,
+        "notes": "Unpacked from Sanction & Sin; deadly guild politics in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "As a bitter district council contest turns lethal, an investigator races to expose who is rigging the vote in blood."
+    },
+    {
+      "id": "wc-bitter-harvest",
+      "title": "Bitter Harvest",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8.4,
+      "authors": [
+        "Denny Flowers"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sanction-and-sin",
+        "title": "Sanction & Sin",
+        "releaseDate": "2021-09-25"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.25,
+        "isApproximate": true,
+        "notes": "Unpacked from Sanction & Sin; agri-district crime thriller on Alecto."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Beyond Varangantua’s outer walls, a killing in the bleak agri-estates reveals ruthless exploitation hidden from city enforcers."
     },
     {
       "id": "forges-of-mars-1",
@@ -10539,6 +14187,156 @@
       "summary": "Aboard the ancient Ark Mechanicus Speranza, Archmagos Kotov leads Tech-Priests, Cadians, Titans, and Black Templars into uncharted space."
     },
     {
+      "id": "wc-unnatural-causes",
+      "title": "Unnatural Causes",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8.5,
+      "authors": [
+        "Jude Reid"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sanction-and-sin",
+        "title": "Sanction & Sin",
+        "releaseDate": "2021-09-25"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Sanction & Sin; forensic mystery in Varangantua’s morgues."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "A coroner examining a string of suspicious deaths uncovers evidence of a cold-blooded conspiracy reaching into Varangantua’s elite."
+    },
+    {
+      "id": "wc-loose-ends",
+      "title": "Loose Ends",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8.6,
+      "authors": [
+        "Darius Hinks"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sanction-and-sin",
+        "title": "Sanction & Sin",
+        "releaseDate": "2021-09-25"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.35,
+        "isApproximate": true,
+        "notes": "Unpacked from Sanction & Sin; underworld fixer thriller in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Tasked with cleaning up a botched heist, a Varangantua fixer discovers that the deadliest loose end is the client who hired her."
+    },
+    {
+      "id": "wc-confessions-of-fire",
+      "title": "Confessions of Fire",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8.7,
+      "authors": [
+        "Gary Kloster"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sanction-and-sin",
+        "title": "Sanction & Sin",
+        "releaseDate": "2021-09-25"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Sanction & Sin; arson investigation in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Hunting a serial arsonist torching tenements across Varangantua, an investigator uncovers a zealot convinced flame will cleanse the hive."
+    },
+    {
+      "id": "wc-the-siege-of-ismyr",
+      "title": "The Siege of Ismyr",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8.8,
+      "authors": [
+        "Victoria Hayward"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sanction-and-sin",
+        "title": "Sanction & Sin",
+        "releaseDate": "2021-09-25"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.45,
+        "isApproximate": true,
+        "notes": "Unpacked from Sanction & Sin; besieged precinct standoff in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Cut off inside a beleaguered watch-house during a violent gang uprising, a handful of enforcers fight to survive until dawn."
+    },
+    {
+      "id": "wc-service",
+      "title": "Service",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 8.9,
+      "authors": [
+        "Jonathan D. Beer"
+      ],
+      "releaseDate": "2021-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "sanction-and-sin",
+        "title": "Sanction & Sin",
+        "releaseDate": "2021-09-25"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.5,
+        "isApproximate": true,
+        "notes": "Unpacked from Sanction & Sin; high-house intrigue in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Beneath the polite facade of a noble household’s staff in Varangantua, quiet servitude hides lethal ambition."
+    },
+    {
       "id": "dark-coil-requiem-infernal",
       "title": "Requiem Infernal",
       "seriesId": "dark-coil",
@@ -10567,6 +14365,33 @@
       "summary": "A Sister Hospitaller, a disgraced Guardsman, and a witch-hunter converge on a storm-wracked monastery harboring a monstrous Warp parasite."
     },
     {
+      "id": "the-wraithbone-phoenix",
+      "title": "The Wraithbone Phoenix",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 4,
+      "authors": [
+        "Alec Worley"
+      ],
+      "releaseDate": "2022-08-13",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 996.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 996,
+        "sortYear": 40996,
+        "isApproximate": true,
+        "notes": "Book 4 of Warhammer Crime; sequel to Dredge Runners starring abhuman outcasts Baggit and Clodde."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Aeldari"
+      ],
+      "summary": "Ratling thief Baggit and his loyal Ogryn partner Clodde hunt a priceless xenos relic across Varangantua’s underworld while every crime syndicate in the city hunts them."
+    },
+    {
       "id": "astartes-s1",
       "title": "Astartes",
       "seriesId": "astartes",
@@ -10593,6 +14418,36 @@
         "Chaos"
       ],
       "summary": "A Retributors Space Marine boarding squad executes a ruthless, surgical strike onto a rebel cruiser to neutralize two psykers worshipping an enigmatic xenos orb."
+    },
+    {
+      "id": "wc-the-bones-of-the-martyrs",
+      "title": "The Bones of the Martyrs",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 9.1,
+      "authors": [
+        "Jude Reid"
+      ],
+      "releaseDate": "2022-09-17",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-vorbis-conspiracy",
+        "title": "The Vorbis Conspiracy",
+        "releaseDate": "2022-09-17"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 996.M41 (Varangantua — Korsk Crash)",
+        "millennium": 41,
+        "year": 996,
+        "sortYear": 40996.1,
+        "isApproximate": true,
+        "notes": "Unpacked from The Vorbis Conspiracy; investigates the deadly fallout after a voidship crashes into Varangantua’s Korsk district."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "In the smoking wreckage of a downed voidship in Korsk, an investigator uncovers a relic-smuggling plot tied to the mysterious Vorbis conspiracy."
     },
     {
       "id": "dawn-of-war-1",
@@ -10624,6 +14479,67 @@
       "summary": "Blood Ravens Captain Gabriel Angelos defends Tartarus from Orks only to uncover an Alpha Legion scheme to free a trapped Khorne daemon."
     },
     {
+      "id": "wc-carrion-call",
+      "title": "Carrion Call",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 9.2,
+      "authors": [
+        "Noah Van Nguyen"
+      ],
+      "releaseDate": "2022-09-17",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-vorbis-conspiracy",
+        "title": "The Vorbis Conspiracy",
+        "releaseDate": "2022-09-17"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 996.M41 (Varangantua — Korsk Crash)",
+        "millennium": 41,
+        "year": 996,
+        "sortYear": 40996.15,
+        "isApproximate": true,
+        "notes": "Unpacked from The Vorbis Conspiracy; scavengers race to loot the downed Korsk voidship."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Creeping into the cordoned crash site in Korsk, desperate hive scavengers discover that far deadlier predators are already hunting the wreckage."
+    },
+    {
+      "id": "wc-against-entropy",
+      "title": "Against Entropy",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 9.3,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2022-09-17",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-vorbis-conspiracy",
+        "title": "The Vorbis Conspiracy",
+        "releaseDate": "2022-09-17"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 996.M41 (Varangantua — Korsk Crash)",
+        "millennium": 41,
+        "year": 996,
+        "sortYear": 40996.2,
+        "isApproximate": true,
+        "notes": "Unpacked from The Vorbis Conspiracy; Probator Symeon Noctis and Rho-1 Lux probe the Mechanicus angle of the Vorbis plot."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Adeptus Mechanicus"
+      ],
+      "summary": "Reuniting with Collegiate Extremis investigator Rho-1 Lux, Symeon Noctis traces forbidden tech salvaged from the Korsk crash."
+    },
+    {
       "id": "space-marine-1",
       "title": "Warhammer 40,000: Space Marine",
       "seriesId": "space-marine-game",
@@ -10651,6 +14567,66 @@
         "Inquisition"
       ],
       "summary": "Ultramarines Captain Titus drops onto Forge World Graia to secure a Titan manufactorum from Orks—unleashing a Chaos invasion and drawing the Inquisition’s suspicion."
+    },
+    {
+      "id": "wc-servant-of-the-righteous",
+      "title": "Servant of the Righteous",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 9.4,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2022-09-17",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-vorbis-conspiracy",
+        "title": "The Vorbis Conspiracy",
+        "releaseDate": "2022-09-17"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 996.M41 (Varangantua — Korsk Crash)",
+        "millennium": 41,
+        "year": 996,
+        "sortYear": 40996.25,
+        "isApproximate": true,
+        "notes": "Unpacked from The Vorbis Conspiracy; Ecclesiarchy intrigue tangled in the Korsk disaster."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "A pious functionary drawn into the Vorbis affair faces a crisis of faith when righteousness collides with Varangantua’s corruption."
+    },
+    {
+      "id": "wc-skin-deep",
+      "title": "Skin Deep",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 9.5,
+      "authors": [
+        "Darius Hinks"
+      ],
+      "releaseDate": "2022-09-17",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-vorbis-conspiracy",
+        "title": "The Vorbis Conspiracy",
+        "releaseDate": "2022-09-17"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 996.M41 (Varangantua — Korsk Crash)",
+        "millennium": 41,
+        "year": 996,
+        "sortYear": 40996.3,
+        "isApproximate": true,
+        "notes": "Unpacked from The Vorbis Conspiracy; identity theft and murder in the wake of the Korsk crash."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "A killer wearing stolen faces uses the chaos of the Korsk catastrophe to eliminate witnesses tied to the Vorbis conspiracy."
     },
     {
       "id": "daemonifuge-comic",
@@ -10682,6 +14658,36 @@
       "summary": "Inquisitor Silas Hand discovers Sister Ephrael Stern—the sole survivor of a horrific Slaaneshi ritual known as the Screaming Cage."
     },
     {
+      "id": "wc-angels-in-the-gutter",
+      "title": "Angels in the Gutter",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 9.6,
+      "authors": [
+        "Alec Worley"
+      ],
+      "releaseDate": "2022-09-17",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-vorbis-conspiracy",
+        "title": "The Vorbis Conspiracy",
+        "releaseDate": "2022-09-17"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 996.M41 (Varangantua — Korsk Crash)",
+        "millennium": 41,
+        "year": 996,
+        "sortYear": 40996.35,
+        "isApproximate": true,
+        "notes": "Unpacked from The Vorbis Conspiracy; street-level fallout of the Vorbis conspiracy."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "In the rain-slicked gutters of Korsk, small-time hustlers stumble across a secret too dangerous for anyone on Alecto to possess."
+    },
+    {
       "id": "daemonifuge-2",
       "title": "Daemonifuge: The Lord of Damnation",
       "seriesId": "daemonifuge",
@@ -10709,6 +14715,36 @@
         "Chaos"
       ],
       "summary": "Pursued as a heretic by the Imperium, Ephrael Stern allies with the exiled Harlequin Kyganil to seek the Black Library and confront Asteroth."
+    },
+    {
+      "id": "wc-outside-powers",
+      "title": "Outside Powers",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 9.7,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2022-09-17",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-vorbis-conspiracy",
+        "title": "The Vorbis Conspiracy",
+        "releaseDate": "2022-09-17"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 996.M41 (Varangantua — Korsk Crash)",
+        "millennium": 41,
+        "year": 996,
+        "sortYear": 40996.4,
+        "isApproximate": true,
+        "notes": "Unpacked from The Vorbis Conspiracy; Probator Zidarov confronts off-world forces pulling Varangantua’s strings."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Pulling together the final threads of the Vorbis conspiracy, Probator Zidarov discovers how easily off-world powers can bend Alecto’s law to their will."
     },
     {
       "id": "damnation-crusade-comic",
@@ -10826,6 +14862,32 @@
       "summary": "Inside the luminous, dream-haunted monastery of the Angels Resplendent, a tragic Chapter faces the dark cost of its artistic obsession."
     },
     {
+      "id": "king-of-the-spoil",
+      "title": "King of the Spoil",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 5,
+      "authors": [
+        "Jonathan D. Beer"
+      ],
+      "releaseDate": "2023-07-22",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997,
+        "isApproximate": true,
+        "notes": "Book 5 of Warhammer Crime; underworld noir set in Varangantua’s industrial Spoil district."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "In the toxic sprawl of Varangantua’s Spoil, a ruthless dockyard boss fights to hold his criminal empire together as rival cartels and corrupt enforcers close in."
+    },
+    {
       "id": "astartes-s2",
       "title": "Astartes II",
       "seriesId": "astartes",
@@ -10887,6 +14949,36 @@
       "summary": "Imperial Guard, Eldar, Orks, and Chaos warbands race across frozen Lorn V to claim the dormant Imperator Titan Dominatus."
     },
     {
+      "id": "wc-chains",
+      "title": "Chains",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 10.1,
+      "authors": [
+        "Jonathan D. Beer"
+      ],
+      "releaseDate": "2023-10-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "once-a-killer",
+        "title": "Once a Killer",
+        "releaseDate": "2023-10-21"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Once a Killer; gritty Varangantua underworld story."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Trying to break free of a ruthless syndicate in Varangantua, a former enforcer discovers that criminal debts are paid in blood."
+    },
+    {
       "id": "boltgun-game",
       "title": "Warhammer 40,000: Boltgun",
       "seriesId": null,
@@ -10913,6 +15005,36 @@
         "Chaos Daemons"
       ],
       "summary": "Sternguard Veteran Malum Caedo drops back onto Forge World Graia to purge lingering Chaos corruption and recover the shattered power source shard."
+    },
+    {
+      "id": "wc-slate-run",
+      "title": "Slate Run",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 10.2,
+      "authors": [
+        "Mike Brooks"
+      ],
+      "releaseDate": "2023-10-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "once-a-killer",
+        "title": "Once a Killer",
+        "releaseDate": "2023-10-21"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.15,
+        "isApproximate": true,
+        "notes": "Unpacked from Once a Killer; fast-paced courier heist through Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "A seemingly routine data-slate delivery across Varangantua erupts into a lethal chase when rival factions realize what is encrypted inside."
     },
     {
       "id": "ultramarines-nightbringer",
@@ -10943,6 +15065,66 @@
       "summary": "Newly promoted Captain Uriel Ventris deploys to Pavonis to quell rebellion, uncovering a Dark Eldar scheme to awaken the C’tan shard of the Nightbringer."
     },
     {
+      "id": "wc-no-city-for-heroes",
+      "title": "No City for Heroes",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 10.3,
+      "authors": [
+        "Victoria Hayward"
+      ],
+      "releaseDate": "2023-10-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "once-a-killer",
+        "title": "Once a Killer",
+        "releaseDate": "2023-10-21"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.2,
+        "isApproximate": true,
+        "notes": "Unpacked from Once a Killer; follows a war veteran trying to survive Varangantua’s streets."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Returning home from the Astra Militarum to the bleak alleys of Varangantua, a decorated veteran learns the hive chews up heroes faster than any battlefield."
+    },
+    {
+      "id": "wc-clear-as-glass",
+      "title": "Clear as Glass",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 10.4,
+      "authors": [
+        "Denny Flowers"
+      ],
+      "releaseDate": "2023-10-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "once-a-killer",
+        "title": "Once a Killer",
+        "releaseDate": "2023-10-21"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.25,
+        "isApproximate": true,
+        "notes": "Unpacked from Once a Killer; murder mystery among Varangantua’s artisans and merchants."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "A seemingly transparent murder case in Varangantua shatters into shards of deceit as an investigator questions every witness’s alibi."
+    },
+    {
       "id": "ultramarines-warriors-of-ultramar",
       "title": "Warriors of Ultramar",
       "seriesId": "ultramarines",
@@ -10971,6 +15153,66 @@
       "summary": "Defending Tarsis Ultra from a tendril of Hive Fleet Leviathan, Uriel Ventris breaks Codex orthodoxy to strike at the heart of the Tyranid bio-fleet."
     },
     {
+      "id": "wc-skeletons",
+      "title": "Skeletons",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 10.5,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2023-10-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "once-a-killer",
+        "title": "Once a Killer",
+        "releaseDate": "2023-10-21"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Once a Killer; buried secrets resurface in Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Excavation beneath an old Varangantua district unearths long-buried bodies—and forces an aging officer to confront a cover-up from his own past."
+    },
+    {
+      "id": "wc-once-a-killer-always-a-killer",
+      "title": "Once a Killer, Always a Killer",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 10.6,
+      "authors": [
+        "Mitchel Scanlon"
+      ],
+      "releaseDate": "2023-10-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "once-a-killer",
+        "title": "Once a Killer",
+        "releaseDate": "2023-10-21"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.35,
+        "isApproximate": true,
+        "notes": "Unpacked from Once a Killer; title story tracking a ruthless murderer through Varangantua."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "Believing he has outrun his bloody history in the sprawling anonymity of Varangantua, a retired hitman finds his past knocking at the door."
+    },
+    {
       "id": "word-bearers-dark-apostle",
       "title": "Dark Apostle",
       "seriesId": "word-bearers",
@@ -10997,6 +15239,66 @@
         "Necrons"
       ],
       "summary": "First Acolyte Marduk helps the Word Bearers enslave the population of Tanakreg to erect a monstrous Gehemehnet tower hiding a Necron artifact."
+    },
+    {
+      "id": "wc-grit-in-the-wheels",
+      "title": "Grit in the Wheels",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 10.7,
+      "authors": [
+        "Gareth Hanrahan"
+      ],
+      "releaseDate": "2023-10-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "once-a-killer",
+        "title": "Once a Killer",
+        "releaseDate": "2023-10-21"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Once a Killer; industrial sabotage and murder in Varangantua’s manufactorums."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "When a series of fatal “accidents” halts a vital Varangantua manufactorum line, an investigator uncovers lethal sabotage inside the workforce."
+    },
+    {
+      "id": "wc-habeas-corpus",
+      "title": "Habeas Corpus",
+      "seriesId": "warhammer-crime",
+      "series": "Warhammer Crime (Varangantua)",
+      "seriesOrder": 10.8,
+      "authors": [
+        "Jude Reid"
+      ],
+      "releaseDate": "2023-10-21",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "once-a-killer",
+        "title": "Once a Killer",
+        "releaseDate": "2023-10-21"
+      },
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Varangantua)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.45,
+        "isApproximate": true,
+        "notes": "Unpacked from Once a Killer; forensic thriller closing the anthology."
+      },
+      "factions": [
+        "Imperium of Man"
+      ],
+      "summary": "When a corpse vanishes from a locked Varangantua mortuary, an investigator races to learn who is erasing proof of a high-profile murder."
     },
     {
       "id": "bloodquest-comic",
@@ -12564,6 +16866,33 @@
       "summary": "Inquisitor Leonid Rostov and his allies track the Hand of Abaddon across war-torn worlds to thwart the Despoiler’s hidden relic hunt."
     },
     {
+      "id": "shadow-of-the-eighth",
+      "title": "Shadow of the Eighth",
+      "seriesId": "minka-lesk",
+      "series": "Minka Lesk (Cadian)",
+      "seriesOrder": 4,
+      "authors": [
+        "Justin D. Hill"
+      ],
+      "releaseDate": "2023-07-08",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "era-indomitus",
+      "inGameTime": {
+        "display": "c. 008.M42 (Era Indomitus)",
+        "millennium": 42,
+        "year": 8,
+        "sortYear": 41008.2,
+        "isApproximate": true,
+        "notes": "Book 4 of the Minka Lesk (Cadian) series; Minka Lesk confronts rumors of Lord Castellan Ursarkar Creed’s legendary 8th Regiment."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Now Captain of the Cadian 101st, Minka Lesk leads her soldiers into a grueling Indomitus warzone where whispers of the vanished Cadian 8th test her command and resolve."
+    },
+    {
       "id": "darkness-in-the-blood",
       "title": "Darkness in the Blood",
       "seriesId": "blood-angels-baal",
@@ -12794,6 +17123,33 @@
         "Orks"
       ],
       "summary": "Three stark monochrome vignettes chronicle Chaplain Rafael, Shipmistress Livia Sorken, and Brother Ignis prior to the fateful voyage to Niades."
+    },
+    {
+      "id": "hells-last",
+      "title": "Hell's Last",
+      "seriesId": "minka-lesk",
+      "series": "Minka Lesk (Cadian)",
+      "seriesOrder": 5,
+      "authors": [
+        "Justin D. Hill"
+      ],
+      "releaseDate": "2025-03-29",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "era-indomitus",
+      "inGameTime": {
+        "display": "c. 011.M42 (Alioth)",
+        "millennium": 42,
+        "year": 11,
+        "sortYear": 41011.4,
+        "isApproximate": true,
+        "notes": "Book 5 of the Minka Lesk (Cadian) series; the Cadian 101st battles traitors and harsh jungle warfare on Alioth."
+      },
+      "factions": [
+        "Astra Militarum",
+        "Chaos"
+      ],
+      "summary": "Deployed to the brutal jungle world of Alioth alongside a distrusted Commissar, Captain Minka Lesk and the Cadian 101st fight for survival against both Chaos cultists and Imperial politics."
     },
     {
       "id": "hb-eternal",

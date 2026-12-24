@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getHhSotAdditions } from './hh-sot-additions.mjs';
+import { getTier1GapAdditions } from './tier1-gap-additions.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -290,6 +291,126 @@ const compilations = [
     medium: 'Anthology'
   },
   {
+    id: 'sons-of-the-emperor',
+    title: 'Sons of the Emperor',
+    seriesId: 'horus-heresy-primarchs',
+    series: 'Horus Heresy: The Primarchs',
+    seriesOrder: 18,
+    editors: ['Laurie Goulding'],
+    releaseDate: '2018-02-24',
+    medium: 'Anthology'
+  },
+  {
+    id: 'the-lords-of-terra',
+    title: 'The Lords of Terra',
+    seriesId: 'horus-heresy-primarchs',
+    series: 'Horus Heresy: The Primarchs',
+    seriesOrder: 19,
+    editors: ['Black Library'],
+    releaseDate: '2018-11-17',
+    medium: 'Anthology'
+  },
+  {
+    id: 'scions-of-the-emperor',
+    title: 'Scions of the Emperor',
+    seriesId: 'horus-heresy-primarchs',
+    series: 'Horus Heresy: The Primarchs',
+    seriesOrder: 20,
+    editors: ['Laurie Goulding'],
+    releaseDate: '2019-02-23',
+    medium: 'Anthology'
+  },
+  {
+    id: 'blood-of-the-emperor',
+    title: 'Blood of the Emperor',
+    seriesId: 'horus-heresy-primarchs',
+    series: 'Horus Heresy: The Primarchs',
+    seriesOrder: 21,
+    editors: ['Black Library'],
+    releaseDate: '2021-02-27',
+    medium: 'Anthology'
+  },
+  {
+    id: 'sabbat-worlds-anthology',
+    title: 'Sabbat Worlds',
+    seriesId: 'gaunts-ghosts',
+    series: "Gaunt's Ghosts",
+    seriesOrder: 16,
+    editors: ['Dan Abnett'],
+    releaseDate: '2010-10-26',
+    medium: 'Anthology'
+  },
+  {
+    id: 'sabbat-crusade-anthology',
+    title: 'Sabbat Crusade',
+    seriesId: 'gaunts-ghosts',
+    series: "Gaunt's Ghosts",
+    seriesOrder: 17,
+    editors: ['Dan Abnett'],
+    releaseDate: '2014-12-09',
+    medium: 'Anthology'
+  },
+  {
+    id: 'sabbat-war-anthology',
+    title: 'Sabbat War',
+    seriesId: 'gaunts-ghosts',
+    series: "Gaunt's Ghosts",
+    seriesOrder: 18,
+    editors: ['Dan Abnett'],
+    releaseDate: '2021-08-21',
+    medium: 'Anthology'
+  },
+  {
+    id: 'no-good-men',
+    title: 'No Good Men',
+    seriesId: 'warhammer-crime',
+    series: 'Warhammer Crime (Varangantua)',
+    seriesOrder: 6,
+    editors: ['Black Library'],
+    releaseDate: '2020-08-15',
+    medium: 'Anthology'
+  },
+  {
+    id: 'broken-city',
+    title: 'Broken City',
+    seriesId: 'warhammer-crime',
+    series: 'Warhammer Crime (Varangantua)',
+    seriesOrder: 7,
+    editors: ['Black Library'],
+    releaseDate: '2021-08-14',
+    medium: 'Anthology'
+  },
+  {
+    id: 'sanction-and-sin',
+    title: 'Sanction & Sin',
+    seriesId: 'warhammer-crime',
+    series: 'Warhammer Crime (Varangantua)',
+    seriesOrder: 8,
+    editors: ['Black Library'],
+    releaseDate: '2021-09-25',
+    medium: 'Anthology'
+  },
+  {
+    id: 'the-vorbis-conspiracy',
+    title: 'The Vorbis Conspiracy',
+    seriesId: 'warhammer-crime',
+    series: 'Warhammer Crime (Varangantua)',
+    seriesOrder: 9,
+    editors: ['Black Library'],
+    releaseDate: '2022-09-17',
+    medium: 'Anthology'
+  },
+  {
+    id: 'once-a-killer',
+    title: 'Once a Killer',
+    seriesId: 'warhammer-crime',
+    series: 'Warhammer Crime (Varangantua)',
+    seriesOrder: 10,
+    editors: ['Black Library'],
+    releaseDate: '2023-10-21',
+    medium: 'Anthology'
+  },
+  {
     id: 'the-magos-anthology',
     title: 'The Magos: The Definitive Casebook of Gregor Eisenhorn',
     seriesId: 'eisenhorn',
@@ -346,7 +467,9 @@ const series = [
   { id: 'codex-aeldari', name: 'Codex: Eldar / Aeldari Lore', category: 'Codices & Sourcebooks', description: 'Core Aeldari codices detailing the War in Heaven myths, the rise of the Eldar Empire, and the Fall that birthed Slaanesh.' },
   { id: 'phoenix-lords', name: 'The Phoenix Lords', category: 'Aeldari', description: 'Gav Thorpe’s novels following the first Aspect Warriors through the Fall of the Aeldari and the founding of the Craftworld Paths.' },
   { id: 'horus-heresy', name: 'The Horus Heresy', category: 'Age of Darkness', description: 'The foundational 31st Millennium civil war that shattered the Imperium and divided the Legiones Astartes.' },
-  { id: 'horus-heresy-primarchs', name: 'Horus Heresy: The Primarchs', category: 'Age of Darkness', description: 'Character-focused novels chronicling the Primarchs and key figures during the Great Crusade and Scouring.' },
+  { id: 'horus-heresy-primarchs', name: 'Horus Heresy: The Primarchs', category: 'Age of Darkness', description: 'Character-focused novels and anthologies chronicling the Primarchs during the Great Crusade, Heresy, and Scouring.' },
+  { id: 'horus-heresy-characters', name: 'Horus Heresy: Characters', category: 'Age of Darkness', description: 'Character-focused novels exploring pivotal non-Primarch champions of the Age of Darkness—Valdor, Luther, Sigismund, Eidolon, Zardu Layak, and Raldoron.' },
+  { id: 'horus-heresy-blackshields', name: 'Horus Heresy: Blackshields', category: 'Age of Darkness', description: 'Josh Reynolds’s audio drama trilogy following renegade World Eater Endryd Haar and his heraldry-stripped Blackshields.' },
   { id: 'siege-of-terra', name: 'The Siege of Terra', category: 'Age of Darkness', description: 'The final battle for Holy Terra at the climax of the Horus Heresy.' },
   { id: 'the-scouring', name: 'The Scouring', category: 'Age of Darkness', description: 'Black Library’s sequel series to the Siege of Terra following the fractured Imperium and the loyalist pursuit of the fleeing Traitor Legions.' },
   { id: 'black-legion', name: 'Black Legion', category: 'Chaos Space Marines', description: 'Ezekyle Abaddon’s rise from the ashes of the Sons of Horus to forge the Black Legion.' },
@@ -657,8 +780,8 @@ const entries = [
   entry({
     id: 'valdor-birth-of-the-imperium',
     title: 'Valdor: Birth of the Imperium',
-    seriesId: null,
-    seriesOrder: null,
+    seriesId: 'horus-heresy-characters',
+    seriesOrder: 1,
     authors: ['Chris Wraight'],
     releaseDate: '2019-10-12',
     medium: 'Novel',
@@ -667,7 +790,7 @@ const entries = [
     millennium: 30,
     year: 798,
     sortYear: 29798.1,
-    timeNotes: 'Published in The Horus Heresy: Characters imprint (separate from The Primarchs series); set on Terra as the Thunder Warriors are purged.',
+    timeNotes: 'Book 1 of The Horus Heresy: Characters series; set on Terra as the Thunder Warriors are purged.',
     factions: ['Adeptus Custodes', 'Thunder Warriors', 'Imperium of Man'],
     summary: 'Constantin Valdor navigates political conspiracy on Terra at the bloody dawn of the Imperium and the fall of the Thunder Warriors.'
   }),
@@ -5602,7 +5725,8 @@ const entries = [
     factions: ['Necrons', 'Imperium of Man'],
     summary: 'Delves into the awakening horrors and ancient dynastic machinations lurking beneath a Necron Tomb World during the turbulent Era Indomitus.'
   }),
-  ...getHhSotAdditions(entry)
+  ...getHhSotAdditions(entry),
+  ...getTier1GapAdditions(entry)
 ];
 
 // Validate uniqueness & chronological sort
