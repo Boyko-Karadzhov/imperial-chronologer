@@ -7,7 +7,7 @@ An offline-ready, grimdark interactive chronological timeline of canon **Warhamm
 ## Features
 - **Chronological Ordering**: Works are positioned by in-universe date rather than publication date (from the War in Heaven and Great Crusade through the Horus Heresy, Siege of Terra, Scouring, Inquisition, Sabbat Worlds, Fall of Cadia, and Era Indomitus).
 - **Series Hover Highlighting**: Hovering or focusing on any node highlights every other entry in the same series with glowing Bézier connector arcs along the timeline spine and full-span minimap beacons.
-- **Unpacked Compilations**: Independent stories from anthologies (*Tales of Heresy*, *Age of Darkness*, *Shadows of Treachery*, *Mark of Calth*, *Era of Ruin*, *The Magos*, *Let the Galaxy Burn*, *Hammer and Bolter*, *The Tithes*, *Secret Level*) receive their own chronological timeline nodes while preserving their parent compilation metadata.
+- **Unpacked Compilations**: Independent stories from all 16 *Horus Heresy* anthologies (*Tales of Heresy*, *Age of Darkness*, *The Primarchs*, *Shadows of Treachery*, *Mark of Calth*, *Legacies of Betrayal*, *War Without End*, *Eye of Terra*, *The Silent War*, *Corax*, *Garro*, *Shattered Legions*, *Tallarn*, *The Burden of Loyalty*, *Born of Flame*, *Heralds of the Siege*), *Era of Ruin*, *The Magos*, *Let the Galaxy Burn*, *Hammer and Bolter*, *The Tithes*, and *Secret Level* receive their own chronological timeline nodes while preserving their parent compilation metadata.
 - **100% Local Offline Support**: Open `index.html` directly via `file://` without a local web server, or edit `wh40k-lore.json` and load it directly in the UI via **Load JSON**.
 
 ## Updating the Archive

@@ -4,12 +4,12 @@ window.WH40K_LORE_DATA = {
   "schemaVersion": "1.0.0",
   "title": "Imperial Chronologer — Canon Warhammer 40,000 Lore Archive",
   "description": "Chronologically ordered canon Warhammer 40,000 archive spanning novels, novellas, short stories (with anthology compilations unpacked into individual timeline entries), audio dramas, comics, graphic novels, animated series, standalone episodes, films, and video games.",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-24",
   "stats": {
-    "totalEntries": 290,
+    "totalEntries": 443,
     "totalEras": 12,
     "totalSeries": 46,
-    "totalCompilations": 10,
+    "totalCompilations": 22,
     "mediums": [
       "Animated Episode",
       "Animated Series",
@@ -161,6 +161,18 @@ window.WH40K_LORE_DATA = {
       "medium": "Anthology"
     },
     {
+      "id": "the-primarchs-anthology",
+      "title": "The Primarchs",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 20,
+      "editors": [
+        "Christian Dunn"
+      ],
+      "releaseDate": "2012-05-29",
+      "medium": "Anthology"
+    },
+    {
       "id": "shadows-of-treachery",
       "title": "Shadows of Treachery",
       "seriesId": "horus-heresy",
@@ -186,11 +198,144 @@ window.WH40K_LORE_DATA = {
       "medium": "Anthology"
     },
     {
+      "id": "legacies-of-betrayal",
+      "title": "Legacies of Betrayal",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2015-02-24",
+      "medium": "Anthology"
+    },
+    {
+      "id": "war-without-end",
+      "title": "War Without End",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Anthology"
+    },
+    {
+      "id": "eye-of-terra",
+      "title": "Eye of Terra",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Anthology"
+    },
+    {
+      "id": "the-silent-war",
+      "title": "The Silent War",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Anthology"
+    },
+    {
+      "id": "corax-anthology",
+      "title": "Corax",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 40,
+      "editors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2016-10-25",
+      "medium": "Anthology"
+    },
+    {
+      "id": "garro-anthology",
+      "title": "Garro",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 42,
+      "editors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2017-02-28",
+      "medium": "Anthology"
+    },
+    {
+      "id": "shattered-legions",
+      "title": "Shattered Legions",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Anthology"
+    },
+    {
+      "id": "tallarn-anthology",
+      "title": "Tallarn",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 45,
+      "editors": [
+        "John French"
+      ],
+      "releaseDate": "2017-08-29",
+      "medium": "Anthology"
+    },
+    {
+      "id": "the-burden-of-loyalty",
+      "title": "The Burden of Loyalty",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 48,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2018-02-27",
+      "medium": "Anthology"
+    },
+    {
+      "id": "born-of-flame",
+      "title": "Born of Flame",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 50,
+      "editors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2018-07-31",
+      "medium": "Anthology"
+    },
+    {
+      "id": "heralds-of-the-siege",
+      "title": "Heralds of the Siege",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52,
+      "editors": [
+        "Nick Kyme",
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Anthology"
+    },
+    {
       "id": "era-of-ruin",
       "title": "Era of Ruin",
       "seriesId": "siege-of-terra",
       "series": "The Siege of Terra",
-      "seriesOrder": 9,
+      "seriesOrder": 11,
       "editors": [
         "Black Library"
       ],
@@ -755,34 +900,6 @@ window.WH40K_LORE_DATA = {
       "summary": "A mysterious veteran aboard an Imperial warship recounts the forbidden history of humanity’s Dark Age of Technology—the Men of Gold, the Men of Stone, and the catastrophic uprising of the Men of Iron."
     },
     {
-      "id": "perpetual-audio",
-      "title": "Perpetual",
-      "seriesId": "horus-heresy",
-      "series": "The Horus Heresy",
-      "seriesOrder": 38.5,
-      "authors": [
-        "Dan Abnett"
-      ],
-      "releaseDate": "2016-12-13",
-      "medium": "Audio Drama",
-      "containedIn": null,
-      "eraId": "age-of-terra-and-technology",
-      "inGameTime": {
-        "display": "c. M23 – M25 (Echoes of the Cybernetic Revolt)",
-        "millennium": 24,
-        "year": 100,
-        "sortYear": 23100,
-        "isApproximate": true,
-        "notes": "Oll Persson traverses broken temporal slices of Earth’s history—including Verdun, 73 Easting, and the apocalyptic Men of Iron war."
-      },
-      "factions": [
-        "Perpetuals",
-        "Men of Iron",
-        "Chaos"
-      ],
-      "summary": "Using an athame to cut across space and time toward Terra, the ancient Perpetual Oll Persson passes through shattered remnants of the Dark Age of Technology and its reality-devouring Mechanivores."
-    },
-    {
       "id": "codex-eldar-4e",
       "title": "Codex: Eldar (4th Edition)",
       "seriesId": "codex-aeldari",
@@ -1092,6 +1209,36 @@ window.WH40K_LORE_DATA = {
       "summary": "An early Great Crusade compliance exposes the widening fracture between Terran veterans and Calibanite newcomers in the I Legion."
     },
     {
+      "id": "chirurgeon",
+      "title": "Chirurgeon",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.19,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 910.M30",
+        "millennium": 30,
+        "year": 910,
+        "sortYear": 29910,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); Fabius Bile reflects on the pre-Fulgrim Gene-Blight that nearly destroyed the III Legion."
+      },
+      "factions": [
+        "Emperor's Children"
+      ],
+      "summary": "During a clandestine surgery, Apothecary Fabius recalls the dark years of the Gene-Blight and the forbidden secret he buried to save himself."
+    },
+    {
       "id": "angron-slave-of-nuceria",
       "title": "Angron: Slave of Nuceria",
       "seriesId": "horus-heresy-primarchs",
@@ -1313,6 +1460,39 @@ window.WH40K_LORE_DATA = {
       "summary": "A Custodian infiltrates the Imperial Palace in a lethal security exercise—only to uncover a genuine external threat."
     },
     {
+      "id": "promethean-sun",
+      "title": "Promethean Sun",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 50.1,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2011-08-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "born-of-flame",
+        "title": "Born of Flame",
+        "releaseDate": "2018-07-31"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 988.M30 (Compliance of Ibsen)",
+        "millennium": 30,
+        "year": 988,
+        "sortYear": 29988,
+        "isApproximate": true,
+        "notes": "Unpacked from Born of Flame (Book 50); Vulkan fights alongside Ferrus Manus and Mortarion against Eldar Exodites on Ibsen (later Caldera)."
+      },
+      "factions": [
+        "Salamanders",
+        "Iron Hands",
+        "Death Guard",
+        "Aeldari"
+      ],
+      "summary": "Fighting alongside Ferrus Manus and Mortarion to purge an alien-dominated human world, Vulkan is haunted by the brutal price of Imperial compliance."
+    },
+    {
       "id": "wolf-at-the-door",
       "title": "Wolf at the Door",
       "seriesId": "horus-heresy",
@@ -1344,6 +1524,37 @@ window.WH40K_LORE_DATA = {
       "summary": "Space Wolves rescue a frontier human world from Dark Eldar raiders—before enforcing the uncompromising price of Imperial compliance."
     },
     {
+      "id": "feat-of-iron",
+      "title": "Feat of Iron",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 20.2,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2012-05-29",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "the-primarchs-anthology",
+        "title": "The Primarchs",
+        "releaseDate": "2012-05-29"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 992.M30",
+        "millennium": 30,
+        "year": 992,
+        "sortYear": 29992,
+        "isApproximate": true,
+        "notes": "Unpacked from The Primarchs anthology (Book 20); Ferrus Manus faces Eldar seers who show him visions of Isstvan V."
+      },
+      "factions": [
+        "Iron Hands",
+        "Aeldari"
+      ],
+      "summary": "Leading the Iron Hands against an Eldar host, Ferrus Manus is confronted with disturbing psychic portents of betrayal and his own looming doom."
+    },
+    {
       "id": "sanguinius-great-angel",
       "title": "Sanguinius: The Great Angel",
       "seriesId": "horus-heresy-primarchs",
@@ -1368,6 +1579,39 @@ window.WH40K_LORE_DATA = {
         "Blood Angels"
       ],
       "summary": "A cynical chronicler embeds with the IX Legion to pierce the radiant myth of Sanguinius and glimpses the darkness beneath."
+    },
+    {
+      "id": "the-wolf-of-ash-and-fire",
+      "title": "The Wolf of Ash and Fire",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.01,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 998.M30 (Battle of Gorro)",
+        "millennium": 30,
+        "year": 998,
+        "sortYear": 29998,
+        "isApproximate": false,
+        "notes": "Unpacked from Eye of Terra (Book 35); the Emperor and Horus fight side-by-side aboard the Ork scrapworld of Gorro shortly before Ullanor."
+      },
+      "factions": [
+        "Luna Wolves",
+        "The Emperor",
+        "Adeptus Custodes",
+        "Orks"
+      ],
+      "summary": "On the eve of the Ullanor Crusade, the Emperor and Horus Lupercal storm a colossal Ork plasma-core on Gorro—where Horus saves his father’s life."
     },
     {
       "id": "a-thousand-sons",
@@ -1453,6 +1697,36 @@ window.WH40K_LORE_DATA = {
       "summary": "Imperial Army soldiers and perpetual agent John Grammaticus are drawn into the Alpha Legion’s labyrinthine choice over humanity’s future."
     },
     {
+      "id": "virtues-of-the-sons",
+      "title": "Virtues of the Sons",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.15,
+      "authors": [
+        "Andy Smillie"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 002.M31",
+        "millennium": 31,
+        "year": 2,
+        "sortYear": 30002.3,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); Sanguinius tests Captains Azkaellon and Nassir Amit before the Heresy."
+      },
+      "factions": [
+        "Blood Angels"
+      ],
+      "summary": "Troubled by dark premonitions, Sanguinius pits Azkaellon and Nassir Amit against one another to balance the grace and fury of the IX Legion."
+    },
+    {
       "id": "horus-rising",
       "title": "Horus Rising",
       "seriesId": "horus-heresy",
@@ -1478,6 +1752,37 @@ window.WH40K_LORE_DATA = {
         "Imperium of Man"
       ],
       "summary": "Garviel Loken joins the Mournival as Warmaster Horus encounters the Interex and the stolen Chaos blade known as the Anathame."
+    },
+    {
+      "id": "the-devine-adoratrice",
+      "title": "The Devine Adoratrice",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.01,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "c. 003.M31 (Molech)",
+        "millennium": 31,
+        "year": 3,
+        "sortYear": 30003.2,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); chronicles the rise of House Devine on Molech and the seeds of its corruption."
+      },
+      "factions": [
+        "Imperial Knights",
+        "Chaos"
+      ],
+      "summary": "On the Knight World of Molech, Raeven Devine ascends to the throne of House Devine while secret serpent cults quietly poison the noble line."
     },
     {
       "id": "false-gods",
@@ -1506,6 +1811,128 @@ window.WH40K_LORE_DATA = {
         "Chaos"
       ],
       "summary": "Mortally wounded by the Anathame on Davin, Warmaster Horus is seduced by Chaos visions orchestrated by Erebus."
+    },
+    {
+      "id": "serpent-hh",
+      "title": "Serpent",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.02,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2015-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "004.M31 (Davin)",
+        "millennium": 31,
+        "year": 4,
+        "sortYear": 30004.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); a Davinite priest prepares the Serpent Lodge for the coming age of Chaos."
+      },
+      "factions": [
+        "Chaos"
+      ],
+      "summary": "Amid the swamps of Davin, a ruthless priest of the Serpent Lodge purges rivals to ensure the Warmaster’s fate unfolds as the Ruinous Powers decree."
+    },
+    {
+      "id": "the-kaban-project",
+      "title": "The Kaban Project",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 22.4,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2012-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shadows-of-treachery",
+        "title": "Shadows of Treachery",
+        "releaseDate": "2012-09-25"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "004.M31 (Mars)",
+        "millennium": 31,
+        "year": 4,
+        "sortYear": 30004.2,
+        "isApproximate": true,
+        "notes": "Unpacked from Shadows of Treachery (Book 22); direct prelude to Mechanicum detailing the forbidden Kaban Machine."
+      },
+      "factions": [
+        "Adeptus Mechanicus",
+        "Dark Mechanicum"
+      ],
+      "summary": "Adept Pallas Ravachol uncovers Magos Lukas Chrom’s illicit artificial intelligence project on Mars—an ominous spark before the Martian Schism."
+    },
+    {
+      "id": "death-of-a-silversmith",
+      "title": "Death of a Silversmith",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 22.6,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2012-09-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shadows-of-treachery",
+        "title": "Shadows of Treachery",
+        "releaseDate": "2012-09-25"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "004.M31 (Aboard the Vengeful Spirit)",
+        "millennium": 31,
+        "year": 4,
+        "sortYear": 30004.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Shadows of Treachery (Book 22); set aboard the Vengeful Spirit shortly after Davin as the warrior lodges tighten their grip."
+      },
+      "factions": [
+        "Sons of Horus",
+        "Imperium of Man"
+      ],
+      "summary": "Master silversmith Kell Ibsen crafts lodge medals for the Sons of Horus—until a fatal misstep exposes the sinister transformation of the XVI Legion."
+    },
+    {
+      "id": "sermon-of-exodus",
+      "title": "Sermon of Exodus",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.07,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "004.M31 (Davin)",
+        "millennium": 31,
+        "year": 4,
+        "sortYear": 30004.4,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); prequel to The Damnation of Pythos following Chaos pilgrims leaving Davin."
+      },
+      "factions": [
+        "Chaos"
+      ],
+      "summary": "As the Imperium fractures, fanatical Davinite cultists assemble a pilgrimage fleet to carry their dark gospel across the stars toward Pythos."
     },
     {
       "id": "the-voice",
@@ -1538,6 +1965,128 @@ window.WH40K_LORE_DATA = {
       "summary": "A Sister of Silence boards a cursed Black Ship and hears a psychic prophecy foretelling the Warmaster’s imminent treachery."
     },
     {
+      "id": "the-gates-of-terra",
+      "title": "The Gates of Terra",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.05,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "004.M31 (Terra)",
+        "millennium": 31,
+        "year": 4,
+        "sortYear": 30004.55,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); examines early security tensions and dissent on Terra as war approaches."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Imperial Fists"
+      ],
+      "summary": "As whispers of rebellion reach the Throneworld, Terra’s defenders enforce ruthless vigilance at the gates of the Imperial Palace."
+    },
+    {
+      "id": "final-compliance-63-14",
+      "title": "The Final Compliance of Sixty-Three Fourteen",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.16,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "004.M31",
+        "millennium": 31,
+        "year": 4,
+        "sortYear": 30004.6,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); a world once brought into compliance by Horus receives the Warmaster’s call to rebel."
+      },
+      "factions": [
+        "Sons of Horus",
+        "Imperium of Man"
+      ],
+      "summary": "Forced to choose between the distant Emperor and the Warmaster who liberated his world, an Imperial Governor faces the bloody reality of Horus’s return."
+    },
+    {
+      "id": "brotherhood-of-the-storm",
+      "title": "Brotherhood of the Storm",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.01,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2012-12-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "004–005.M31 (Chondax Campaign)",
+        "millennium": 31,
+        "year": 4,
+        "sortYear": 30004.7,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); direct prequel to Scars detailing Yesugei, Shiban Khan, Torghun, and Ilya Ravallion."
+      },
+      "factions": [
+        "White Scars",
+        "Orks",
+        "Imperium of Man"
+      ],
+      "summary": "On the Ork-infested world of Chondax, Shiban and Torghun fight side by side while Chief Stormseer Yesugei recalls how the White Scars were forged."
+    },
+    {
+      "id": "fallen-angels",
+      "title": "Fallen Angels",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 11,
+      "authors": [
+        "Mike Lee"
+      ],
+      "releaseDate": "2009-07-28",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "great-crusade",
+      "inGameTime": {
+        "display": "004–005.M31 (Diamat & Caliban)",
+        "millennium": 31,
+        "year": 4,
+        "sortYear": 30004.85,
+        "isApproximate": false,
+        "notes": "Book 11 of The Horus Heresy; follows Lion El’Jonson securing siege engines on Diamat while Luther and Zahariel face insurrection on Caliban."
+      },
+      "factions": [
+        "Dark Angels",
+        "Sons of Horus",
+        "Iron Warriors"
+      ],
+      "summary": "While Lion El’Jonson fights to deny Horus the siege guns of Diamat, Zahariel uncovers a sinister Chaos plot simmering beneath the exiled garrisons on Caliban."
+    },
+    {
       "id": "galaxy-in-flames",
       "title": "Galaxy in Flames",
       "seriesId": "horus-heresy",
@@ -1565,6 +2114,67 @@ window.WH40K_LORE_DATA = {
         "Emperor's Children"
       ],
       "summary": "Horus purges the loyalist elements of four Legions on Isstvan III while Garviel Loken and Saul Tarvitz make a desperate last stand."
+    },
+    {
+      "id": "lord-of-the-red-sands",
+      "title": "Lord of the Red Sands",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.03,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31 (Isstvan III)",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.15,
+        "isApproximate": false,
+        "notes": "Unpacked from War Without End (Book 33); set amidst the ruins of Isstvan III during the purge of loyalist World Eaters."
+      },
+      "factions": [
+        "World Eaters"
+      ],
+      "summary": "Striding through the corpses of his own Legion on Isstvan III, Angron shares a chilling final conversation with a dying loyalist captain about freedom and tyranny."
+    },
+    {
+      "id": "the-sigillite",
+      "title": "The Sigillite",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.14,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2013-02-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31 (Terra)",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.2,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); Malcador dispatches Khalid Hassan to recover a priceless relic of human antiquity."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Knights-Errant"
+      ],
+      "summary": "As Horus’s rebellion erupts, Malcador the Sigillite sends agent Khalid Hassan on a perilous quest to preserve one of humanity’s oldest cultural treasures."
     },
     {
       "id": "flight-of-the-eisenstein",
@@ -1595,17 +2205,112 @@ window.WH40K_LORE_DATA = {
       "summary": "Battle-Captain Nathaniel Garro commandeers the frigate Eisenstein to carry news of Horus’s treason across the Warp to Terra."
     },
     {
+      "id": "the-outcast-dead",
+      "title": "The Outcast Dead",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 17,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2011-11-01",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005–006.M31 (Terra)",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.4,
+        "isApproximate": false,
+        "notes": "Book 17 of The Horus Heresy; follows Astropath Kai Zulane and the escaped Crusader Host prisoners on Terra after Magnus’s breach."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Adeptus Custodes",
+        "World Eaters",
+        "Thousand Sons"
+      ],
+      "summary": "When Magnus’s psychic warning shatters Terra’s astropathic wards, fugitive Astartes from the Traitor Legions break free from Khangba Marwu hunting a doomed astropath."
+    },
+    {
+      "id": "the-last-remembrancer",
+      "title": "The Last Remembrancer",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 16.4,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2011-05-03",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "age-of-darkness",
+        "title": "Age of Darkness",
+        "releaseDate": "2011-05-03"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.45,
+        "isApproximate": true,
+        "notes": "Unpacked from Age of Darkness (Book 16); Rogal Dorn interrogates a remembrancer who witnessed Horus’s fall."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Imperium of Man"
+      ],
+      "summary": "Aboard a prison fortress, Rogal Dorn confronts a surviving remembrancer carrying pict-captures from Horus’s fleet—forcing the Praetorian to weigh truth against morale."
+    },
+    {
+      "id": "hands-of-the-emperor",
+      "title": "Hands of the Emperor",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.05,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31 (Imperial Palace)",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.48,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); early jurisdictional clash between the Imperial Fists and the Legio Custodes."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Adeptus Custodes"
+      ],
+      "summary": "As Rogal Dorn fortifies the Imperial Palace, tensions flare into a razor-thin standoff between the Imperial Fists and the Emperor’s own Custodians."
+    },
+    {
       "id": "garro-oath-of-moment",
       "title": "Garro: Oath of Moment",
       "seriesId": "horus-heresy",
       "series": "The Horus Heresy",
-      "seriesOrder": 16.1,
+      "seriesOrder": 42.1,
       "authors": [
         "James Swallow"
       ],
       "releaseDate": "2010-12-10",
       "medium": "Audio Drama",
-      "containedIn": null,
+      "containedIn": {
+        "compilationId": "garro-anthology",
+        "title": "Garro",
+        "releaseDate": "2017-02-28"
+      },
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -1613,13 +2318,382 @@ window.WH40K_LORE_DATA = {
         "year": 5,
         "sortYear": 30005.5,
         "isApproximate": true,
-        "notes": "Malcador commissions Nathaniel Garro as the first Agentia Primus of the Knights-Errant."
+        "notes": "Unpacked from Garro (Book 42; originally a 2010 audio drama); Malcador commissions Nathaniel Garro as the first Agentia Primus of the Knights-Errant."
       },
       "factions": [
         "Knights-Errant",
         "Ultramarines"
       ],
       "summary": "Newly recruited by Malcador the Sigillite, Nathaniel Garro travels to Calth to enlist Ultramarine Tylos Rubio."
+    },
+    {
+      "id": "howl-of-the-hearthworld",
+      "title": "Howl of the Hearthworld",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.02,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31 (Terra)",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.52,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); a Space Wolves Watch-Pack assigned to monitor Rogal Dorn arrives on Terra."
+      },
+      "factions": [
+        "Space Wolves",
+        "Imperial Fists"
+      ],
+      "summary": "Dispatched by Leman Russ and Malcador to watch over Rogal Dorn on Terra, a pack of Space Wolves realizes that even the Palace is full of unseen watchers."
+    },
+    {
+      "id": "hunters-moon",
+      "title": "Hunter's Moon",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.03,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2013-07-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.56,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); chronicles the fate of the Space Wolves Watch-Pack sent to observe Alpharius."
+      },
+      "factions": [
+        "Space Wolves",
+        "Alpha Legion"
+      ],
+      "summary": "Stranded on an oceanic world with their Alpha Legion quarry closing in, the Space Wolves sent to judge Alpharius fight to survive and deliver their verdict."
+    },
+    {
+      "id": "artefacts-hh",
+      "title": "Artefacts",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.04,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31 (Nocturne)",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.6,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33; later also collected in Book 50: Born of Flame); Vulkan seals his vault of master-crafted weapons before Isstvan V."
+      },
+      "factions": [
+        "Salamanders"
+      ],
+      "summary": "Preparing to march against Horus, Vulkan confides in his Forgefather T’kell about Konrad Curze and orders his deadliest inventions destroyed—sparing only seven relics."
+    },
+    {
+      "id": "the-watcher",
+      "title": "The Watcher",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.01,
+      "authors": [
+        "C.Z. Dunn"
+      ],
+      "releaseDate": "2013-12-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.65,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); Malcador’s Knight-Errant Tylos Rubio confronts treachery on a quiet frontier."
+      },
+      "factions": [
+        "Knights-Errant",
+        "Chaos"
+      ],
+      "summary": "Dispatched by the Sigillite, former Ultramarine psyker Tylos Rubio investigates an eerie disturbance threatening Terra’s hidden intelligence network."
+    },
+    {
+      "id": "grey-angel",
+      "title": "Grey Angel",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.03,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2012-12-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31 (Caliban)",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.7,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); Knight-Errant Iacton Qruze investigates whispers of disloyalty on Caliban."
+      },
+      "factions": [
+        "Knights-Errant",
+        "Dark Angels"
+      ],
+      "summary": "Old Luna Wolf Iacton Qruze travels to the Dark Angels homeworld of Caliban for Malcador, crossing paths with Luther and sensing a looming schism."
+    },
+    {
+      "id": "templar-hh",
+      "title": "Templar",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.04,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2014-02-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.75,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); follows Sigismund of the Imperial Fists confronting traitor forces in the void."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Word Bearers"
+      ],
+      "summary": "First Captain Sigismund leads a boarding strike against a traitor-held orbital platform, tempering the relentless zeal that will define the Black Templars."
+    },
+    {
+      "id": "lost-sons",
+      "title": "Lost Sons",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.12,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.8,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); Blood Angels survivors confront the truth of Horus’s betrayal."
+      },
+      "factions": [
+        "Blood Angels",
+        "Knights-Errant"
+      ],
+      "summary": "Cut off from Sanguinius and the main IX Legion fleet, a contingent of Blood Angels receives a clandestine summons from Malcador’s agents."
+    },
+    {
+      "id": "rebirth-hh",
+      "title": "Rebirth",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 16.5,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2011-05-03",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "age-of-darkness",
+        "title": "Age of Darkness",
+        "releaseDate": "2011-05-03"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31 (Ruins of Prospero)",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.85,
+        "isApproximate": true,
+        "notes": "Unpacked from Age of Darkness (Book 16); introduces loyalist Thousand Sons Sergeant Revuel Arvida amid the ashes of Tizca."
+      },
+      "factions": [
+        "Thousand Sons",
+        "World Eaters"
+      ],
+      "summary": "Returning to the scorched ruins of Prospero, Thousand Sons survivor Revuel Arvida clashes with World Eaters scavengers and refuses to bow to Horus."
+    },
+    {
+      "id": "the-purge",
+      "title": "The Purge",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.08,
+      "authors": [
+        "Anthony Reynolds"
+      ],
+      "releaseDate": "2014-11-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.9,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); chronicles Sor Talgron’s purge of Terran loyalists within the Word Bearers."
+      },
+      "factions": [
+        "Word Bearers"
+      ],
+      "summary": "Before the assault on Calth, Captain Sor Talgron carries out Lorgar’s brutal ideological purge to root out every remaining loyalist inside the XVII Legion."
+    },
+    {
+      "id": "army-of-one",
+      "title": "Army of One",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.09,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.92,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); an Eversor Assassin is unleashed on a rebellious Imperial world."
+      },
+      "factions": [
+        "Officio Assassinorum"
+      ],
+      "summary": "When a strategic world defects to the Warmaster, the Imperium answers not with an army, but with a single chem-crazed Eversor Assassin."
+    },
+    {
+      "id": "child-of-night",
+      "title": "Child of Night",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.02,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005.M31",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.95,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); follows loyalist Night Lord Fel Zharost before his recruitment by Malcador."
+      },
+      "factions": [
+        "Night Lords",
+        "Knights-Errant"
+      ],
+      "summary": "Exiled from the VIII Legion for defying Nostraman corruption, former Chief Librarian Fel Zharost faces a stark choice when Malcador’s agents track him down."
+    },
+    {
+      "id": "garro-burden-of-duty",
+      "title": "Garro: Burden of Duty",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 42.3,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2012-09-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "garro-anthology",
+        "title": "Garro",
+        "releaseDate": "2017-02-28"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "005–006.M31",
+        "millennium": 31,
+        "year": 5,
+        "sortYear": 30005.97,
+        "isApproximate": true,
+        "notes": "Unpacked from Garro (Book 42); explores the heavy toll of Malcador’s secret war on Garro and his newly recruited Knights-Errant."
+      },
+      "factions": [
+        "Knights-Errant",
+        "Imperial Fists"
+      ],
+      "summary": "Tasked with testing the loyalty of potential recruits for the Knights-Errant, Nathaniel Garro confronts the moral cost of serving in the Sigillite’s shadows."
     },
     {
       "id": "fulgrim-hh",
@@ -1649,6 +2723,100 @@ window.WH40K_LORE_DATA = {
         "Raven Guard"
       ],
       "summary": "Corrupted by the Laer daemon blade, Fulgrim leads the III Legion into Slaaneshi decadence and slays his brother Ferrus Manus at Isstvan V."
+    },
+    {
+      "id": "veritas-ferrum",
+      "title": "Veritas Ferrum",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.04,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2013-11-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31 (Isstvan V)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.12,
+        "isApproximate": false,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); prequel to The Damnation of Pythos showing the Iron Hands strike cruiser fleeing Isstvan V."
+      },
+      "factions": [
+        "Iron Hands",
+        "Emperor's Children"
+      ],
+      "summary": "Arriving over Isstvan V as the Drop Site Massacre erupts, the crew of the Iron Hands cruiser Veritas Ferrum must choose between annihilation and bitter retreat."
+    },
+    {
+      "id": "the-phoenician",
+      "title": "The Phoenician",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.06,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31 (Drop Site Massacre)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.13,
+        "isApproximate": false,
+        "notes": "Unpacked from War Without End (Book 33); witnessed through the dying eyes of Iron Hands First Captain Gabriel Santar on Isstvan V."
+      },
+      "factions": [
+        "Iron Hands",
+        "Emperor's Children"
+      ],
+      "summary": "Mortally wounded in the Urgall Depression, Iron Hands First Captain Gabriel Santar bears witness to the tragic fall of Ferrus Manus at Fulgrim’s hand."
+    },
+    {
+      "id": "massacre-hh",
+      "title": "Massacre",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.04,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31 (Drop Site Massacre)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.14,
+        "isApproximate": false,
+        "notes": "Unpacked from Eye of Terra (Book 35); depicts the Drop Site Massacre through Talos Valcoran and First Claw of the Night Lords."
+      },
+      "factions": [
+        "Night Lords",
+        "Salamanders",
+        "Raven Guard"
+      ],
+      "summary": "On the blood-soaked sands of Isstvan V, Apothecary Talos and First Claw spring the Night Lords’ ambush against their bewildered loyalist cousins."
     },
     {
       "id": "dropsite-massacre",
@@ -1685,6 +2853,68 @@ window.WH40K_LORE_DATA = {
       "summary": "Dispatched by Rogal Dorn and Malcador to crush Horus’s rebellion in one decisive blow, the loyalist retribution fleet walks straight into the devastating traitor ambush on the black sands of Isstvan V."
     },
     {
+      "id": "scorched-earth",
+      "title": "Scorched Earth",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 50.2,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2013-07-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "born-of-flame",
+        "title": "Born of Flame",
+        "releaseDate": "2018-07-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31 (Aftermath of Isstvan V)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.16,
+        "isApproximate": false,
+        "notes": "Unpacked from Born of Flame (Book 50); Salamanders survivors search the ash wastes of Isstvan V for any sign of Vulkan."
+      },
+      "factions": [
+        "Salamanders",
+        "Word Bearers"
+      ],
+      "summary": "Amidst the nuclear devastation of the Urgall Depression, a handful of battered Salamanders refuse to abandon Isstvan V without learning their Primarch’s fate."
+    },
+    {
+      "id": "strike-and-fade",
+      "title": "Strike and Fade",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.06,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2013-12-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31 (Isstvan V)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.18,
+        "isApproximate": false,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); four Salamanders wage guerrilla warfare behind Traitor lines on Isstvan V."
+      },
+      "factions": [
+        "Salamanders",
+        "Night Lords"
+      ],
+      "summary": "Trapped on the killing fields of Isstvan V after the massacre, four Salamanders strike back from the shadows to bleed the traitor occupiers."
+    },
+    {
       "id": "the-face-of-treachery",
       "title": "The Face of Treachery",
       "seriesId": "horus-heresy",
@@ -1716,17 +2946,52 @@ window.WH40K_LORE_DATA = {
       "summary": "Commander Branne defies orders and punches through the traitor blockade to extract the shattered Raven Guard from Isstvan V."
     },
     {
+      "id": "immortal-duty",
+      "title": "Immortal Duty",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.06,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31 (Isstvan V)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.22,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43; also collected in Book 50: Born of Flame); Salamanders Dreadnought Cassian Dracos fights on."
+      },
+      "factions": [
+        "Salamanders",
+        "Iron Hands"
+      ],
+      "summary": "Amid the slaughter of Isstvan V, ancient Salamanders Dreadnought Cassian Dracos rallies broken loyalists to preserve the honor of the XVIII Legion."
+    },
+    {
       "id": "ravens-flight",
       "title": "Raven's Flight",
       "seriesId": "horus-heresy",
       "series": "The Horus Heresy",
-      "seriesOrder": 13.5,
+      "seriesOrder": 22.5,
       "authors": [
         "Gav Thorpe"
       ],
       "releaseDate": "2010-03-19",
       "medium": "Audio Drama",
-      "containedIn": null,
+      "containedIn": {
+        "compilationId": "shadows-of-treachery",
+        "title": "Shadows of Treachery",
+        "releaseDate": "2012-09-25"
+      },
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -1734,7 +2999,7 @@ window.WH40K_LORE_DATA = {
         "year": 6,
         "sortYear": 30006.25,
         "isApproximate": false,
-        "notes": "Corax leads guerrilla warfare in the black sands of Isstvan V for 98 days."
+        "notes": "Unpacked from Shadows of Treachery (Book 22; originally a 2010 audio drama); Corax leads guerrilla warfare in the black sands of Isstvan V for 98 days."
       },
       "factions": [
         "Raven Guard",
@@ -1743,11 +3008,134 @@ window.WH40K_LORE_DATA = {
       "summary": "Hunted across the ash wastes of Isstvan V, Primarch Corvus Corax keeps the surviving three thousand Raven Guard alive until rescue arrives."
     },
     {
+      "id": "the-reflection-crackd",
+      "title": "The Reflection Crack'd",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 20.1,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2012-05-29",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "the-primarchs-anthology",
+        "title": "The Primarchs",
+        "releaseDate": "2012-05-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.28,
+        "isApproximate": true,
+        "notes": "Unpacked from The Primarchs anthology (Book 20); Lucius, Eidolon, and Julius Kaesoron attempt to exorcise the daemon possessing Fulgrim."
+      },
+      "factions": [
+        "Emperor's Children",
+        "Chaos"
+      ],
+      "summary": "Suspecting their Primarch is imprisoned inside a painting by a daemon, the captains of the Emperor’s Children torture Fulgrim—only to discover a far darker truth."
+    },
+    {
+      "id": "aurelian-novella",
+      "title": "Aurelian",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.02,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2011-10-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31 (Post-Isstvan V & Eye of Terror Flashbacks)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.3,
+        "isApproximate": false,
+        "notes": "Unpacked from Eye of Terra (Book 35); recounts Lorgar’s solo pilgrimage into the Eye of Terror and his confrontation with Horus after Isstvan V."
+      },
+      "factions": [
+        "Word Bearers",
+        "Sons of Horus",
+        "Chaos Daemons"
+      ],
+      "summary": "After Isstvan V, Lorgar confronts Horus over Fulgrim’s possession while recalling his own harrowing pilgrimage through the Eye of Terror and his duel with An’ggrath."
+    },
+    {
+      "id": "vulkan-lives",
+      "title": "Vulkan Lives",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 26,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2013-08-27",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–008.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.35,
+        "isApproximate": false,
+        "notes": "Book 26 of The Horus Heresy; reveals Vulkan’s Perpetual nature under Konrad Curze’s sadistic captivity aboard the Nightfall."
+      },
+      "factions": [
+        "Salamanders",
+        "Night Lords",
+        "Word Bearers"
+      ],
+      "summary": "Thought slain at Isstvan V, Primarch Vulkan endures endless deaths and rebirths in Konrad Curze’s labyrinth while his surviving sons search the stars for him."
+    },
+    {
+      "id": "forgotten-sons",
+      "title": "Forgotten Sons",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 16.3,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2011-05-03",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "age-of-darkness",
+        "title": "Age of Darkness",
+        "releaseDate": "2011-05-03"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.38,
+        "isApproximate": true,
+        "notes": "Unpacked from Age of Darkness (Book 16); a Salamander and an Ultramarine race to secure Bastion-World Bastion before Horus’s envoys."
+      },
+      "factions": [
+        "Salamanders",
+        "Ultramarines",
+        "Sons of Horus"
+      ],
+      "summary": "Two wounded loyalist Space Marines—an Ultramarine and a Salamander—clash with Horus’s emissaries over the allegiance of a strategically vital world."
+    },
+    {
       "id": "the-dark-king",
       "title": "The Dark King",
       "seriesId": "horus-heresy",
       "series": "The Horus Heresy",
-      "seriesOrder": 22.1,
+      "seriesOrder": 22.2,
       "authors": [
         "Graham McNeill"
       ],
@@ -1774,11 +3162,168 @@ window.WH40K_LORE_DATA = {
       "summary": "Haunted by visions of his own death and the Emperor’s fall, Konrad Curze savagely attacks Rogal Dorn and breaks free."
     },
     {
+      "id": "riven-hh",
+      "title": "Riven",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.05,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2015-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.42,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Iron Hands envoy Crius discovers the forbidden Keys of Hel cybernetic resurrection."
+      },
+      "factions": [
+        "Iron Hands",
+        "Imperial Fists"
+      ],
+      "summary": "Sent by Rogal Dorn to rally the surviving Iron Hands after Isstvan V, Crius encounters grieving brothers turning to forbidden cybernetic necromancy."
+    },
+    {
+      "id": "the-keys-of-hel",
+      "title": "The Keys of Hel",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.03,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.44,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); Iron Hands unseal the forbidden cyber-resurrection technologies banned by Ferrus Manus."
+      },
+      "factions": [
+        "Iron Hands"
+      ],
+      "summary": "Consumed by grief and fury after the death of Ferrus Manus, Iron Fathers unlock the proscribed vaults of Medusa to raise cybernetic revenants."
+    },
+    {
+      "id": "meduson-hh",
+      "title": "Meduson",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.01,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.46,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); Iron Hands Captain Shadrak Meduson unites the shattered loyalist remnants."
+      },
+      "factions": [
+        "Iron Hands",
+        "Salamanders",
+        "Raven Guard",
+        "Shattered Legions"
+      ],
+      "summary": "Rising from the ashes of Isstvan V, Iron Hands warleader Shadrak Meduson welds broken companies of three Legions into an unrelenting guerrilla force."
+    },
+    {
+      "id": "unforged",
+      "title": "Unforged",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.04,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.48,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); Salamanders survivors grapple with trauma and duty after Isstvan V."
+      },
+      "factions": [
+        "Salamanders",
+        "Shattered Legions"
+      ],
+      "summary": "Scarred by the Drop Site Massacre, a remnant squad of Salamanders struggles to preserve the Promethean Creed amid ruthless guerrilla warfare."
+    },
+    {
+      "id": "unspoken-hh",
+      "title": "Unspoken",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.05,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.49,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); companion tale to Unforged examining silent grief among the Shattered Legions."
+      },
+      "factions": [
+        "Salamanders",
+        "Iron Hands",
+        "Shattered Legions"
+      ],
+      "summary": "Bound together by shared catastrophe, survivors of the broken Legions confront unspoken doubts over whether their war can ever be won."
+    },
+    {
       "id": "the-lightning-tower",
       "title": "The Lightning Tower",
       "seriesId": "horus-heresy",
       "series": "The Horus Heresy",
-      "seriesOrder": 22.2,
+      "seriesOrder": 22.3,
       "authors": [
         "Dan Abnett"
       ],
@@ -1802,6 +3347,226 @@ window.WH40K_LORE_DATA = {
         "Imperial Fists"
       ],
       "summary": "Stripping the golden splendor from the Imperial Palace to turn it into a fortress, Rogal Dorn confronts his deepest doubts."
+    },
+    {
+      "id": "deeds-endure",
+      "title": "Deeds Endure",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.09,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.52,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); Iron Hands and Raven Guard clash over tactics during a raid on traitor supply lines."
+      },
+      "factions": [
+        "Iron Hands",
+        "Raven Guard",
+        "Shattered Legions"
+      ],
+      "summary": "During a bitter strike against Horus’s rear echelons, Iron Hands savagery collides with Raven Guard stealth—testing the fragile alliance of the Shattered Legions."
+    },
+    {
+      "id": "the-noose",
+      "title": "The Noose",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.02,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.54,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); Shattered Legions warriors ambush traitor forces in a tightening trap."
+      },
+      "factions": [
+        "Shattered Legions",
+        "Iron Hands",
+        "Sons of Horus"
+      ],
+      "summary": "Outnumbered and hunted across traitor-held space, a Shattered Legions strike team turns a desperate encirclement into a bloody counter-ambush."
+    },
+    {
+      "id": "the-either",
+      "title": "The Either",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.07,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.56,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); Iron Hands warriors of the Sisypheum confront bitter choices in their vendetta."
+      },
+      "factions": [
+        "Iron Hands",
+        "Shattered Legions"
+      ],
+      "summary": "Fighting aboard the strike cruiser Sisypheum, loyalist survivors face an unforgiving moral reckoning as vengeance begins to mirror the traitors they hate."
+    },
+    {
+      "id": "grey-talon",
+      "title": "Grey Talon",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.1,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2015-05-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.58,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); White Scars gunship pilot Hibou Khan joins Shadrak Meduson’s raid against the Sons of Horus."
+      },
+      "factions": [
+        "White Scars",
+        "Iron Hands",
+        "Shattered Legions",
+        "Sons of Horus"
+      ],
+      "summary": "A lone White Scars outrider teams up with Shadrak Meduson’s Iron Hands raiders in an audacious strike against Warmaster Horus’s own supply fleet."
+    },
+    {
+      "id": "the-hand-elect",
+      "title": "The Hand Elect",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.11,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2017-04-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.59,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); examines the fractured leadership of the Iron Hands Iron Council after Ferrus Manus’s death."
+      },
+      "factions": [
+        "Iron Hands",
+        "Shattered Legions"
+      ],
+      "summary": "As the surviving Iron Fathers vie for authority on Medusa and beyond, ideological rifts threaten to tear the X Legion apart from within."
+    },
+    {
+      "id": "warmaster-audio",
+      "title": "Warmaster",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.09,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2013-04-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.62,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Horus delivers an intimate soliloquy to the skull of Ferrus Manus."
+      },
+      "factions": [
+        "Sons of Horus"
+      ],
+      "summary": "Alone in his sanctum with the flayed skull of Ferrus Manus, Warmaster Horus laments the fractured brotherhood of the Traitor Primarchs he must command."
+    },
+    {
+      "id": "imperfect-hh",
+      "title": "Imperfect",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.18,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.64,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); Fulgrim repeatedly plays regicide with Fabius Bile’s clones of Ferrus Manus."
+      },
+      "factions": [
+        "Emperor's Children",
+        "Iron Hands"
+      ],
+      "summary": "Obsessed with convincing his murdered brother that betrayal was justified, Fulgrim commissions Fabius Bile to grow clone after clone of Ferrus Manus."
     },
     {
       "id": "mechanicum",
@@ -1832,6 +3597,100 @@ window.WH40K_LORE_DATA = {
       "summary": "Fabricator-General Kelbor-Hal unleashes forbidden scrapcode across Mars, igniting a civil war of Titans and Knights beneath the Red Planet."
     },
     {
+      "id": "vorax-hh",
+      "title": "Vorax",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.07,
+      "authors": [
+        "Matthew Farrer"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006.M31 (Blockade of Mars)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.72,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); set during the orbital blockade of Mars following the Martian Schism."
+      },
+      "factions": [
+        "Adeptus Mechanicus",
+        "Dark Mechanicum"
+      ],
+      "summary": "Amid the dust-choked ruins of Mars after the Schism, a traitor tech-priest is relentlessly stalked by predatory Vorax battle-automata."
+    },
+    {
+      "id": "myriad-hh",
+      "title": "Myriad",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.07,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31 (Mars)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.74,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); chronicles the desperate loyalist defense of Martian data-vaults during the Schism."
+      },
+      "factions": [
+        "Adeptus Mechanicus",
+        "Dark Mechanicum"
+      ],
+      "summary": "With Mars falling to Kelbor-Hal’s scrapcode, loyalist Mechanicum forces fight a bitter machine-war to evacuate sacred knowledge before the Red Planet is lost."
+    },
+    {
+      "id": "cybernetica-novella",
+      "title": "Cybernetica",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 48.6,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2015-08-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "the-burden-of-loyalty",
+        "title": "The Burden of Loyalty",
+        "releaseDate": "2018-02-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31 (Mars)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.76,
+        "isApproximate": true,
+        "notes": "Unpacked from The Burden of Loyalty (Book 48); a loyalist Mechanicum and Raven Guard strike team infiltrates traitor-held Mars."
+      },
+      "factions": [
+        "Adeptus Mechanicus",
+        "Dark Mechanicum",
+        "Raven Guard"
+      ],
+      "summary": "Under Rogal Dorn’s orders, Techmarine Dravian Klayde leads a covert raid back onto occupied Mars to destroy a catastrophic Dark Mechanicum super-weapon."
+    },
+    {
       "id": "deliverance-lost",
       "title": "Deliverance Lost",
       "seriesId": "horus-heresy",
@@ -1859,6 +3718,160 @@ window.WH40K_LORE_DATA = {
       "summary": "Granted access to the Emperor’s gene-labs to rebuild his shattered Legion, Corax faces insidious sabotage from within by the Alpha Legion."
     },
     {
+      "id": "battle-for-the-abyss",
+      "title": "Battle for the Abyss",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 8,
+      "authors": [
+        "Ben Counter"
+      ],
+      "releaseDate": "2008-08-26",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.85,
+        "isApproximate": false,
+        "notes": "Book 8 of The Horus Heresy; a cross-Legion loyalist crew intercepts the Word Bearers’ colossal battleship Furious Abyss en route to Macragge."
+      },
+      "factions": [
+        "Ultramarines",
+        "Space Wolves",
+        "World Eaters",
+        "Thousand Sons",
+        "Word Bearers"
+      ],
+      "summary": "Learning of the secret Word Bearers dreadnought Furious Abyss sailing to obliterate Macragge, Captain Cestus and an unlikely band of loyalists launch a suicidal pursuit."
+    },
+    {
+      "id": "the-crimson-fist",
+      "title": "The Crimson Fist",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 22.1,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2012-09-25",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "shadows-of-treachery",
+        "title": "Shadows of Treachery",
+        "releaseDate": "2012-09-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31 (Battle of Phall)",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.9,
+        "isApproximate": false,
+        "notes": "Unpacked from Shadows of Treachery (Book 22); chronicles the Imperial Fists Retribution Fleet’s titanic void battle against Perturabo at Phall."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Iron Warriors"
+      ],
+      "summary": "Trapped in the Phall system by Warp storms, Captain Alexis Polux commands the Imperial Fists fleet to the brink of defeating Perturabo—until Dorn’s recall order arrives."
+    },
+    {
+      "id": "the-lion-novella",
+      "title": "The Lion",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 20.3,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2012-05-29",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "the-primarchs-anthology",
+        "title": "The Primarchs",
+        "releaseDate": "2012-05-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.92,
+        "isApproximate": true,
+        "notes": "Unpacked from The Primarchs anthology (Book 20); Lion El’Jonson confronts daemons aboard the Invincible Reason and secures the Tuchulcha engine."
+      },
+      "factions": [
+        "Dark Angels",
+        "Death Guard",
+        "Chaos Daemons"
+      ],
+      "summary": "Battling Night Lords and a daemonic incursion aboard his flagship, Lion El’Jonson breaks the Edict of Nikaea and claims the arcane Tuchulcha device on Perditus."
+    },
+    {
+      "id": "the-serpent-beneath",
+      "title": "The Serpent Beneath",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 20.4,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2012-05-29",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "the-primarchs-anthology",
+        "title": "The Primarchs",
+        "releaseDate": "2012-05-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.95,
+        "isApproximate": true,
+        "notes": "Unpacked from The Primarchs anthology (Book 20); Omegon orchestrates a covert strike against his own Legion’s listening post at Tenebrae."
+      },
+      "factions": [
+        "Alpha Legion"
+      ],
+      "summary": "In a labyrinth of counter-intelligence, Alpha Legion operatives infiltrate a secret XX Legion installation—uncovering a hidden divide between Alpharius and Omegon."
+    },
+    {
+      "id": "liars-due",
+      "title": "Liar's Due",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 16.2,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2011-05-03",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "age-of-darkness",
+        "title": "Age of Darkness",
+        "releaseDate": "2011-05-03"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "006–007.M31",
+        "millennium": 31,
+        "year": 6,
+        "sortYear": 30006.97,
+        "isApproximate": true,
+        "notes": "Unpacked from Age of Darkness (Book 16); Alpha Legion agents dismantle a loyalist agri-world through pure disinformation."
+      },
+      "factions": [
+        "Alpha Legion",
+        "Imperium of Man"
+      ],
+      "summary": "Without firing a single bolter round, an Alpha Legion sleeper cell sows paranoia and rumor across a peaceful Imperial world until its citizens destroy themselves."
+    },
+    {
       "id": "know-no-fear",
       "title": "Know No Fear",
       "seriesId": "horus-heresy",
@@ -1884,6 +3897,38 @@ window.WH40K_LORE_DATA = {
         "Word Bearers"
       ],
       "summary": "Told down to the second as the Mark of Calth begins, Roboute Guilliman and Remus Ventanus fight back from annihilation beneath a poisoned sun."
+    },
+    {
+      "id": "honour-to-the-dead",
+      "title": "Honour to the Dead",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.07,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2013-07-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Battle of Calth)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.11,
+        "isApproximate": false,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Titan warfare between Legio Praesagius and traitor god-engines during the opening hours of Calth."
+      },
+      "factions": [
+        "Collegia Titanica",
+        "Ultramarines",
+        "Word Bearers"
+      ],
+      "summary": "As orbital debris rains down on Calth, the Princeps of loyalist Titan Legio Praesagius march into the smoke to duel traitor god-engines amid burning cities."
     },
     {
       "id": "shards-of-erebus",
@@ -1917,6 +3962,70 @@ window.WH40K_LORE_DATA = {
       "summary": "Before fleeing the doomed surface of Calth, Erebus shatters the Anathame blade into eight athame daggers destined to pierce the Warp across the galaxy."
     },
     {
+      "id": "dark-heart",
+      "title": "Dark Heart",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 25.4,
+      "authors": [
+        "Anthony Reynolds"
+      ],
+      "releaseDate": "2013-04-30",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "mark-of-calth",
+        "title": "Mark of Calth",
+        "releaseDate": "2013-04-30"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Battle of Calth)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.13,
+        "isApproximate": false,
+        "notes": "Unpacked from Mark of Calth (Book 25); Word Bearers veteran Marduk’s predecessor era—or Kor Phaeron’s zealots—embrace dark sacrifice on Calth."
+      },
+      "factions": [
+        "Word Bearers",
+        "Ultramarines",
+        "Chaos Daemons"
+      ],
+      "summary": "Amid the apocalyptic slaughter on Calth’s surface, a Word Bearers company completes a blood-drenched summoning ritual to tear open the veil of the Warp."
+    },
+    {
+      "id": "the-traveller",
+      "title": "The Traveller",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 25.5,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2013-04-30",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "mark-of-calth",
+        "title": "Mark of Calth",
+        "releaseDate": "2013-04-30"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Underworld War)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.14,
+        "isApproximate": true,
+        "notes": "Unpacked from Mark of Calth (Book 25); mortal refugees flee beneath Calth’s irradiated crust as horrors stalk the tunnels."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Word Bearers",
+        "Chaos"
+      ],
+      "summary": "Guided through the collapsing arcology tunnels of Calth, a group of desperate Imperial refugees discovers that something far deadlier walks beside them."
+    },
+    {
       "id": "macragges-honour",
       "title": "Macragge's Honour",
       "seriesId": null,
@@ -1943,6 +4052,38 @@ window.WH40K_LORE_DATA = {
         "Word Bearers"
       ],
       "summary": "Chapter Master Marius Gage pursues Kor Phaeron’s flagship Infidus Imperator through the Warp aboard the Gloriana-class Macragge’s Honour."
+    },
+    {
+      "id": "a-deeper-darkness",
+      "title": "A Deeper Darkness",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 25.6,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2013-04-30",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "mark-of-calth",
+        "title": "Mark of Calth",
+        "releaseDate": "2013-04-30"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Underworld War)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.16,
+        "isApproximate": true,
+        "notes": "Unpacked from Mark of Calth (Book 25); Ultramarines hunt traitor survivors and daemonic abominations deep beneath Calth."
+      },
+      "factions": [
+        "Ultramarines",
+        "Word Bearers",
+        "Chaos Daemons"
+      ],
+      "summary": "Descending into the sunless vaults beneath Calth, an Ultramarines kill-team confronts the maddening corruption left behind by the XVII Legion."
     },
     {
       "id": "underworld-war",
@@ -1976,6 +4117,38 @@ window.WH40K_LORE_DATA = {
       "summary": "Abandoned underground after the poisoning of Calth’s sun, a brutalized Word Bearers warband fights a bitter subterranean crusade against the Ultramarines."
     },
     {
+      "id": "unmarked-hh",
+      "title": "Unmarked",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 25.7,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2013-04-30",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "mark-of-calth",
+        "title": "Mark of Calth",
+        "releaseDate": "2013-04-30"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Aftermath of Calth)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.18,
+        "isApproximate": false,
+        "notes": "Unpacked from Mark of Calth (Book 25); directly follows Know No Fear as Oll Persson uses an athame to escape dying Calth toward Terra."
+      },
+      "factions": [
+        "Perpetuals",
+        "Imperium of Man",
+        "Chaos"
+      ],
+      "summary": "Leading his ragged band of Calth refugees with a stolen athame dagger, Perpetual Oll Persson slices open paths through space and time on the long road to Terra."
+    },
+    {
       "id": "calth-that-was",
       "title": "Calth That Was",
       "seriesId": "horus-heresy",
@@ -2005,6 +4178,67 @@ window.WH40K_LORE_DATA = {
         "Word Bearers"
       ],
       "summary": "Beneath the irradiated surface of Calth, Captain Remus Ventanus hunts down the surviving Word Bearers warbands."
+    },
+    {
+      "id": "censure-audio",
+      "title": "Censure",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.18,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2013-09-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Calth)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.22,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Sergeant Aeonid Thiel fights a guerrilla war on poisoned Calth to rejoin the Ultramarines."
+      },
+      "factions": [
+        "Ultramarines",
+        "Word Bearers"
+      ],
+      "summary": "Stranded on the dead world of Calth, red-helmed Sergeant Aeonid Thiel leads a desperate battle through subterranean ruins to escape back to Macragge."
+    },
+    {
+      "id": "stratagem-hh",
+      "title": "Stratagem",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.11,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Macragge)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.24,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); Aeonid Thiel and Roboute Guilliman debate early doctrines that will become the Codex Astartes."
+      },
+      "factions": [
+        "Ultramarines"
+      ],
+      "summary": "In the aftermath of Calth, Roboute Guilliman summons Sergeant Aeonid Thiel to discuss revolutionary new doctrines for warfare against Space Marines."
     },
     {
       "id": "the-iron-within-story",
@@ -2037,6 +4271,35 @@ window.WH40K_LORE_DATA = {
       "summary": "Loyalist Iron Warriors Warsmith Barabas Dantioch holds the inverted fortress of Schadenhold for a year against his own traitorous brothers."
     },
     {
+      "id": "nemesis-hh",
+      "title": "Nemesis",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 13,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2010-08-31",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Dagonet)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.28,
+        "isApproximate": false,
+        "notes": "Book 13 of The Horus Heresy; the Officio Assassinorum dispatches an Execution Force to assassinate Warmaster Horus while Erebus unleashes the Black Pariah."
+      },
+      "factions": [
+        "Officio Assassinorum",
+        "Sons of Horus",
+        "Word Bearers",
+        "Imperial Fists"
+      ],
+      "summary": "A clandestine team of six Imperial Assassins infiltrates Dagonet to end the Heresy with a single kill—while a daemonic anti-assassin hunts the Emperor Himself."
+    },
+    {
       "id": "rules-of-engagement",
       "title": "Rules of Engagement",
       "seriesId": "horus-heresy",
@@ -2067,17 +4330,52 @@ window.WH40K_LORE_DATA = {
       "summary": "An Ultramarines company runs live-fire simulations of Space Marine civil war—only to wonder whether their sparring foes are truly loyal."
     },
     {
+      "id": "gunsight-hh",
+      "title": "Gunsight",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.11,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.32,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); direct sequel to Nemesis following surviving Vindicare Assassin Eristede Kell aboard the Vengeful Spirit."
+      },
+      "factions": [
+        "Officio Assassinorum",
+        "Sons of Horus"
+      ],
+      "summary": "Haunted by the failure on Dagonet, Vindicare Assassin Eristede Kell stalks the dark decks of the Vengeful Spirit for one last shot at Warmaster Horus."
+    },
+    {
       "id": "garro-legion-of-one",
       "title": "Garro: Legion of One",
       "seriesId": "horus-heresy",
       "series": "The Horus Heresy",
-      "seriesOrder": 16.2,
+      "seriesOrder": 42.2,
       "authors": [
         "James Swallow"
       ],
       "releaseDate": "2011-04-15",
       "medium": "Audio Drama",
-      "containedIn": null,
+      "containedIn": {
+        "compilationId": "garro-anthology",
+        "title": "Garro",
+        "releaseDate": "2017-02-28"
+      },
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -2085,13 +4383,202 @@ window.WH40K_LORE_DATA = {
         "year": 7,
         "sortYear": 30007.35,
         "isApproximate": true,
-        "notes": "Garro returns to the dead ruins of Isstvan III and rescues Garviel Loken."
+        "notes": "Unpacked from Garro (Book 42; originally a 2011 audio drama); Garro returns to the dead ruins of Isstvan III and rescues Garviel Loken."
       },
       "factions": [
         "Knights-Errant",
         "Luna Wolves"
       ],
       "summary": "Sent back to the corpse-world of Isstvan III, Nathaniel Garro discovers the shattered mind of Garviel Loken still fighting an endless war."
+    },
+    {
+      "id": "garro-sword-of-truth",
+      "title": "Garro: Sword of Truth",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 42.4,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2012-12-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "garro-anthology",
+        "title": "Garro",
+        "releaseDate": "2017-02-28"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Sol System)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.36,
+        "isApproximate": true,
+        "notes": "Unpacked from Garro (Book 42); Nathaniel Garro intercepts a refugee ship carrying Space Marines from the Traitor Legions."
+      },
+      "factions": [
+        "Knights-Errant",
+        "White Scars",
+        "World Eaters",
+        "Death Guard"
+      ],
+      "summary": "Boarding a mysterious vessel arriving in the Sol System, Garro must determine whether the Space Marines inside are loyalist refugees or Horus’s hidden saboteurs."
+    },
+    {
+      "id": "garro-shield-of-lies",
+      "title": "Garro: Shield of Lies",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 42.5,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2014-05-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "garro-anthology",
+        "title": "Garro",
+        "releaseDate": "2017-02-28"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Terra)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.38,
+        "isApproximate": true,
+        "notes": "Unpacked from Garro (Book 42); Garro investigates a sinister conspiracy involving the burgeoning Lectitio Divinitatus on Terra."
+      },
+      "factions": [
+        "Knights-Errant",
+        "Imperium of Man"
+      ],
+      "summary": "Returning to the sprawling underhives of Terra, Nathaniel Garro uncovers a traitor plot exploiting the spreading faith in the Emperor’s divinity."
+    },
+    {
+      "id": "garro-ashes-of-fealty",
+      "title": "Garro: Ashes of Fealty",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 42.6,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2015-05-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "garro-anthology",
+        "title": "Garro",
+        "releaseDate": "2017-02-28"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007–008.M31 (Terra)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Garro (Book 42); Garro hunts a rogue agent and faces a crisis of conscience over Malcador’s methods."
+      },
+      "factions": [
+        "Knights-Errant",
+        "Death Guard"
+      ],
+      "summary": "Chasing ghosts of his own fallen Legion across Terra, Garro questions how much of his honor he must sacrifice to remain Malcador’s weapon."
+    },
+    {
+      "id": "kryptos-hh",
+      "title": "Kryptos",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.1,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2015-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Cavor Sarta)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.42,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); introduces Raven Guard Nykona Sharrowkyn and Iron Hand Sabik Wayland before Angel Exterminatus."
+      },
+      "factions": [
+        "Raven Guard",
+        "Iron Hands",
+        "Dark Mechanicum"
+      ],
+      "summary": "Raven Guard sniper Nykona Sharrowkyn and Iron Father Sabik Wayland raid a traitor listening post on Cavor Sarta to seize a living encryption device."
+    },
+    {
+      "id": "the-seventh-serpent",
+      "title": "The Seventh Serpent",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 43.08,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2014-12-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "shattered-legions",
+        "title": "Shattered Legions",
+        "releaseDate": "2017-04-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.44,
+        "isApproximate": true,
+        "notes": "Unpacked from Shattered Legions (Book 43); follows the crew of the Sisypheum after Angel Exterminatus into an Alpha Legion trap."
+      },
+      "factions": [
+        "Shattered Legions",
+        "Iron Hands",
+        "Raven Guard",
+        "Alpha Legion"
+      ],
+      "summary": "Guided by a mysterious transmission from an allied force, the Shattered Legion crew of the Sisypheum sails straight into a lethal Alpha Legion web of deceit."
+    },
+    {
+      "id": "the-damnation-of-pythos",
+      "title": "The Damnation of Pythos",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 30,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2014-07-29",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Pythos)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.46,
+        "isApproximate": false,
+        "notes": "Book 30 of The Horus Heresy; Shattered Legions survivors from the Veritas Ferrum stumble onto a daemon-cursed death world."
+      },
+      "factions": [
+        "Iron Hands",
+        "Raven Guard",
+        "Salamanders",
+        "Chaos Daemons"
+      ],
+      "summary": "Seeking refuge on the jungle death world of Pythos after Isstvan V, Iron Hands, Raven Guard, and Salamanders survivors uncover a Davinite ritual birthing an ancient daemon."
     },
     {
       "id": "fear-to-tread",
@@ -2121,17 +4608,51 @@ window.WH40K_LORE_DATA = {
       "summary": "Lured to Signus Prime by Horus, Sanguinius confronts Ka’Bandha and the Red Thirst as the forces of Khorne and Slaanesh try to claim his soul."
     },
     {
+      "id": "sins-of-the-father-hh",
+      "title": "Sins of the Father",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.12,
+      "authors": [
+        "Andy Smillie"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.52,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); Sanguinius meditates on the destinies of Azkaellon and Nassir Amit during the dark passage after Signus."
+      },
+      "factions": [
+        "Blood Angels"
+      ],
+      "summary": "Plagued by visions of his Legion’s future curses, Sanguinius watches Captains Azkaellon and Amit and weighs the twin legacies he will leave behind."
+    },
+    {
       "id": "butchers-nails",
       "title": "Butcher's Nails",
       "seriesId": "horus-heresy",
       "series": "The Horus Heresy",
-      "seriesOrder": 24.1,
+      "seriesOrder": 31.08,
       "authors": [
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2012-06-15",
       "medium": "Audio Drama",
-      "containedIn": null,
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -2139,7 +4660,7 @@ window.WH40K_LORE_DATA = {
         "year": 7,
         "sortYear": 30007.6,
         "isApproximate": true,
-        "notes": "Prelude to Betrayer; Lorgar and Angron unite for the Shadow Crusade."
+        "notes": "Unpacked from Legacies of Betrayal (Book 31; originally a 2012 audio drama); prelude to Betrayer as Lorgar and Angron unite for the Shadow Crusade."
       },
       "factions": [
         "World Eaters",
@@ -2147,6 +4668,38 @@ window.WH40K_LORE_DATA = {
         "Aeldari"
       ],
       "summary": "Lorgar guides a raging Angron toward Ultramar while Eldar assassins attempt to end the World Eaters Primarch before his ascension."
+    },
+    {
+      "id": "inheritor-hh",
+      "title": "Inheritor",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.06,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Shadow Crusade)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.65,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); Word Bearers Dark Apostle Eliphas strikes Ultramar alongside the World Eaters."
+      },
+      "factions": [
+        "Word Bearers",
+        "World Eaters",
+        "Ultramarines"
+      ],
+      "summary": "During the Shadow Crusade, ambitious Word Bearer Torquill Eliphas unleashes dark sorcery upon the Ultramar frontier to claim favor from the Ruinous Powers."
     },
     {
       "id": "betrayer",
@@ -2177,6 +4730,193 @@ window.WH40K_LORE_DATA = {
       "summary": "Khârn and Argel Tal forge an unforgettable brotherhood as Lorgar completes the Ruinstorm ritual and transforms Angron into a Daemon Prince of Khorne."
     },
     {
+      "id": "the-eightfold-path",
+      "title": "The Eightfold Path",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.15,
+      "authors": [
+        "Anthony Reynolds"
+      ],
+      "releaseDate": "2014-04-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007–008.M31",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.72,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Khârn slips deeper into Khorne’s madness in the fighting pits of the Conqueror."
+      },
+      "factions": [
+        "World Eaters",
+        "Khorne"
+      ],
+      "summary": "When a ritual first-blood bout in the Conqueror’s fighting pits is drowned by the newly ascended Angron’s psychic roar, Khârn embraces the Eightfold Path of slaughter."
+    },
+    {
+      "id": "heart-of-the-conqueror",
+      "title": "Heart of the Conqueror",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.17,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2014-08-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007–008.M31",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.74,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Navigator Nisha Andrasta witnesses Daemon Primarch Angron corrupting the World Eaters flagship."
+      },
+      "factions": [
+        "World Eaters",
+        "Khorne"
+      ],
+      "summary": "As Daemon Primarch Angron’s fury warps the living metal of the flagship Conqueror, its Navigator makes a horrifying final sacrifice to wrench the vessel from the Warp."
+    },
+    {
+      "id": "children-of-sicarus",
+      "title": "Children of Sicarus",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.06,
+      "authors": [
+        "Anthony Reynolds"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007–008.M31 (Eye of Terror)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.76,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); follows Kor Phaeron’s battered fleet after fleeing Calth into the Eye of Terror."
+      },
+      "factions": [
+        "Word Bearers",
+        "Chaos"
+      ],
+      "summary": "Having escaped Ultramarines vengeance after Calth, Kor Phaeron leads his surviving Word Bearers into the Eye of Terror to claim the daemon world of Sicarus."
+    },
+    {
+      "id": "soulforge-novella",
+      "title": "Soulforge",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 40.1,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2015-05-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "corax-anthology",
+        "title": "Corax",
+        "releaseDate": "2016-10-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.78,
+        "isApproximate": true,
+        "notes": "Unpacked from Corax (Book 40); Corvus Corax launches his post-Deliverance guerrilla campaign to liberate worlds from the Traitors."
+      },
+      "factions": [
+        "Raven Guard",
+        "Iron Warriors",
+        "Dark Mechanicum"
+      ],
+      "summary": "Determined to strike back after the sabotage of his Legion’s gene-tech, Corax leads the Raven Guard against a heavily fortified traitor forge world."
+    },
+    {
+      "id": "the-shadowmasters",
+      "title": "The Shadowmasters",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 40.2,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2016-10-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "corax-anthology",
+        "title": "Corax",
+        "releaseDate": "2016-10-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.8,
+        "isApproximate": true,
+        "notes": "Unpacked from Corax (Book 40); Mor Deythan shadow-masters infiltrate a traitor stronghold ahead of the Raven Guard."
+      },
+      "factions": [
+        "Raven Guard",
+        "Word Bearers"
+      ],
+      "summary": "Employing their uncanny gift of wraith-slipping, elite Mor Deythan operatives penetrate a traitor fortress to dismantle its leadership from within."
+    },
+    {
+      "id": "the-value-of-fear",
+      "title": "The Value of Fear",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 40.3,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2016-10-25",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "corax-anthology",
+        "title": "Corax",
+        "releaseDate": "2016-10-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.82,
+        "isApproximate": true,
+        "notes": "Unpacked from Corax (Book 40); Raven Guard warriors confront Night Lords terror troops in a war of shadows."
+      },
+      "factions": [
+        "Raven Guard",
+        "Night Lords"
+      ],
+      "summary": "Trapped in a deadly cat-and-mouse skirmish with Night Lords, a Raven Guard officer learns the razor-thin difference between stealth and terror."
+    },
+    {
       "id": "angel-exterminatus",
       "title": "Angel Exterminatus",
       "seriesId": "horus-heresy",
@@ -2205,6 +4945,225 @@ window.WH40K_LORE_DATA = {
       "summary": "Fulgrim convinces Perturabo to seek an ancient Eldar weapon on Iydris—a trap designed to fuel Fulgrim’s apotheosis into a Daemon Primarch."
     },
     {
+      "id": "wolfs-claw",
+      "title": "Wolf's Claw",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.11,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2013-11-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007.M31 (Alaxxes Nebula)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.88,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Bjorn One-Handed claims Terminator armor and a lightning claw during the Alaxxes siege."
+      },
+      "factions": [
+        "Space Wolves",
+        "Alpha Legion"
+      ],
+      "summary": "Beset by the Alpha Legion in the Alaxxes Nebula, maimed warrior Bjorn takes up a lightning claw and Terminator plate to hold the breach for his pack."
+    },
+    {
+      "id": "wolf-king-novella",
+      "title": "Wolf King",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 48.8,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2015-10-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "the-burden-of-loyalty",
+        "title": "The Burden of Loyalty",
+        "releaseDate": "2018-02-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007–008.M31 (Alaxxes Nebula)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.9,
+        "isApproximate": false,
+        "notes": "Unpacked from The Burden of Loyalty (Book 48); Leman Russ and the battered Space Wolves fight to break out of the Alpha Legion blockade at Alaxxes."
+      },
+      "factions": [
+        "Space Wolves",
+        "Alpha Legion",
+        "Dark Angels"
+      ],
+      "summary": "Bled white after Prospero and cornered in the Alaxxes Nebula by the Alpha Legion, Leman Russ confronts his own fury to lead the VI Legion back to Terra."
+    },
+    {
+      "id": "lone-wolf-hh",
+      "title": "Lone Wolf",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.19,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2015-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007–008.M31",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.92,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Bjorn the Fell-Handed faces his daemonic nemesis."
+      },
+      "factions": [
+        "Space Wolves",
+        "Chaos Daemons"
+      ],
+      "summary": "Haunted by the daemon that took his hand on Prospero, Bjorn steps forward alone to settle an ancient blood-feud in fire and frost."
+    },
+    {
+      "id": "little-horus",
+      "title": "Little Horus",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 16.7,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2011-05-03",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "age-of-darkness",
+        "title": "Age of Darkness",
+        "releaseDate": "2011-05-03"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007–008.M31 (Dwell)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.94,
+        "isApproximate": true,
+        "notes": "Unpacked from Age of Darkness (Book 16); Horus Aximand is haunted by dreams of Garviel Loken during the Iron Hands ambush on Dwell."
+      },
+      "factions": [
+        "Sons of Horus",
+        "Iron Hands",
+        "Shattered Legions"
+      ],
+      "summary": "Tormented by guilt over murdering his former brothers on Isstvan III, Horus Aximand leads the XVI Legion on Dwell—straight into Shadrak Meduson’s ambush."
+    },
+    {
+      "id": "ironfire-hh",
+      "title": "Ironfire",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.08,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007–008.M31 (Euphorus)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.96,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); Warsmith Idriss Krendl tests prototype artillery tactics after his defeat at Schadenhold."
+      },
+      "factions": [
+        "Iron Warriors",
+        "Emperor's Children"
+      ],
+      "summary": "Disgraced after failing to break Barabas Dantioch at Schadenhold, Iron Warriors Warsmith Idriss Krendl unleashes ruthless new barrage tactics on Euphorus."
+    },
+    {
+      "id": "the-harrowing",
+      "title": "The Harrowing",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.09,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "007–008.M31 (Callistra Mundi)",
+        "millennium": 31,
+        "year": 7,
+        "sortYear": 30007.98,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); showcases the Alpha Legion’s multi-layered Harrowing battle doctrine on Callistra Mundi."
+      },
+      "factions": [
+        "Alpha Legion",
+        "Imperium of Man"
+      ],
+      "summary": "Deploying misdirection, sleeper operatives, and sudden overwhelming force, the Alpha Legion demonstrates the terrifying precision of a textbook Harrowing."
+    },
+    {
+      "id": "by-the-lions-command",
+      "title": "By the Lion's Command",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.08,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.05,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); Dark Angels Seneschal Corswain hunts Typhon of the Death Guard after Perditus."
+      },
+      "factions": [
+        "Dark Angels",
+        "Death Guard"
+      ],
+      "summary": "Pursuing First Captain Typhon across war-torn space, Dark Angels champion Corswain faces a ruthless choice over an independent human world caught in the crossfire."
+    },
+    {
       "id": "scars",
       "title": "Scars",
       "seriesId": "horus-heresy",
@@ -2231,6 +5190,129 @@ window.WH40K_LORE_DATA = {
         "Death Guard"
       ],
       "summary": "Cut off from the Imperium, Jaghatai Khan uncovers the truth behind the Heresy, crushes an internal lodge coup, and chooses Terra over Horus."
+    },
+    {
+      "id": "brotherhood-of-the-moon",
+      "title": "Brotherhood of the Moon",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.05,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2016-03-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.15,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); follows Scars as Torghun Khan stands trial for joining the warrior lodges."
+      },
+      "factions": [
+        "White Scars"
+      ],
+      "summary": "Brought before the Khagan’s judgement after the lodge mutiny, Torghun Khan recounts how an outsider’s longing for brotherhood led him to the brink of treason."
+    },
+    {
+      "id": "allegiance-hh",
+      "title": "Allegiance",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.12,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.18,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); follows Scars as Thousand Sons survivor Revuel Arvida pledges himself to the White Scars."
+      },
+      "factions": [
+        "White Scars",
+        "Thousand Sons"
+      ],
+      "summary": "Rescued from the ashes of Prospero by Jaghatai Khan, Corvidae psyker Revuel Arvida must prove his loyalty amid the trials of the White Scars lodge rebels."
+    },
+    {
+      "id": "daemonology-hh",
+      "title": "Daemonology",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.13,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.2,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); Mortarion confronts his hatred of sorcery and embraces the occult after failing to sway Jaghatai Khan."
+      },
+      "factions": [
+        "Death Guard",
+        "Chaos"
+      ],
+      "summary": "Reeling from his clash with Jaghatai Khan at Prospero, Mortarion interrogates an archivist on Terathalion and takes his first grim steps toward sorcery."
+    },
+    {
+      "id": "thief-of-revelations",
+      "title": "Thief of Revelations",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.12,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2013-11-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31 (Planet of Sorcerers)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.22,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Magnus shows Ahriman astral visions of Calth, Signus, and Thramas."
+      },
+      "factions": [
+        "Thousand Sons",
+        "Chaos"
+      ],
+      "summary": "Seeking a cure for the Flesh-Change on the Planet of Sorcerers, Ahzek Ahriman is swept across the burning galaxy by Magnus to witness the Heresy’s devastation."
     },
     {
       "id": "savage-weapons",
@@ -2295,6 +5377,191 @@ window.WH40K_LORE_DATA = {
       "summary": "With Curze gravely wounded by the Lion, Jago Sevatarion holds the fracturing Night Lords together and leads a daring boarding action against the Invincible Reason."
     },
     {
+      "id": "the-long-night",
+      "title": "The Long Night",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.03,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2014-12-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31 (Aboard the Invincible Reason)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.38,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); follows Prince of Crows as captured First Captain Sevatar endures imprisonment by the Dark Angels."
+      },
+      "factions": [
+        "Night Lords",
+        "Dark Angels"
+      ],
+      "summary": "Chained in the dark cells of the Dark Angels flagship Invincible Reason, Jago Sevatarion battles agonizing psychic visions and plots a final act of justice."
+    },
+    {
+      "id": "a-safe-and-shadowed-place",
+      "title": "A Safe and Shadowed Place",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.17,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.42,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); direct prelude to Pharos as Night Lords Captain Gendor Skraivok discovers the beacon of Sotha."
+      },
+      "factions": [
+        "Night Lords"
+      ],
+      "summary": "With Curze and Sevatar gone after Thramas, ambitious Night Lord Gendor Skraivok seizes command of a fractured company and sets his sights on Sotha."
+    },
+    {
+      "id": "lucius-the-eternal-blade",
+      "title": "Lucius: The Eternal Blade",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.14,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2014-03-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31 (Planet of Sorcerers)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.45,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); set after Angel Exterminatus as resurrected Lucius duels Thousand Sons blademaster Sanakht."
+      },
+      "factions": [
+        "Emperor's Children",
+        "Thousand Sons",
+        "Slaanesh"
+      ],
+      "summary": "Miraculously restored to life after his death on Iydris, Lucius travels to the Planet of Sorcerers seeking answers—and a duel with the Thousand Sons’ finest swordsman."
+    },
+    {
+      "id": "black-oculus",
+      "title": "Black Oculus",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.14,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31 (Eye of Terror)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.48,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); bridges Angel Exterminatus and Tallarn as Perturabo’s Iron Blood escapes the Eye of Terror."
+      },
+      "factions": [
+        "Iron Warriors"
+      ],
+      "summary": "Guiding Perturabo’s flagship out of the maddening depths of the Eye of Terror, the Navigators of the Iron Blood pay a terrifying physical and spiritual price."
+    },
+    {
+      "id": "perpetual-audio",
+      "title": "Perpetual",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 48.1,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2016-12-13",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-burden-of-loyalty",
+        "title": "The Burden of Loyalty",
+        "releaseDate": "2018-02-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31 (Temporal Echoes: M2 – M25)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.52,
+        "isApproximate": true,
+        "notes": "Unpacked from The Burden of Loyalty (Horus Heresy Book 48; originally released as a 2016 audio drama). Follows Unmarked as Oll Persson’s Warp-jumping journey toward Terra passes through fractured temporal echoes including Verdun, 73 Easting, and the M23–M25 Men of Iron war."
+      },
+      "factions": [
+        "Perpetuals",
+        "Men of Iron",
+        "Chaos"
+      ],
+      "summary": "Using an athame to cut across space and time after escaping Calth, the ancient Perpetual Oll Persson passes through shattered remnants of Earth’s past—including the Dark Age of Technology and its reality-devouring Mechanivores."
+    },
+    {
+      "id": "the-laurel-of-defiance",
+      "title": "The Laurel of Defiance",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.16,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31 (Ultramar)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.55,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); Ultramarines Captain Lucretius Corvo reflects on war and peace during the founding of Imperium Secundus."
+      },
+      "factions": [
+        "Ultramarines"
+      ],
+      "summary": "Honored for valor as Imperium Secundus takes shape, Ultramarines Captain Lucretius Corvo wonders what place Space Marines could ever have in a peaceful galaxy."
+    },
+    {
       "id": "the-unremembered-empire",
       "title": "The Unremembered Empire",
       "seriesId": "horus-heresy",
@@ -2324,6 +5591,313 @@ window.WH40K_LORE_DATA = {
       "summary": "Believing Terra may have fallen behind the Ruinstorm, Guilliman builds a second Imperium on Macragge while Konrad Curze stalks the shadows."
     },
     {
+      "id": "red-marked",
+      "title": "Red-Marked",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.09,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2014-09-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008–009.M31 (Imperium Secundus)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.65,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); Aeonid Thiel leads a squad of censured Ultramarines defending the borders of Imperium Secundus."
+      },
+      "factions": [
+        "Ultramarines",
+        "Alpha Legion"
+      ],
+      "summary": "Commanding a unit of censured red-helmed Ultramarines, Sergeant Aeonid Thiel uncovers traitor infiltration threatening Imperium Secundus from within."
+    },
+    {
+      "id": "herald-of-sanguinius",
+      "title": "The Herald of Sanguinius",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.13,
+      "authors": [
+        "Andy Smillie"
+      ],
+      "releaseDate": "2015-03-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008–009.M31 (Macragge)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.7,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); Sanguinary Guard Commander Azkaellon protects Emperor Regent Sanguinius on Macragge."
+      },
+      "factions": [
+        "Blood Angels",
+        "Ultramarines"
+      ],
+      "summary": "With Sanguinius crowned Regent of Imperium Secundus amid constant assassination threats, Azkaellon chooses a warrior to bear the sacred mantle of the Sanguinor."
+    },
+    {
+      "id": "guardian-of-order",
+      "title": "Guardian of Order",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.16,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2015-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31 (Caliban)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.75,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Zahariel and Lord Cypher discover the Ouroboros stirring beneath Caliban."
+      },
+      "factions": [
+        "Dark Angels",
+        "Chaos"
+      ],
+      "summary": "Surveying the ruined Northwilds Arcology on Caliban alongside Lord Cypher, Librarian Zahariel discovers that the ancient Warp entity known as the Ouroboros is awakening."
+    },
+    {
+      "id": "master-of-the-first",
+      "title": "Master of the First",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.1,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2014-05-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008–009.M31 (Caliban)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.78,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); disgraced Terran Dark Angel Merir Astelan plots his return to power on Luther’s Caliban."
+      },
+      "factions": [
+        "Dark Angels"
+      ],
+      "summary": "Exiled to Caliban by Lion El’Jonson, veteran Chapter Master Merir Astelan maneuvers against Luther’s inner circle as the homeworld slides toward secession."
+    },
+    {
+      "id": "ravenlord-novella",
+      "title": "Ravenlord",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 40.4,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2014-09-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "corax-anthology",
+        "title": "Corax",
+        "releaseDate": "2016-10-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31 (Carinae)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.82,
+        "isApproximate": true,
+        "notes": "Unpacked from Corax (Book 40); Corvus Corax leads the Raven Guard to topple a traitor regime on Carinae."
+      },
+      "factions": [
+        "Raven Guard",
+        "Imperial Army"
+      ],
+      "summary": "Deploying both his Shadowmasters and mutated Raptors, Corax liberates a captive world from Horus’s yoke while grappling with the tragic degeneration of his sons."
+    },
+    {
+      "id": "the-divine-word",
+      "title": "The Divine Word",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 31.13,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2015-02-24",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "legacies-of-betrayal",
+        "title": "Legacies of Betrayal",
+        "releaseDate": "2015-02-24"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.85,
+        "isApproximate": true,
+        "notes": "Unpacked from Legacies of Betrayal (Book 31); Imperial Commander Marcus Valerius receives prophetic visions leading him to the Lectitio Divinitatus."
+      },
+      "factions": [
+        "Imperial Army",
+        "Raven Guard",
+        "Alpha Legion"
+      ],
+      "summary": "Plagued by prophetic dreams of a coiled hydra, Therion Cohort commander Marcus Valerius turns defeat into victory—and discovers solace in faith in the Emperor."
+    },
+    {
+      "id": "sons-of-the-forge",
+      "title": "Sons of the Forge",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 50.3,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2018-07-31",
+      "medium": "Novel",
+      "containedIn": {
+        "compilationId": "born-of-flame",
+        "title": "Born of Flame",
+        "releaseDate": "2018-07-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008–009.M31",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.88,
+        "isApproximate": true,
+        "notes": "Unpacked from Born of Flame (Book 50); chronicles Forgefather T’kell’s quest to safeguard Vulkan’s seven surviving artefacts."
+      },
+      "factions": [
+        "Salamanders",
+        "Death Guard"
+      ],
+      "summary": "Honoring Vulkan’s final command before Isstvan V, Forgefather T’kell leads a band of Salamanders across war-ravaged space to hide the Primarch’s relics from traitor hands."
+    },
+    {
+      "id": "all-that-remains",
+      "title": "All That Remains",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.1,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.92,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); traumatized Imperial Army veterans are recruited into Malcador’s covert war."
+      },
+      "factions": [
+        "Imperial Army",
+        "Knights-Errant"
+      ],
+      "summary": "Broken by the horrors of the Heresy, a squad of shell-shocked Imperial Army soldiers receives a stark offer of purpose from a grey-armored giant."
+    },
+    {
+      "id": "wolf-hunt",
+      "title": "Wolf Hunt",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.07,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "008.M31 (Terra)",
+        "millennium": 31,
+        "year": 8,
+        "sortYear": 30008.95,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); Severian of the Knights-Errant hunts a rogue Thunder Warrior in Terra’s undercity."
+      },
+      "factions": [
+        "Knights-Errant",
+        "Thunder Warriors"
+      ],
+      "summary": "Continuing the story of The Outcast Dead, Knight-Errant Severian tracks the last surviving Thunder Warriors through the lawless depths of Terra’s Petitioner’s City."
+    },
+    {
+      "id": "deathfire",
+      "title": "Deathfire",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 32,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2015-11-03",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Voyage to Nocturne)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.1,
+        "isApproximate": false,
+        "notes": "Book 32 of The Horus Heresy; Artellus Numeon braves the Ruinstorm to carry Vulkan’s body from Macragge back to Mount Deathfire on Nocturne."
+      },
+      "factions": [
+        "Salamanders",
+        "Word Bearers",
+        "Chaos Daemons"
+      ],
+      "summary": "Refusing to accept that Vulkan is truly dead, First Captain Artellus Numeon leads sixty-seven Salamanders through the daemon-haunted Ruinstorm to return their Primarch to Nocturne."
+    },
+    {
       "id": "vengeful-spirit",
       "title": "Vengeful Spirit",
       "seriesId": "horus-heresy",
@@ -2350,6 +5924,321 @@ window.WH40K_LORE_DATA = {
         "Knights-Errant"
       ],
       "summary": "Horus invades Molech to enter the same Warp gate the Emperor once walked, emerging as the Ascendant vessel of Chaos Undivided."
+    },
+    {
+      "id": "wolf-mother",
+      "title": "Wolf Mother",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.21,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Post-Molech)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.25,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); follows Vengeful Spirit as Perpetual Alivia Sureka and Knight-Errant Severian battle the Serpent Cult."
+      },
+      "factions": [
+        "Perpetuals",
+        "Knights-Errant",
+        "Chaos"
+      ],
+      "summary": "Fleeing Horus’s conquest of Molech aboard a refugee vessel, Perpetual Alivia Sureka teams up with Severian to destroy a Serpent Cult cell threatening her daughters."
+    },
+    {
+      "id": "twisted-hh",
+      "title": "Twisted",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 33.2,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2016-01-26",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "war-without-end",
+        "title": "War Without End",
+        "releaseDate": "2016-01-26"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Aboard the Vengeful Spirit)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.28,
+        "isApproximate": true,
+        "notes": "Unpacked from War Without End (Book 33); Maloghurst the Twisted navigates rival factions and daemonic intrigue inside the Sons of Horus."
+      },
+      "factions": [
+        "Sons of Horus",
+        "Chaos Daemons"
+      ],
+      "summary": "As Horus’s ascension transforms the XVI Legion, equerry Maloghurst the Twisted must outmaneuver scheming captains and sinister Warp forces to keep the Warmaster’s court intact."
+    },
+    {
+      "id": "tallarn-witness",
+      "title": "Tallarn: Witness",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 45.1,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2017-08-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "tallarn-anthology",
+        "title": "Tallarn",
+        "releaseDate": "2017-08-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Battle of Tallarn)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.32,
+        "isApproximate": false,
+        "notes": "Unpacked from Tallarn (Book 45); prelude to the virus-bombing of Tallarn by Perturabo’s Iron Warriors."
+      },
+      "factions": [
+        "Iron Warriors",
+        "Imperial Army"
+      ],
+      "summary": "As the Iron Warriors fleet arrives in orbit to glass Tallarn with virus bombs, a doomed Imperial defender witnesses the death of a green world."
+    },
+    {
+      "id": "tallarn-executioner",
+      "title": "Tallarn: Executioner",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 45.2,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2013-11-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "tallarn-anthology",
+        "title": "Tallarn",
+        "releaseDate": "2017-08-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Battle of Tallarn)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.36,
+        "isApproximate": false,
+        "notes": "Unpacked from Tallarn (Book 45); armored tank warfare across the toxic wastes of virus-bombed Tallarn."
+      },
+      "factions": [
+        "Imperial Army",
+        "Iron Warriors"
+      ],
+      "summary": "Emerging from subterranean shelters onto a poisoned wasteland, the crew of the Imperial tank Executioner wages a grinding armored duel against the Iron Warriors."
+    },
+    {
+      "id": "tallarn-siren",
+      "title": "Tallarn: Siren",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 45.3,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2017-08-29",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "tallarn-anthology",
+        "title": "Tallarn",
+        "releaseDate": "2017-08-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Battle of Tallarn)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.4,
+        "isApproximate": true,
+        "notes": "Unpacked from Tallarn (Book 45); clandestine Vanus Assassin and Alpha Legion intrigue beneath the armored war on Tallarn."
+      },
+      "factions": [
+        "Officio Assassinorum",
+        "Alpha Legion",
+        "Iron Warriors"
+      ],
+      "summary": "Beneath the roar of millions of clashing tanks on Tallarn, secret Imperial and Alpha Legion agents race to uncover the true relic Perturabo seeks."
+    },
+    {
+      "id": "tallarn-ironclad",
+      "title": "Tallarn: Ironclad",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 45.4,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2015-04-01",
+      "medium": "Novel",
+      "containedIn": {
+        "compilationId": "tallarn-anthology",
+        "title": "Tallarn",
+        "releaseDate": "2017-08-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Climax of Tallarn)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.45,
+        "isApproximate": false,
+        "notes": "Unpacked from Tallarn (Book 45); the climax of the Battle of Tallarn as Perturabo seeks the Black Oculus beneath the poisoned sands."
+      },
+      "factions": [
+        "Iron Warriors",
+        "Imperial Army",
+        "Alpha Legion",
+        "Sons of Horus"
+      ],
+      "summary": "As the largest tank battle in Imperial history reaches its apocalyptic peak, Perturabo’s obsession with an ancient xenos portal beneath Tallarn draws Horus’s own intervention."
+    },
+    {
+      "id": "the-eagles-talon",
+      "title": "The Eagle's Talon",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.14,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2014-11-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Tallarn Orbit)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.48,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); Imperial Fists board an Iron Warriors warship above Tallarn."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Iron Warriors"
+      ],
+      "summary": "In high orbit above besieged Tallarn, an Imperial Fists boarding party storms the Iron Warriors battleship Eagle’s Talon to cripple Perturabo’s armada."
+    },
+    {
+      "id": "iron-corpses",
+      "title": "Iron Corpses",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 35.15,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2015-04-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "eye-of-terra",
+        "title": "Eye of Terra",
+        "releaseDate": "2016-03-29"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Tallarn)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.52,
+        "isApproximate": true,
+        "notes": "Unpacked from Eye of Terra (Book 35); Warsmith Koparnos struggles to survive amid ruined Titans on Tallarn."
+      },
+      "factions": [
+        "Iron Warriors",
+        "Collegia Titanica"
+      ],
+      "summary": "Following the orbital disaster of the Eagle’s Talon, Warsmith Koparnos navigates a graveyard of fallen Titans on Tallarn while questioning the futility of the siege."
+    },
+    {
+      "id": "raptor-audio",
+      "title": "Raptor",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 40.5,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2015-09-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "corax-anthology",
+        "title": "Corax",
+        "releaseDate": "2016-10-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.56,
+        "isApproximate": true,
+        "notes": "Unpacked from Corax (Book 40); focuses on Navar Hef and the tragic mutated Raptors of the Raven Guard."
+      },
+      "factions": [
+        "Raven Guard"
+      ],
+      "summary": "Shunned as monsters by their unaltered brothers, Navar Hef and the Alpha Legion–tainted Raptors fight to prove they are still true sons of Corvus Corax."
+    },
+    {
+      "id": "weregeld-novella",
+      "title": "Weregeld",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 40.6,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2016-10-25",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "corax-anthology",
+        "title": "Corax",
+        "releaseDate": "2016-10-25"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009–010.M31 (Battle of Yarant)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.6,
+        "isApproximate": true,
+        "notes": "Unpacked from Corax (Book 40); concludes Corax’s Heresy arc as the Raven Guard rescue the Space Wolves at Yarant and Corax grants his mutated sons the Emperor’s Peace."
+      },
+      "factions": [
+        "Raven Guard",
+        "Space Wolves",
+        "Alpha Legion",
+        "Sons of Horus"
+      ],
+      "summary": "Fighting through traitor blockades to rescue the beleaguered Space Wolves, Corax confronts the final tragedy of the Raptors—paying a blood price that scars him forever."
     },
     {
       "id": "pharos",
@@ -2381,6 +6270,192 @@ window.WH40K_LORE_DATA = {
       "summary": "As Night Lords assault Mount Pharos on Sotha, Warsmith Dantioch’s final sacrifice overloads the xenos beacon—drawing the gaze of the Tyranid Hive Mind."
     },
     {
+      "id": "the-heart-of-the-pharos",
+      "title": "The Heart of the Pharos",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 48.5,
+      "authors": [
+        "L.J. Goulding"
+      ],
+      "releaseDate": "2016-09-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-burden-of-loyalty",
+        "title": "The Burden of Loyalty",
+        "releaseDate": "2018-02-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009–010.M31 (Sotha)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.75,
+        "isApproximate": true,
+        "notes": "Unpacked from The Burden of Loyalty (Book 48); companion to Pharos exploring Warsmith Dantioch and Alexis Polux’s defense of Mount Pharos."
+      },
+      "factions": [
+        "Ultramarines",
+        "Imperial Fists",
+        "Iron Warriors",
+        "Night Lords"
+      ],
+      "summary": "As darkness closes around Sotha, loyalist Iron Warrior Barabas Dantioch and Imperial Fist Alexis Polux probe the alien mysteries inside Mount Pharos."
+    },
+    {
+      "id": "ghosts-speak-not",
+      "title": "Ghosts Speak Not",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.11,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Titan / Sol)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.8,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); Amendera Kendel of the Sisters of Silence hunts a traitor spy network for Malcador."
+      },
+      "factions": [
+        "Sisters of Silence",
+        "Knights-Errant"
+      ],
+      "summary": "Sworn to Malcador’s secret order, Oblivion Knight Amendera Kendel tracks a traitor conspiracy through the silent corridors of the Sol System."
+    },
+    {
+      "id": "patience-hh",
+      "title": "Patience",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.13,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.85,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); Malcador’s agents demonstrate calculated restraint in the shadow war."
+      },
+      "factions": [
+        "Knights-Errant",
+        "Imperium of Man"
+      ],
+      "summary": "Operating deep in the Silent War, an operative of the Sigillite waits out a traitor cell with ice-cold discipline to uncover the greater plot."
+    },
+    {
+      "id": "distant-echoes-of-old-night",
+      "title": "Distant Echoes of Old Night",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.1,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.9,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); Death Guard forces confront ancient forgotten terrors in the shadow war."
+      },
+      "factions": [
+        "Death Guard",
+        "Imperium of Man"
+      ],
+      "summary": "In a desolate warzone far from Terra, Death Guard invaders awaken a lethal relic left over from the darkest days of the Age of Strife."
+    },
+    {
+      "id": "luna-mendax",
+      "title": "Luna Mendax",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 37.06,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2016-05-31",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-silent-war",
+        "title": "The Silent War",
+        "releaseDate": "2016-05-31"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "009.M31 (Luna)",
+        "millennium": 31,
+        "year": 9,
+        "sortYear": 30009.95,
+        "isApproximate": true,
+        "notes": "Unpacked from The Silent War (Book 37); Garviel Loken wrestles with his fractured memories on Luna."
+      },
+      "factions": [
+        "Knights-Errant",
+        "Luna Wolves"
+      ],
+      "summary": "Recovering on Luna after his rescue from Isstvan III, Garviel Loken is confronted by phantom visions of Horus and must reclaim his true identity."
+    },
+    {
+      "id": "angels-of-caliban",
+      "title": "Angels of Caliban",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 38,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2016-06-28",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "010.M31 (Macragge & Caliban)",
+        "millennium": 31,
+        "year": 10,
+        "sortYear": 30010.1,
+        "isApproximate": false,
+        "notes": "Book 38 of The Horus Heresy; Lion El’Jonson enforces martial law on Macragge hunting Curze while Luther declares Caliban independent."
+      },
+      "factions": [
+        "Dark Angels",
+        "Ultramarines",
+        "Blood Angels",
+        "Night Lords"
+      ],
+      "summary": "Named Lord Protector of Imperium Secundus, Lion El’Jonson hunts Konrad Curze through the Illyrian wastes—unaware that Luther has proclaimed Caliban’s independence."
+    },
+    {
       "id": "the-path-of-heaven",
       "title": "The Path of Heaven",
       "seriesId": "horus-heresy",
@@ -2409,6 +6484,67 @@ window.WH40K_LORE_DATA = {
       "summary": "Hunted by Mortarion and Eidolon for four years, Jaghatai Khan discovers the prototype Webway gate Dark Glass and races toward Terra."
     },
     {
+      "id": "the-last-son-of-prospero",
+      "title": "The Last Son of Prospero",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.14,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "010.M31 (Terra)",
+        "millennium": 31,
+        "year": 10,
+        "sortYear": 30010.3,
+        "isApproximate": false,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); directly follows The Path of Heaven as Malcador fuses Revuel Arvida with a shard of Magnus to create Janus."
+      },
+      "factions": [
+        "White Scars",
+        "Thousand Sons",
+        "Knights-Errant",
+        "Grey Knights"
+      ],
+      "summary": "Arriving on Terra with the White Scars while succumbing to the Flesh-Change, Revuel Arvida undergoes Malcador’s secret ritual to become Janus—first Supreme Grand Master of the Grey Knights."
+    },
+    {
+      "id": "the-crimson-king",
+      "title": "The Crimson King",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 44,
+      "authors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2017-06-27",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "010–011.M31",
+        "millennium": 31,
+        "year": 10,
+        "sortYear": 30010.45,
+        "isApproximate": false,
+        "notes": "Book 44 of The Horus Heresy; Ahzek Ahriman quests across the galaxy to reassemble the shattered soul-shards of Magnus the Red."
+      },
+      "factions": [
+        "Thousand Sons",
+        "Space Wolves",
+        "Chaos"
+      ],
+      "summary": "With Magnus broken in body and spirit after Prospero, Ahzek Ahriman leads a cabal across realspace and the Warp to recover the Crimson King’s scattered shards—binding the XV Legion to Horus."
+    },
+    {
       "id": "praetorian-of-dorn",
       "title": "Praetorian of Dorn",
       "seriesId": "horus-heresy",
@@ -2434,6 +6570,102 @@ window.WH40K_LORE_DATA = {
         "Alpha Legion"
       ],
       "summary": "Alpha Legion sleeper agents strike across the Sol System, culminating in a lethal confrontation between Rogal Dorn and Alpharius on Pluto."
+    },
+    {
+      "id": "garro-vow-of-faith",
+      "title": "Garro: Vow of Faith",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 42.7,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2015-11-01",
+      "medium": "Novella",
+      "containedIn": {
+        "compilationId": "garro-anthology",
+        "title": "Garro",
+        "releaseDate": "2017-02-28"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "010–011.M31 (Terra)",
+        "millennium": 31,
+        "year": 10,
+        "sortYear": 30010.75,
+        "isApproximate": true,
+        "notes": "Unpacked from Garro (Book 42); concluding novella of Garro’s Knight-Errant arc as he leaves Malcador’s service to protect Euphrati Keeler."
+      },
+      "factions": [
+        "Knights-Errant",
+        "Imperium of Man",
+        "Chaos Daemons"
+      ],
+      "summary": "Relinquishing his grey armor and Malcador’s badge of office, Nathaniel Garro sets out alone to find Saint Euphrati Keeler and defend the nascent faith of the Imperium."
+    },
+    {
+      "id": "the-binary-succession",
+      "title": "The Binary Succession",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 48.2,
+      "authors": [
+        "David Annandale"
+      ],
+      "releaseDate": "2017-01-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-burden-of-loyalty",
+        "title": "The Burden of Loyalty",
+        "releaseDate": "2018-02-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "010–011.M31 (Terra)",
+        "millennium": 31,
+        "year": 10,
+        "sortYear": 30010.85,
+        "isApproximate": false,
+        "notes": "Unpacked from The Burden of Loyalty (Book 48); chronicles the formal political birth of the Adeptus Mechanicus on Terra."
+      },
+      "factions": [
+        "Adeptus Mechanicus",
+        "Imperium of Man",
+        "Collegia Titanica"
+      ],
+      "summary": "With Mars lost to the Dark Mechanicum, loyalist Martian envoys bring an Imperator Titan before the Senatorum Imperialis to force the creation of the Adeptus Mechanicus."
+    },
+    {
+      "id": "ordo-sinister-hh",
+      "title": "Ordo Sinister",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 48.4,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2018-02-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-burden-of-loyalty",
+        "title": "The Burden of Loyalty",
+        "releaseDate": "2018-02-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "010–011.M31 (Webway War)",
+        "millennium": 31,
+        "year": 10,
+        "sortYear": 30010.92,
+        "isApproximate": true,
+        "notes": "Unpacked from The Burden of Loyalty (Book 48); introduces the terrifying Psi-Titans of the Ordo Sinister deployed inside the Imperial Webway."
+      },
+      "factions": [
+        "Collegia Titanica",
+        "Adeptus Custodes",
+        "Chaos Daemons"
+      ],
+      "summary": "Bound solely to the Emperor’s direct command, the nightmare Psi-Titans of the Ordo Sinister march into the Impossible City of the Webway to stem the daemonic tide."
     },
     {
       "id": "master-of-mankind",
@@ -2465,6 +6697,68 @@ window.WH40K_LORE_DATA = {
       "summary": "Custodians, Sisters of Silence, and Mechanicum forces wage a hopeless five-year war inside the Webway against Drach’nyen until the Emperor Himself takes the field."
     },
     {
+      "id": "magisterium-hh",
+      "title": "Magisterium",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.16,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "011.M31 (Terra)",
+        "millennium": 31,
+        "year": 11,
+        "sortYear": 30011.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); Constantin Valdor and Rogal Dorn confront the aftermath of the War in the Webway."
+      },
+      "factions": [
+        "Adeptus Custodes",
+        "Imperial Fists"
+      ],
+      "summary": "In the grim wake of the Webway’s collapse, Captain-General Constantin Valdor reflects on the founding of the Custodes and the gulf separating him from the Primarchs."
+    },
+    {
+      "id": "into-exile",
+      "title": "Into Exile",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 48.3,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2018-02-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "the-burden-of-loyalty",
+        "title": "The Burden of Loyalty",
+        "releaseDate": "2018-02-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "011.M31 (Post-Webway War)",
+        "millennium": 31,
+        "year": 11,
+        "sortYear": 30011.45,
+        "isApproximate": true,
+        "notes": "Unpacked from The Burden of Loyalty (Book 48); follows Arkhan Land in the aftermath of The Master of Mankind."
+      },
+      "factions": [
+        "Adeptus Mechanicus",
+        "Imperium of Man"
+      ],
+      "summary": "Shaken by the collapse of the Webway Project and the loss of his allies, technoarchaeologist Arkhan Land contemplates exile as Horus’s fleet closes on Sol."
+    },
+    {
       "id": "ruinstorm",
       "title": "Ruinstorm",
       "seriesId": "horus-heresy",
@@ -2493,6 +6787,66 @@ window.WH40K_LORE_DATA = {
       "summary": "Learning Terra still stands, three Primarchs sail into the daemon-haunted Ruinstorm so Sanguinius can reach the Throneworld."
     },
     {
+      "id": "old-earth",
+      "title": "Old Earth",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 47,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2017-11-28",
+      "medium": "Novel",
+      "containedIn": null,
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "011–012.M31 (Nocturne to Terra)",
+        "millennium": 31,
+        "year": 11,
+        "sortYear": 30011.85,
+        "isApproximate": false,
+        "notes": "Book 47 of The Horus Heresy; reborn in Mount Deathfire, Vulkan journeys through the Webway to Terra while Shadrak Meduson’s war reaches its climax."
+      },
+      "factions": [
+        "Salamanders",
+        "Iron Hands",
+        "Sons of Horus",
+        "The Emperor"
+      ],
+      "summary": "Reborn from the fires of Nocturne, Vulkan traverses the perilous Webway toward Holy Terra to receive the Emperor’s final failsafe—the Talisman of Seven Hammers."
+    },
+    {
+      "id": "the-thirteenth-wolf",
+      "title": "The Thirteenth Wolf",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 48.7,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2016-05-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "the-burden-of-loyalty",
+        "title": "The Burden of Loyalty",
+        "releaseDate": "2018-02-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "012.M31",
+        "millennium": 31,
+        "year": 12,
+        "sortYear": 30012.2,
+        "isApproximate": true,
+        "notes": "Unpacked from The Burden of Loyalty (Book 48); Space Wolves uncover the lingering mystery of the 13th Great Company after Prospero."
+      },
+      "factions": [
+        "Space Wolves",
+        "Thousand Sons"
+      ],
+      "summary": "On the eve of Leman Russ’s fateful strike against Horus, a Space Wolves pack confronts echoes of the lost Thirteenth Company vanished into the Warp."
+    },
+    {
       "id": "wolfsbane",
       "title": "Wolfsbane",
       "seriesId": "horus-heresy",
@@ -2518,6 +6872,160 @@ window.WH40K_LORE_DATA = {
         "Sons of Horus"
       ],
       "summary": "Armed with the Emperor’s spear, Leman Russ strikes directly at the Vengeful Spirit to wound Horus and buy Terra precious time."
+    },
+    {
+      "id": "blackshield-hh",
+      "title": "Blackshield",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.13,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "012.M31",
+        "millennium": 31,
+        "year": 12,
+        "sortYear": 30012.55,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); examines rogue Space Marines who have scoured away their Legion heraldry."
+      },
+      "factions": [
+        "Space Marines"
+      ],
+      "summary": "Having cast aside both Emperor and Warmaster, a band of heraldry-stripped Blackshield Astartes carves out a brutal survival on the war’s lawless fringes."
+    },
+    {
+      "id": "the-soul-severed",
+      "title": "The Soul, Severed",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.15,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "012–013.M31",
+        "millennium": 31,
+        "year": 12,
+        "sortYear": 30012.65,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); Lord Commander Eidolon tries to rally the fractured Emperor’s Children ahead of Ullanor."
+      },
+      "factions": [
+        "Emperor's Children",
+        "Slaanesh"
+      ],
+      "summary": "With Fulgrim lost to decadent isolation, Lord Commander Eidolon fights to hold the splintered III Legion together as the Warmaster summons all traitors to Terra."
+    },
+    {
+      "id": "valerius-audio",
+      "title": "Valerius",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.11,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2017-05-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "012–013.M31",
+        "millennium": 31,
+        "year": 12,
+        "sortYear": 30012.75,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); concludes Marcus Valerius’s story as he prepares to join the defense of Terra."
+      },
+      "factions": [
+        "Imperial Army",
+        "Raven Guard"
+      ],
+      "summary": "Guided by prophetic visions that once saved the Raven Guard, mortal commander Marcus Valerius faces a final test of faith before the coming storm."
+    },
+    {
+      "id": "the-grey-raven",
+      "title": "The Grey Raven",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.1,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "012–013.M31",
+        "millennium": 31,
+        "year": 12,
+        "sortYear": 30012.85,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); Raven Guard Knight-Errant Balsar Kurthuri serves on Terra before the Siege."
+      },
+      "factions": [
+        "Raven Guard",
+        "Knights-Errant"
+      ],
+      "summary": "Torn between his silent oaths to Corax and his duty to Malcador the Sigillite, a Raven Guard Knight-Errant investigates treason on the eve of the Siege."
+    },
+    {
+      "id": "dark-compliance",
+      "title": "Dark Compliance",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.01,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2017-08-01",
+      "medium": "Audio Drama",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "013.M31",
+        "millennium": 31,
+        "year": 13,
+        "sortYear": 30013.1,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); Horus’s emissaries force a neutral world to bend the knee on the march toward Terra."
+      },
+      "factions": [
+        "Sons of Horus",
+        "Imperium of Man"
+      ],
+      "summary": "As Horus’s warfleet surges toward the Sol System, a Sons of Horus emissary delivers the Warmaster’s ultimatum of “Dark Compliance” to a terrified world."
     },
     {
       "id": "slaves-to-darkness",
@@ -2549,6 +7057,37 @@ window.WH40K_LORE_DATA = {
       "summary": "As Horus teeters on death from Russ’s wound, Perturabo drags Angron to Ullanor and Lorgar’s coup fails before the final push to Sol."
     },
     {
+      "id": "the-painted-count",
+      "title": "The Painted Count",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.03,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "013.M31",
+        "millennium": 31,
+        "year": 13,
+        "sortYear": 30013.3,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); Night Lords commander Gendor Skraivok claims a daemon sword before the Siege of Terra."
+      },
+      "factions": [
+        "Night Lords",
+        "Chaos Daemons"
+      ],
+      "summary": "Seeking absolute dominion over the splintered VIII Legion ahead of the Siege of Terra, Gendor Skraivok binds himself to a treacherous daemon blade."
+    },
+    {
       "id": "titandeath",
       "title": "Titandeath",
       "seriesId": "horus-heresy",
@@ -2575,6 +7114,160 @@ window.WH40K_LORE_DATA = {
         "Sons of Horus"
       ],
       "summary": "Hundreds of god-engines clash across Beta-Garmon as the loyalist Titan Legions bleed Horus’s armada before it can reach Terra."
+    },
+    {
+      "id": "the-ember-wolves",
+      "title": "The Ember Wolves",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.08,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "013.M31 (Beta-Garmon)",
+        "millennium": 31,
+        "year": 13,
+        "sortYear": 30013.55,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); traitor Titan Legion Legio Audax hunts loyalist god-engines in the prelude to Terra."
+      },
+      "factions": [
+        "Collegia Titanica",
+        "World Eaters"
+      ],
+      "summary": "Pack-hunting Warhound Titans of the traitor Legio Audax stalk loyalist war machines across the apocalyptic battlefields guarding the road to Sol."
+    },
+    {
+      "id": "exocytosis-hh",
+      "title": "Exocytosis",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.09,
+      "authors": [
+        "James Swallow"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "013.M31",
+        "millennium": 31,
+        "year": 13,
+        "sortYear": 30013.65,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); follows First Captain Calas Typhon’s final transformation into the Host of the Destroyer Hive."
+      },
+      "factions": [
+        "Death Guard",
+        "Nurgle"
+      ],
+      "summary": "On the eve of the Death Guard’s doomed voyage to Terra, Calas Typhon embraces Nurgle’s foulest blessing—ensuring Mortarion’s Legion will fall to plague."
+    },
+    {
+      "id": "dreams-of-unity",
+      "title": "Dreams of Unity",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.05,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "013.M31 (Terra)",
+        "millennium": 31,
+        "year": 13,
+        "sortYear": 30013.72,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); surviving Thunder Warriors on Terra witness the Imperium preparing for Horus’s siege."
+      },
+      "factions": [
+        "Thunder Warriors",
+        "Adeptus Custodes"
+      ],
+      "summary": "Hidden among Terra’s gladiatorial pits as Horus’s fleet nears, the last dying Thunder Warriors confront Custodians—and the bitter legacy of Unification."
+    },
+    {
+      "id": "duty-waits",
+      "title": "Duty Waits",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.04,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "013.M31 (Imperial Palace)",
+        "millennium": 31,
+        "year": 13,
+        "sortYear": 30013.78,
+        "isApproximate": true,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); Imperial Fists Captain Maxime Thane guards the Bhab Bastion before the Siege."
+      },
+      "factions": [
+        "Imperial Fists"
+      ],
+      "summary": "As Rogal Dorn strips the last gold from the Imperial Palace, Captain Maxime Thane steadies his Imperial Fists for the apocalyptic siege about to break."
+    },
+    {
+      "id": "the-board-is-set",
+      "title": "The Board is Set",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.12,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "013.M31 (Imperial Palace)",
+        "millennium": 31,
+        "year": 13,
+        "sortYear": 30013.84,
+        "isApproximate": false,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); the Emperor and Malcador play a symbolic game of regicide modeling the coming Siege of Terra."
+      },
+      "factions": [
+        "The Emperor",
+        "Imperium of Man"
+      ],
+      "summary": "In the quiet hours before Horus’s armada breaches the Sol System, the Emperor and Malcador play out every possible path of the Siege across a regicide board."
     },
     {
       "id": "the-buried-dagger",
@@ -2604,6 +7297,37 @@ window.WH40K_LORE_DATA = {
         "Nurgle"
       ],
       "summary": "Betrayed by Typhon in the Warp, Mortarion surrenders his Legion to Nurgle while Malcador hides Titan to forge the Grey Knights."
+    },
+    {
+      "id": "now-peals-midnight",
+      "title": "Now Peals Midnight",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": 52.02,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "heralds-of-the-siege",
+        "title": "Heralds of the Siege",
+        "releaseDate": "2018-11-27"
+      },
+      "eraId": "horus-heresy",
+      "inGameTime": {
+        "display": "013–014.M31 (Sol System)",
+        "millennium": 31,
+        "year": 13,
+        "sortYear": 30013.95,
+        "isApproximate": false,
+        "notes": "Unpacked from Heralds of the Siege (Book 52); bridges directly into The Solar War as the first warning bells sound across the Sol System."
+      },
+      "factions": [
+        "Imperial Fists",
+        "Imperium of Man"
+      ],
+      "summary": "As the astronomical clocks of Terra strike the final hour before Horus’s armada translates into realspace, Rogal Dorn orders the defenses of Sol to wake."
     },
     {
       "id": "the-solar-war",
@@ -2917,7 +7641,7 @@ window.WH40K_LORE_DATA = {
       "title": "The End and the Death: Volume I",
       "seriesId": "siege-of-terra",
       "series": "The Siege of Terra",
-      "seriesOrder": 8.1,
+      "seriesOrder": 8,
       "authors": [
         "Dan Abnett"
       ],
@@ -2947,7 +7671,7 @@ window.WH40K_LORE_DATA = {
       "title": "The End and the Death: Volume II",
       "seriesId": "siege-of-terra",
       "series": "The Siege of Terra",
-      "seriesOrder": 8.2,
+      "seriesOrder": 9,
       "authors": [
         "Dan Abnett"
       ],
@@ -2976,7 +7700,7 @@ window.WH40K_LORE_DATA = {
       "title": "The End and the Death: Volume III",
       "seriesId": "siege-of-terra",
       "series": "The Siege of Terra",
-      "seriesOrder": 8.3,
+      "seriesOrder": 10,
       "authors": [
         "Dan Abnett"
       ],
@@ -3005,7 +7729,7 @@ window.WH40K_LORE_DATA = {
       "title": "Angels of Another Age",
       "seriesId": "siege-of-terra",
       "series": "The Siege of Terra",
-      "seriesOrder": 9.1,
+      "seriesOrder": 11.1,
       "authors": [
         "John French"
       ],
@@ -3021,9 +7745,9 @@ window.WH40K_LORE_DATA = {
         "display": "014.M31 (Immediate Aftermath)",
         "millennium": 31,
         "year": 14,
-        "sortYear": 30014.94,
+        "sortYear": 30014.93,
         "isApproximate": false,
-        "notes": "Unpacked from the Siege of Terra anthology Era of Ruin."
+        "notes": "Unpacked from the Siege of Terra epilogue anthology Era of Ruin."
       },
       "factions": [
         "Space Marines",
@@ -3032,11 +7756,73 @@ window.WH40K_LORE_DATA = {
       "summary": "In the smoking silence following Horus’s defeat, three Space Marines cut off from their Legions wander the scarred outskirts of Terra as a new age dawns."
     },
     {
+      "id": "era-of-ruin-fulgurite",
+      "title": "Fulgurite",
+      "seriesId": "siege-of-terra",
+      "series": "The Siege of Terra",
+      "seriesOrder": 11.2,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2025-06-01",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "era-of-ruin",
+        "title": "Era of Ruin",
+        "releaseDate": "2025-06-01"
+      },
+      "eraId": "siege-of-terra",
+      "inGameTime": {
+        "display": "014.M31 (Immediate Aftermath)",
+        "millennium": 31,
+        "year": 14,
+        "sortYear": 30014.935,
+        "isApproximate": false,
+        "notes": "Unpacked from the Siege of Terra epilogue anthology Era of Ruin."
+      },
+      "factions": [
+        "Salamanders",
+        "Imperium of Man"
+      ],
+      "summary": "In the charred wasteland of post-Siege Terra, survivors confront the lingering psychic residue and shattered relics left behind by the final battle."
+    },
+    {
+      "id": "era-of-ruin-fragments",
+      "title": "Fragments (All We Have Left)",
+      "seriesId": "siege-of-terra",
+      "series": "The Siege of Terra",
+      "seriesOrder": 11.3,
+      "authors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2025-06-01",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "era-of-ruin",
+        "title": "Era of Ruin",
+        "releaseDate": "2025-06-01"
+      },
+      "eraId": "siege-of-terra",
+      "inGameTime": {
+        "display": "014.M31 (Immediate Aftermath)",
+        "millennium": 31,
+        "year": 14,
+        "sortYear": 30014.945,
+        "isApproximate": false,
+        "notes": "Unpacked from Era of Ruin; Dan Abnett’s elegiac coda to the characters who survived The End and the Death."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Perpetuals"
+      ],
+      "summary": "Across the broken ruins of the Imperial Palace, scattered survivors sift through memory and ash to reckon with everything lost during the Siege."
+    },
+    {
       "id": "era-of-ruin-ex-libris",
       "title": "Ex Libris",
       "seriesId": "siege-of-terra",
       "series": "The Siege of Terra",
-      "seriesOrder": 9.2,
+      "seriesOrder": 11.4,
       "authors": [
         "John French"
       ],
@@ -3052,7 +7838,7 @@ window.WH40K_LORE_DATA = {
         "display": "014.M31 (Immediate Aftermath)",
         "millennium": 31,
         "year": 14,
-        "sortYear": 30014.96,
+        "sortYear": 30014.95,
         "isApproximate": false,
         "notes": "Unpacked from Era of Ruin; Ahzek Ahriman flees Terra as the Warp collapses back."
       },
@@ -3061,6 +7847,132 @@ window.WH40K_LORE_DATA = {
         "Chaos"
       ],
       "summary": "With the Warmaster slain and the Warp receding from Terra, Ahzek Ahriman races to salvage forbidden knowledge before the gates close forever."
+    },
+    {
+      "id": "era-of-ruin-system-purge",
+      "title": "System Purge",
+      "seriesId": "siege-of-terra",
+      "series": "The Siege of Terra",
+      "seriesOrder": 11.5,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2025-06-01",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "era-of-ruin",
+        "title": "Era of Ruin",
+        "releaseDate": "2025-06-01"
+      },
+      "eraId": "siege-of-terra",
+      "inGameTime": {
+        "display": "014.M31 (Immediate Aftermath)",
+        "millennium": 31,
+        "year": 14,
+        "sortYear": 30014.955,
+        "isApproximate": false,
+        "notes": "Unpacked from Era of Ruin; chronicles the brutal orbital clearance of traitor stragglers around devastated Terra."
+      },
+      "factions": [
+        "Imperium of Man",
+        "Imperial Fists",
+        "Ultramarines"
+      ],
+      "summary": "Above the burning surface of Terra, loyalist void-fleets and orbital dockyards undertake the grim, methodical purge of Horus’s fleeing armada."
+    },
+    {
+      "id": "era-of-ruin-after-the-dawn",
+      "title": "After the Dawn, the Darkness",
+      "seriesId": "siege-of-terra",
+      "series": "The Siege of Terra",
+      "seriesOrder": 11.6,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2025-06-01",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "era-of-ruin",
+        "title": "Era of Ruin",
+        "releaseDate": "2025-06-01"
+      },
+      "eraId": "siege-of-terra",
+      "inGameTime": {
+        "display": "014.M31 (Immediate Aftermath)",
+        "millennium": 31,
+        "year": 14,
+        "sortYear": 30014.962,
+        "isApproximate": false,
+        "notes": "Unpacked from Era of Ruin; concludes the Siege-long journey of conscript Katsuhiro."
+      },
+      "factions": [
+        "Imperial Army",
+        "Imperium of Man"
+      ],
+      "summary": "Having miraculously endured the entire Siege of Terra from the outer walls to the final day, ordinary soldier Katsuhiro faces the bleak dawn of the post-Heresy Imperium."
+    },
+    {
+      "id": "era-of-ruin-homebound",
+      "title": "Homebound",
+      "seriesId": "siege-of-terra",
+      "series": "The Siege of Terra",
+      "seriesOrder": 11.7,
+      "authors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2025-06-01",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "era-of-ruin",
+        "title": "Era of Ruin",
+        "releaseDate": "2025-06-01"
+      },
+      "eraId": "siege-of-terra",
+      "inGameTime": {
+        "display": "014.M31 (Immediate Aftermath)",
+        "millennium": 31,
+        "year": 14,
+        "sortYear": 30014.968,
+        "isApproximate": false,
+        "notes": "Unpacked from Era of Ruin; follows Ilya Ravallion and the battered White Scars after the Siege."
+      },
+      "factions": [
+        "White Scars",
+        "Imperium of Man"
+      ],
+      "summary": "With Jaghatai Khan gravely wounded and the Palace in ruins, Departmento Munitorum general Ilya Ravallion contemplates her long road alongside the White Scars."
+    },
+    {
+      "id": "era-of-ruin-carrion-lord",
+      "title": "The Carrion Lord of the Imperium",
+      "seriesId": "siege-of-terra",
+      "series": "The Siege of Terra",
+      "seriesOrder": 11.8,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2025-06-01",
+      "medium": "Short Story",
+      "containedIn": {
+        "compilationId": "era-of-ruin",
+        "title": "Era of Ruin",
+        "releaseDate": "2025-06-01"
+      },
+      "eraId": "siege-of-terra",
+      "inGameTime": {
+        "display": "014.M31 (Immediate Aftermath)",
+        "millennium": 31,
+        "year": 14,
+        "sortYear": 30014.974,
+        "isApproximate": false,
+        "notes": "Unpacked from Era of Ruin; told through Custodian Tribune Diocletian Coros in the wake of the Emperor’s interment on the Golden Throne."
+      },
+      "factions": [
+        "Adeptus Custodes",
+        "The Emperor",
+        "Imperium of Man"
+      ],
+      "summary": "Standing vigil over a broken Throneworld, Custodian Diocletian Coros confronts his bitter distrust of the Primarchs and the terrible silence of the Golden Throne."
     },
     {
       "id": "scouring-ashes-of-the-imperium",

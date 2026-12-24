@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { getHhSotAdditions } from './hh-sot-additions.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -139,6 +140,16 @@ const compilations = [
     medium: 'Anthology'
   },
   {
+    id: 'the-primarchs-anthology',
+    title: 'The Primarchs',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 20,
+    editors: ['Christian Dunn'],
+    releaseDate: '2012-05-29',
+    medium: 'Anthology'
+  },
+  {
     id: 'shadows-of-treachery',
     title: 'Shadows of Treachery',
     seriesId: 'horus-heresy',
@@ -159,11 +170,121 @@ const compilations = [
     medium: 'Anthology'
   },
   {
+    id: 'legacies-of-betrayal',
+    title: 'Legacies of Betrayal',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 31,
+    editors: ['Laurie Goulding'],
+    releaseDate: '2015-02-24',
+    medium: 'Anthology'
+  },
+  {
+    id: 'war-without-end',
+    title: 'War Without End',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 33,
+    editors: ['Laurie Goulding'],
+    releaseDate: '2016-01-26',
+    medium: 'Anthology'
+  },
+  {
+    id: 'eye-of-terra',
+    title: 'Eye of Terra',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 35,
+    editors: ['Laurie Goulding'],
+    releaseDate: '2016-03-29',
+    medium: 'Anthology'
+  },
+  {
+    id: 'the-silent-war',
+    title: 'The Silent War',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 37,
+    editors: ['Laurie Goulding'],
+    releaseDate: '2016-05-31',
+    medium: 'Anthology'
+  },
+  {
+    id: 'corax-anthology',
+    title: 'Corax',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 40,
+    editors: ['Gav Thorpe'],
+    releaseDate: '2016-10-25',
+    medium: 'Anthology'
+  },
+  {
+    id: 'garro-anthology',
+    title: 'Garro',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 42,
+    editors: ['James Swallow'],
+    releaseDate: '2017-02-28',
+    medium: 'Anthology'
+  },
+  {
+    id: 'shattered-legions',
+    title: 'Shattered Legions',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 43,
+    editors: ['Laurie Goulding'],
+    releaseDate: '2017-04-25',
+    medium: 'Anthology'
+  },
+  {
+    id: 'tallarn-anthology',
+    title: 'Tallarn',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 45,
+    editors: ['John French'],
+    releaseDate: '2017-08-29',
+    medium: 'Anthology'
+  },
+  {
+    id: 'the-burden-of-loyalty',
+    title: 'The Burden of Loyalty',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 48,
+    editors: ['Laurie Goulding'],
+    releaseDate: '2018-02-27',
+    medium: 'Anthology'
+  },
+  {
+    id: 'born-of-flame',
+    title: 'Born of Flame',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 50,
+    editors: ['Nick Kyme'],
+    releaseDate: '2018-07-31',
+    medium: 'Anthology'
+  },
+  {
+    id: 'heralds-of-the-siege',
+    title: 'Heralds of the Siege',
+    seriesId: 'horus-heresy',
+    series: 'The Horus Heresy',
+    seriesOrder: 52,
+    editors: ['Nick Kyme', 'Laurie Goulding'],
+    releaseDate: '2018-11-27',
+    medium: 'Anthology'
+  },
+  {
     id: 'era-of-ruin',
     title: 'Era of Ruin',
     seriesId: 'siege-of-terra',
     series: 'The Siege of Terra',
-    seriesOrder: 9,
+    seriesOrder: 11,
     editors: ['Black Library'],
     releaseDate: '2025-06-01',
     medium: 'Anthology'
@@ -464,18 +585,19 @@ const entries = [
     id: 'perpetual-audio',
     title: 'Perpetual',
     seriesId: 'horus-heresy',
-    seriesOrder: 38.5,
+    seriesOrder: 48.1,
     authors: ['Dan Abnett'],
     releaseDate: '2016-12-13',
     medium: 'Audio Drama',
-    eraId: 'age-of-terra-and-technology',
-    display: 'c. M23 – M25 (Echoes of the Cybernetic Revolt)',
-    millennium: 24,
-    year: 100,
-    sortYear: 23100.0,
-    timeNotes: 'Oll Persson traverses broken temporal slices of Earth’s history—including Verdun, 73 Easting, and the apocalyptic Men of Iron war.',
+    compilationId: 'the-burden-of-loyalty',
+    eraId: 'horus-heresy',
+    display: '008.M31 (Temporal Echoes: M2 – M25)',
+    millennium: 31,
+    year: 8,
+    sortYear: 30008.52,
+    timeNotes: 'Unpacked from The Burden of Loyalty (Horus Heresy Book 48; originally released as a 2016 audio drama). Follows Unmarked as Oll Persson’s Warp-jumping journey toward Terra passes through fractured temporal echoes including Verdun, 73 Easting, and the M23–M25 Men of Iron war.',
     factions: ['Perpetuals', 'Men of Iron', 'Chaos'],
-    summary: 'Using an athame to cut across space and time toward Terra, the ancient Perpetual Oll Persson passes through shattered remnants of the Dark Age of Technology and its reality-devouring Mechanivores.'
+    summary: 'Using an athame to cut across space and time after escaping Calth, the ancient Perpetual Oll Persson passes through shattered remnants of Earth’s past—including the Dark Age of Technology and its reality-devouring Mechanivores.'
   }),
 
   // =========================================================================
@@ -1000,16 +1122,17 @@ const entries = [
     id: 'garro-oath-of-moment',
     title: 'Garro: Oath of Moment',
     seriesId: 'horus-heresy',
-    seriesOrder: 16.1,
+    seriesOrder: 42.1,
     authors: ['James Swallow'],
     releaseDate: '2010-12-10',
     medium: 'Audio Drama',
+    compilationId: 'garro-anthology',
     eraId: 'horus-heresy',
     display: '005.M31',
     millennium: 31,
     year: 5,
     sortYear: 30005.5,
-    timeNotes: 'Malcador commissions Nathaniel Garro as the first Agentia Primus of the Knights-Errant.',
+    timeNotes: 'Unpacked from Garro (Book 42; originally a 2010 audio drama); Malcador commissions Nathaniel Garro as the first Agentia Primus of the Knights-Errant.',
     factions: ['Knights-Errant', 'Ultramarines'],
     summary: 'Newly recruited by Malcador the Sigillite, Nathaniel Garro travels to Calth to enlist Ultramarine Tylos Rubio.'
   }),
@@ -1072,17 +1195,18 @@ const entries = [
     id: 'ravens-flight',
     title: "Raven's Flight",
     seriesId: 'horus-heresy',
-    seriesOrder: 13.5,
+    seriesOrder: 22.5,
     authors: ['Gav Thorpe'],
     releaseDate: '2010-03-19',
     medium: 'Audio Drama',
+    compilationId: 'shadows-of-treachery',
     eraId: 'horus-heresy',
     display: '006.M31',
     millennium: 31,
     year: 6,
     sortYear: 30006.25,
     isApproximate: false,
-    timeNotes: 'Corax leads guerrilla warfare in the black sands of Isstvan V for 98 days.',
+    timeNotes: 'Unpacked from Shadows of Treachery (Book 22; originally a 2010 audio drama); Corax leads guerrilla warfare in the black sands of Isstvan V for 98 days.',
     factions: ['Raven Guard', 'World Eaters'],
     summary: 'Hunted across the ash wastes of Isstvan V, Primarch Corvus Corax keeps the surviving three thousand Raven Guard alive until rescue arrives.'
   }),
@@ -1090,7 +1214,7 @@ const entries = [
     id: 'the-dark-king',
     title: 'The Dark King',
     seriesId: 'horus-heresy',
-    seriesOrder: 22.1,
+    seriesOrder: 22.2,
     authors: ['Graham McNeill'],
     releaseDate: '2007-10-01',
     medium: 'Audio Drama',
@@ -1108,7 +1232,7 @@ const entries = [
     id: 'the-lightning-tower',
     title: 'The Lightning Tower',
     seriesId: 'horus-heresy',
-    seriesOrder: 22.2,
+    seriesOrder: 22.3,
     authors: ['Dan Abnett'],
     releaseDate: '2007-10-01',
     medium: 'Audio Drama',
@@ -1289,16 +1413,17 @@ const entries = [
     id: 'garro-legion-of-one',
     title: 'Garro: Legion of One',
     seriesId: 'horus-heresy',
-    seriesOrder: 16.2,
+    seriesOrder: 42.2,
     authors: ['James Swallow'],
     releaseDate: '2011-04-15',
     medium: 'Audio Drama',
+    compilationId: 'garro-anthology',
     eraId: 'horus-heresy',
     display: '007.M31',
     millennium: 31,
     year: 7,
     sortYear: 30007.35,
-    timeNotes: 'Garro returns to the dead ruins of Isstvan III and rescues Garviel Loken.',
+    timeNotes: 'Unpacked from Garro (Book 42; originally a 2011 audio drama); Garro returns to the dead ruins of Isstvan III and rescues Garviel Loken.',
     factions: ['Knights-Errant', 'Luna Wolves'],
     summary: 'Sent back to the corpse-world of Isstvan III, Nathaniel Garro discovers the shattered mind of Garviel Loken still fighting an endless war.'
   }),
@@ -1324,16 +1449,17 @@ const entries = [
     id: 'butchers-nails',
     title: "Butcher's Nails",
     seriesId: 'horus-heresy',
-    seriesOrder: 24.1,
+    seriesOrder: 31.08,
     authors: ['Aaron Dembski-Bowden'],
     releaseDate: '2012-06-15',
     medium: 'Audio Drama',
+    compilationId: 'legacies-of-betrayal',
     eraId: 'horus-heresy',
     display: '007.M31',
     millennium: 31,
     year: 7,
     sortYear: 30007.6,
-    timeNotes: 'Prelude to Betrayer; Lorgar and Angron unite for the Shadow Crusade.',
+    timeNotes: 'Unpacked from Legacies of Betrayal (Book 31; originally a 2012 audio drama); prelude to Betrayer as Lorgar and Angron unite for the Shadow Crusade.',
     factions: ['World Eaters', 'Word Bearers', 'Aeldari'],
     summary: 'Lorgar guides a raging Angron toward Ultramar while Eldar assassins attempt to end the World Eaters Primarch before his ascension.'
   }),
@@ -1825,7 +1951,7 @@ const entries = [
     id: 'the-end-and-the-death-1',
     title: 'The End and the Death: Volume I',
     seriesId: 'siege-of-terra',
-    seriesOrder: 8.1,
+    seriesOrder: 8,
     authors: ['Dan Abnett'],
     releaseDate: '2023-02-25',
     medium: 'Novel',
@@ -1843,7 +1969,7 @@ const entries = [
     id: 'the-end-and-the-death-2',
     title: 'The End and the Death: Volume II',
     seriesId: 'siege-of-terra',
-    seriesOrder: 8.2,
+    seriesOrder: 9,
     authors: ['Dan Abnett'],
     releaseDate: '2023-11-04',
     medium: 'Novel',
@@ -1861,7 +1987,7 @@ const entries = [
     id: 'the-end-and-the-death-3',
     title: 'The End and the Death: Volume III',
     seriesId: 'siege-of-terra',
-    seriesOrder: 8.3,
+    seriesOrder: 10,
     authors: ['Dan Abnett'],
     releaseDate: '2024-01-27',
     medium: 'Novel',
@@ -1879,7 +2005,7 @@ const entries = [
     id: 'era-of-ruin-angels',
     title: 'Angels of Another Age',
     seriesId: 'siege-of-terra',
-    seriesOrder: 9.1,
+    seriesOrder: 11.1,
     authors: ['John French'],
     releaseDate: '2025-06-01',
     medium: 'Short Story',
@@ -1888,9 +2014,9 @@ const entries = [
     display: '014.M31 (Immediate Aftermath)',
     millennium: 31,
     year: 14,
-    sortYear: 30014.94,
+    sortYear: 30014.93,
     isApproximate: false,
-    timeNotes: 'Unpacked from the Siege of Terra anthology Era of Ruin.',
+    timeNotes: 'Unpacked from the Siege of Terra epilogue anthology Era of Ruin.',
     factions: ['Space Marines', 'Imperium of Man'],
     summary: 'In the smoking silence following Horus’s defeat, three Space Marines cut off from their Legions wander the scarred outskirts of Terra as a new age dawns.'
   }),
@@ -1898,7 +2024,7 @@ const entries = [
     id: 'era-of-ruin-ex-libris',
     title: 'Ex Libris',
     seriesId: 'siege-of-terra',
-    seriesOrder: 9.2,
+    seriesOrder: 11.4,
     authors: ['John French'],
     releaseDate: '2025-06-01',
     medium: 'Short Story',
@@ -1907,7 +2033,7 @@ const entries = [
     display: '014.M31 (Immediate Aftermath)',
     millennium: 31,
     year: 14,
-    sortYear: 30014.96,
+    sortYear: 30014.95,
     isApproximate: false,
     timeNotes: 'Unpacked from Era of Ruin; Ahzek Ahriman flees Terra as the Warp collapses back.',
     factions: ['Thousand Sons', 'Chaos'],
@@ -5475,7 +5601,8 @@ const entries = [
     timeNotes: 'Standalone Necron-focused 2026 novel set in Era Indomitus.',
     factions: ['Necrons', 'Imperium of Man'],
     summary: 'Delves into the awakening horrors and ancient dynastic machinations lurking beneath a Necron Tomb World during the turbulent Era Indomitus.'
-  })
+  }),
+  ...getHhSotAdditions(entry)
 ];
 
 // Validate uniqueness & chronological sort
@@ -5496,7 +5623,7 @@ const dataset = {
   title: 'Imperial Chronologer — Canon Warhammer 40,000 Lore Archive',
   description:
     'Chronologically ordered canon Warhammer 40,000 archive spanning novels, novellas, short stories (with anthology compilations unpacked into individual timeline entries), audio dramas, comics, graphic novels, animated series, standalone episodes, films, and video games.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-24',
   stats: {
     totalEntries: entries.length,
     totalEras: eras.length,
