@@ -1,15 +1,15 @@
 // Auto-generated local mirror of wh40k-lore.json for offline file:// usage.
 // Edit wh40k-lore.json and run "node scripts/sync-data.mjs" (or use "Load JSON" in the UI).
 window.WH40K_LORE_DATA = {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "2.0.0",
   "title": "Imperial Chronologer — Canon Warhammer 40,000 Lore Archive",
-  "description": "Chronologically ordered canon Warhammer 40,000 archive spanning novels, novellas, short stories (with anthology compilations unpacked into individual timeline entries), audio dramas, comics, graphic novels, animated series, standalone episodes, films, and video games.",
-  "lastUpdated": "2026-12-24",
+  "description": "Chronologically ordered canon Warhammer 40,000 archive spanning novels, novellas, short stories, audio dramas, comics, graphic novels, animated series, standalone episodes, films, and video games — supporting multi-medium releases, standalone + omnibus/anthology editions, and works compiled across multiple volumes.",
+  "lastUpdated": "2026-12-26",
   "stats": {
-    "totalEntries": 586,
+    "totalEntries": 602,
     "totalEras": 12,
-    "totalSeries": 48,
-    "totalCompilations": 34,
+    "totalSeries": 49,
+    "totalCompilations": 91,
     "mediums": [
       "Animated Episode",
       "Animated Series",
@@ -22,7 +22,10 @@ window.WH40K_LORE_DATA = {
       "Novella",
       "Short Story",
       "Video Game"
-    ]
+    ],
+    "multiMediumEntries": 48,
+    "multiCompilationEntries": 115,
+    "standaloneAndCompiledEntries": 186
   },
   "eras": [
     {
@@ -364,7 +367,7 @@ window.WH40K_LORE_DATA = {
         "Black Library"
       ],
       "releaseDate": "2018-11-17",
-      "medium": "Anthology"
+      "medium": "Audio Anthology"
     },
     {
       "id": "scions-of-the-emperor",
@@ -512,6 +515,18 @@ window.WH40K_LORE_DATA = {
       "medium": "Anthology"
     },
     {
+      "id": "the-traitor-and-the-alien",
+      "title": "The Traitor and the Alien",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2021-11-26",
+      "medium": "Audio Anthology"
+    },
+    {
       "id": "hammer-and-bolter-anthology",
       "title": "Hammer and Bolter",
       "seriesId": "hammer-and-bolter",
@@ -547,6 +562,679 @@ window.WH40K_LORE_DATA = {
       ],
       "releaseDate": "2024-12-10",
       "medium": "Animated Anthology"
+    },
+    {
+      "id": "the-scripts-vol-1",
+      "title": "The Horus Heresy: The Scripts: Volume I",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Christian Dunn"
+      ],
+      "releaseDate": "2012-10-01",
+      "medium": "Script Collection"
+    },
+    {
+      "id": "the-imperial-truth",
+      "title": "The Imperial Truth",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2013-05-18",
+      "medium": "Anthology"
+    },
+    {
+      "id": "the-scripts-vol-2",
+      "title": "The Horus Heresy: The Scripts: Volume II",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2014-05-17",
+      "medium": "Script Collection"
+    },
+    {
+      "id": "seditions-gate",
+      "title": "Sedition's Gate",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2014-05-17",
+      "medium": "Anthology"
+    },
+    {
+      "id": "death-and-defiance",
+      "title": "Death and Defiance",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2014-10-11",
+      "medium": "Anthology"
+    },
+    {
+      "id": "blades-of-the-traitor",
+      "title": "Blades of the Traitor",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2015-02-07",
+      "medium": "Anthology"
+    },
+    {
+      "id": "meduson-anthology",
+      "title": "Meduson",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Laurie Goulding"
+      ],
+      "releaseDate": "2015-05-16",
+      "medium": "Anthology"
+    },
+    {
+      "id": "betrayal-at-calth-boxed",
+      "title": "Betrayal at Calth",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2015-11-14",
+      "medium": "Boxed Set"
+    },
+    {
+      "id": "echoes-of-revelation",
+      "title": "Echoes of Revelation",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2017-05-27",
+      "medium": "Audio Anthology"
+    },
+    {
+      "id": "errant-knights",
+      "title": "Errant Knights: The Horus Heresy Audio Collection",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2021-11-26",
+      "medium": "Audio Anthology"
+    },
+    {
+      "id": "lupercals-war",
+      "title": "Lupercal's War",
+      "seriesId": "horus-heresy",
+      "series": "The Horus Heresy",
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2022-06-18",
+      "medium": "Anthology"
+    },
+    {
+      "id": "heirs-of-the-emperor",
+      "title": "Heirs of the Emperor",
+      "seriesId": "horus-heresy-primarchs",
+      "series": "Horus Heresy: The Primarchs",
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2022-12-10",
+      "medium": "Anthology"
+    },
+    {
+      "id": "the-shattered-and-the-soulless",
+      "title": "The Shattered and the Soulless",
+      "seriesId": "siege-of-terra",
+      "series": "The Siege of Terra",
+      "seriesOrder": null,
+      "editors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2026-01-27",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "thorn-and-talon",
+      "title": "Thorn and Talon",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
+      "seriesOrder": null,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2011-11-29",
+      "medium": "Audio Anthology"
+    },
+    {
+      "id": "the-xenos-audio-collection",
+      "title": "The Xenos Audio Collection",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2020-02-29",
+      "medium": "Audio Anthology"
+    },
+    {
+      "id": "the-chaos-space-marines-audio-collection",
+      "title": "The Chaos Space Marines Audio Collection",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2021-02-27",
+      "medium": "Audio Anthology"
+    },
+    {
+      "id": "eisenhorn-omnibus",
+      "title": "Eisenhorn: The Omnibus",
+      "seriesId": "eisenhorn",
+      "series": "Eisenhorn",
+      "seriesOrder": null,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2004-12-01",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "ultramarines-omnibus-1",
+      "title": "The Ultramarines Omnibus",
+      "seriesId": "ultramarines",
+      "series": "Ultramarines (Uriel Ventris)",
+      "seriesOrder": null,
+      "editors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2006-06-06",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "gaunts-ghosts-the-founding",
+      "title": "Gaunt's Ghosts: The Founding",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": null,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2007-01-30",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "space-wolf-omnibus-1",
+      "title": "Space Wolf: The First Omnibus",
+      "seriesId": "space-wolf",
+      "series": "Space Wolf",
+      "seriesOrder": null,
+      "editors": [
+        "William King"
+      ],
+      "releaseDate": "2007-02-06",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "ciaphas-cain-hero",
+      "title": "Ciaphas Cain: Hero of the Imperium",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": null,
+      "editors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2007-05-08",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "gaunts-ghosts-the-saint",
+      "title": "Gaunt's Ghosts: The Saint",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": null,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2007-08-07",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "imperial-guard-omnibus-1",
+      "title": "Imperial Guard Omnibus: Volume One",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2008-11-25",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "space-wolf-omnibus-2",
+      "title": "Space Wolf: The Second Omnibus",
+      "seriesId": "space-wolf",
+      "series": "Space Wolf",
+      "seriesOrder": null,
+      "editors": [
+        "William King",
+        "Lee Lightner"
+      ],
+      "releaseDate": "2009-01-27",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "ravenor-omnibus",
+      "title": "Ravenor: The Omnibus",
+      "seriesId": "ravenor",
+      "series": "Ravenor",
+      "seriesOrder": null,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2009-08-25",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "gaunts-ghosts-the-lost",
+      "title": "Gaunt's Ghosts: The Lost",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": null,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2010-03-30",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "gothic-war-omnibus",
+      "title": "The Gothic War",
+      "seriesId": "gothic-war",
+      "series": "Gothic War",
+      "seriesOrder": null,
+      "editors": [
+        "Gordon Rennie"
+      ],
+      "releaseDate": "2010-03-30",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "ciaphas-cain-defender",
+      "title": "Ciaphas Cain: Defender of the Imperium",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": null,
+      "editors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2010-12-09",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "word-bearers-omnibus",
+      "title": "Word Bearers: The Omnibus",
+      "seriesId": "word-bearers",
+      "series": "Word Bearers",
+      "seriesOrder": null,
+      "editors": [
+        "Anthony Reynolds"
+      ],
+      "releaseDate": "2012-01-31",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "iron-warriors-omnibus",
+      "title": "Iron Warriors: The Omnibus",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "editors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2012-02-28",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "ultramarines-omnibus-2",
+      "title": "Ultramarines: The Second Omnibus",
+      "seriesId": "ultramarines",
+      "series": "Ultramarines (Uriel Ventris)",
+      "seriesOrder": null,
+      "editors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2012-05-22",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "night-lords-omnibus",
+      "title": "Night Lords: The Omnibus",
+      "seriesId": "night-lords",
+      "series": "Night Lords",
+      "seriesOrder": null,
+      "editors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2014-05-22",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "war-for-rynns-world",
+      "title": "The War for Rynn's World",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2014-08-26",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "war-of-the-fang",
+      "title": "War of the Fang",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "editors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2015-05-01",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "ahriman-exodus",
+      "title": "Ahriman: Exodus",
+      "seriesId": "ahriman",
+      "series": "Ahriman",
+      "seriesOrder": null,
+      "editors": [
+        "John French"
+      ],
+      "releaseDate": "2015-09-05",
+      "medium": "Anthology"
+    },
+    {
+      "id": "macharian-crusade-omnibus",
+      "title": "The Macharian Crusade",
+      "seriesId": "macharian-crusade",
+      "series": "The Macharian Crusade",
+      "seriesOrder": null,
+      "editors": [
+        "William King"
+      ],
+      "releaseDate": "2017-02-28",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "forges-of-mars-omnibus",
+      "title": "Forges of Mars: The Omnibus",
+      "seriesId": "forges-of-mars",
+      "series": "Forges of Mars",
+      "seriesOrder": null,
+      "editors": [
+        "Graham McNeill"
+      ],
+      "releaseDate": "2017-03-28",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "ahriman-omnibus",
+      "title": "Ahriman: The Omnibus",
+      "seriesId": "ahriman",
+      "series": "Ahriman",
+      "seriesOrder": null,
+      "editors": [
+        "John French"
+      ],
+      "releaseDate": "2017-05-09",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "war-for-armageddon-omnibus",
+      "title": "War for Armageddon: The Omnibus",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2018-07-28",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "ciaphas-cain-saviour",
+      "title": "Ciaphas Cain: Saviour of the Imperium",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": null,
+      "editors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2018-09-18",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "gaunts-ghosts-the-victory-1",
+      "title": "Gaunt's Ghosts: The Victory: Part One",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": null,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "the-beast-arises-vol-1",
+      "title": "The Beast Arises: Volume 1",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "the-beast-arises-vol-2",
+      "title": "The Beast Arises: Volume 2",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2018-11-27",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "the-beast-arises-vol-3",
+      "title": "The Beast Arises: Volume 3",
+      "seriesId": "the-beast-arises",
+      "series": "The Beast Arises",
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2018-12-25",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "fabius-bile-omnibus",
+      "title": "Fabius Bile: The Omnibus",
+      "seriesId": "fabius-bile",
+      "series": "Fabius Bile",
+      "seriesOrder": null,
+      "editors": [
+        "Josh Reynolds"
+      ],
+      "releaseDate": "2022-08-30",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "gaunts-ghosts-the-victory-2",
+      "title": "Gaunt's Ghosts: The Victory: Part Two",
+      "seriesId": "gaunts-ghosts",
+      "series": "Gaunt's Ghosts",
+      "seriesOrder": null,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2022-11-25",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "lords-of-blood-omnibus",
+      "title": "Lords of Blood: A Blood Angels Omnibus",
+      "seriesId": "blood-angels-baal",
+      "series": "Blood Angels (Baal Saga)",
+      "seriesOrder": null,
+      "editors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2023-07-26",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "minka-lesk-last-whiteshield",
+      "title": "Minka Lesk: The Last Whiteshield",
+      "seriesId": "minka-lesk",
+      "series": "Minka Lesk (Cadian)",
+      "seriesOrder": null,
+      "editors": [
+        "Justin D. Hill"
+      ],
+      "releaseDate": "2023-07-29",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "ciaphas-cain-anthology",
+      "title": "Ciaphas Cain: The Anthology",
+      "seriesId": "ciaphas-cain",
+      "series": "Ciaphas Cain",
+      "seriesOrder": null,
+      "editors": [
+        "Sandy Mitchell"
+      ],
+      "releaseDate": "2023-08-26",
+      "medium": "Anthology"
+    },
+    {
+      "id": "dark-coil-damnation",
+      "title": "The Dark Coil: Damnation",
+      "seriesId": "dark-coil",
+      "series": "The Dark Coil",
+      "seriesOrder": null,
+      "editors": [
+        "Peter Fehervari"
+      ],
+      "releaseDate": "2025-02-22",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "dark-coil-ascension",
+      "title": "The Dark Coil: Ascension",
+      "seriesId": "dark-coil",
+      "series": "The Dark Coil",
+      "seriesOrder": null,
+      "editors": [
+        "Peter Fehervari"
+      ],
+      "releaseDate": "2025-11-01",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "twice-dead-king-omnibus",
+      "title": "The Twice-Dead King: The Omnibus",
+      "seriesId": "twice-dead-king",
+      "series": "The Twice-Dead King",
+      "seriesOrder": null,
+      "editors": [
+        "Nate Crowley"
+      ],
+      "releaseDate": "2025-11-22",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "vaults-of-terra-omnibus",
+      "title": "Vaults of Terra: The Omnibus",
+      "seriesId": "vaults-of-terra",
+      "series": "Vaults of Terra",
+      "seriesOrder": null,
+      "editors": [
+        "Chris Wraight"
+      ],
+      "releaseDate": "2026-01-27",
+      "medium": "Omnibus"
+    },
+    {
+      "id": "titan-complete",
+      "title": "Titan: The Complete Graphic Novel",
+      "seriesId": "titan-comic",
+      "series": "Titan",
+      "seriesOrder": null,
+      "editors": [
+        "Dan Abnett"
+      ],
+      "releaseDate": "2004-09-01",
+      "medium": "Graphic Novel Omnibus"
+    },
+    {
+      "id": "bloodquest-complete",
+      "title": "Bloodquest: The Eye of Terror Trilogy",
+      "seriesId": "bloodquest",
+      "series": "Bloodquest",
+      "seriesOrder": null,
+      "editors": [
+        "Gordon Rennie"
+      ],
+      "releaseDate": "2005-03-01",
+      "medium": "Graphic Novel Omnibus"
+    },
+    {
+      "id": "daemonifuge-20th-anniversary",
+      "title": "Daemonifuge: 20th Anniversary Edition",
+      "seriesId": "daemonifuge",
+      "series": "Daemonifuge",
+      "seriesOrder": null,
+      "editors": [
+        "Black Library"
+      ],
+      "releaseDate": "2020-07-09",
+      "medium": "Graphic Novel Omnibus"
     }
   ],
   "series": [
@@ -567,6 +1255,12 @@ window.WH40K_LORE_DATA = {
       "name": "The Phoenix Lords",
       "category": "Aeldari",
       "description": "Gav Thorpe’s novels following the first Aspect Warriors through the Fall of the Aeldari and the founding of the Craftworld Paths."
+    },
+    {
+      "id": "heirs-of-the-laughing-god",
+      "name": "Heirs of the Laughing God",
+      "category": "Aeldari",
+      "description": "Gav Thorpe’s Harlequin audio drama series following Great Harlequin Duruthiel, Death Jester Adroniel, and the Masque of the Fading Dawn."
     },
     {
       "id": "horus-heresy",
@@ -854,8 +1548,11 @@ window.WH40K_LORE_DATA = {
         "Andy Hoare"
       ],
       "releaseDate": "2002-07-01",
-      "medium": "Codex / Sourcebook",
-      "containedIn": null,
+      "mediums": [
+        "Codex / Sourcebook"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "war-in-heaven",
       "inGameTime": {
         "display": "c. 60,000,000 BCE (War in Heaven)",
@@ -885,8 +1582,11 @@ window.WH40K_LORE_DATA = {
         "Matthew Ward"
       ],
       "releaseDate": "2011-11-05",
-      "medium": "Codex / Sourcebook",
-      "containedIn": null,
+      "mediums": [
+        "Codex / Sourcebook"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "war-in-heaven",
       "inGameTime": {
         "display": "c. 60,000,000 BCE (Biotransference & Shattering)",
@@ -916,8 +1616,11 @@ window.WH40K_LORE_DATA = {
         "Rick Priestley"
       ],
       "releaseDate": "1994-03-01",
-      "medium": "Codex / Sourcebook",
-      "containedIn": null,
+      "mediums": [
+        "Codex / Sourcebook"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "war-in-heaven",
       "inGameTime": {
         "display": "c. 60,000,000 BCE (Mythic War in Heaven)",
@@ -944,8 +1647,11 @@ window.WH40K_LORE_DATA = {
         "Games Workshop Design Studio"
       ],
       "releaseDate": "2020-10-10",
-      "medium": "Codex / Sourcebook",
-      "containedIn": null,
+      "mediums": [
+        "Codex / Sourcebook"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "war-in-heaven",
       "inGameTime": {
         "display": "c. 60,000,000 BCE (The Great Sleep & Szarekh’s Exile)",
@@ -974,8 +1680,11 @@ window.WH40K_LORE_DATA = {
         "Bryan Ansell"
       ],
       "releaseDate": "1990-10-01",
-      "medium": "Codex / Sourcebook",
-      "containedIn": null,
+      "mediums": [
+        "Codex / Sourcebook"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-terra-and-technology",
       "inGameTime": {
         "display": "c. 8,000 BCE (Birth of the Emperor)",
@@ -1002,12 +1711,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2013-04-30",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "mark-of-calth",
-        "title": "Mark of Calth",
-        "releaseDate": "2013-04-30"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "mark-of-calth",
+          "title": "Mark of Calth",
+          "releaseDate": "2013-04-30"
+        }
+      ],
       "eraId": "age-of-terra-and-technology",
       "inGameTime": {
         "display": "c. 5,000 BCE – 007.M31 (Starts in Ancient Terra)",
@@ -1034,12 +1748,17 @@ window.WH40K_LORE_DATA = {
         "Andy Chambers"
       ],
       "releaseDate": "2000-07-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "let-the-galaxy-burn",
-        "title": "Let the Galaxy Burn",
-        "releaseDate": "2006-05-02"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "let-the-galaxy-burn",
+          "title": "Let the Galaxy Burn",
+          "releaseDate": "2006-05-02"
+        }
+      ],
       "eraId": "age-of-terra-and-technology",
       "inGameTime": {
         "display": "c. M23 – M25 (Men of Iron / Cybernetic Revolt)",
@@ -1065,8 +1784,11 @@ window.WH40K_LORE_DATA = {
         "Phil Kelly"
       ],
       "releaseDate": "2006-11-01",
-      "medium": "Codex / Sourcebook",
-      "containedIn": null,
+      "mediums": [
+        "Codex / Sourcebook"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-strife-and-unification",
       "inGameTime": {
         "display": "c. M25 – M30 (The Fall of the Aeldari)",
@@ -1093,8 +1815,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2015-06-06",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-strife-and-unification",
       "inGameTime": {
         "display": "c. M29 – M30 (The Moment of the Fall)",
@@ -1121,8 +1846,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2017-01-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-strife-and-unification",
       "inGameTime": {
         "display": "c. M30 (Immediate Aftermath of the Fall)",
@@ -1149,8 +1877,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2019-10-12",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-strife-and-unification",
       "inGameTime": {
         "display": "c. 798.M30 (Late Unification Wars)",
@@ -1177,12 +1908,22 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2009-04-28",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "tales-of-heresy",
-        "title": "Tales of Heresy",
-        "releaseDate": "2009-04-28"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "tales-of-heresy",
+          "title": "Tales of Heresy",
+          "releaseDate": "2009-04-28"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "age-of-strife-and-unification",
       "inGameTime": {
         "display": "c. 798.M30 (Eve of the Great Crusade)",
@@ -1208,12 +1949,22 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2021-02-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "blood-of-the-emperor",
-        "title": "Blood of the Emperor",
-        "releaseDate": "2021-02-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blood-of-the-emperor",
+          "title": "Blood of the Emperor",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 801.M30 (Cthonia)",
@@ -1238,8 +1989,11 @@ window.WH40K_LORE_DATA = {
         "Mike Brooks"
       ],
       "releaseDate": "2021-01-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 800–980.M30",
@@ -1265,12 +2019,22 @@ window.WH40K_LORE_DATA = {
         "David Guymer"
       ],
       "releaseDate": "2019-02-23",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "scions-of-the-emperor",
-        "title": "Scions of the Emperor",
-        "releaseDate": "2019-02-23"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "scions-of-the-emperor",
+          "title": "Scions of the Emperor",
+          "releaseDate": "2019-02-23"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 824.M30 (Medusa)",
@@ -1295,12 +2059,22 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sons-of-the-emperor",
-        "title": "Sons of the Emperor",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sons-of-the-emperor",
+          "title": "Sons of the Emperor",
+          "releaseDate": "2018-02-24"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 832.M30 (Nocturne)",
@@ -1326,12 +2100,22 @@ window.WH40K_LORE_DATA = {
         "Darius Hinks"
       ],
       "releaseDate": "2019-02-23",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "scions-of-the-emperor",
-        "title": "Scions of the Emperor",
-        "releaseDate": "2019-02-23"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "scions-of-the-emperor",
+          "title": "Scions of the Emperor",
+          "releaseDate": "2019-02-23"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 835.M30 (Macragge)",
@@ -1356,8 +2140,11 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2018-08-25",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 840.M30 (Reunification of the XVIII Legion)",
@@ -1383,8 +2170,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2017-05-13",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 849–999.M30",
@@ -1410,12 +2200,22 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sons-of-the-emperor",
-        "title": "Sons of the Emperor",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sons-of-the-emperor",
+          "title": "Sons of the Emperor",
+          "releaseDate": "2018-02-24"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 849.M30 (Olympia)",
@@ -1441,8 +2241,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2017-07-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 855.M30",
@@ -1467,12 +2270,22 @@ window.WH40K_LORE_DATA = {
         "Matthew Farrer"
       ],
       "releaseDate": "2009-04-28",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "tales-of-heresy",
-        "title": "Tales of Heresy",
-        "releaseDate": "2009-04-28"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "tales-of-heresy",
+          "title": "Tales of Heresy",
+          "releaseDate": "2009-04-28"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 890.M30",
@@ -1497,8 +2310,11 @@ window.WH40K_LORE_DATA = {
         "Mitchel Scanlon"
       ],
       "releaseDate": "2007-10-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 900.M30",
@@ -1523,12 +2339,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2009-04-28",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "tales-of-heresy",
-        "title": "Tales of Heresy",
-        "releaseDate": "2009-04-28"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "tales-of-heresy",
+          "title": "Tales of Heresy",
+          "releaseDate": "2009-04-28"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 905.M30",
@@ -1553,12 +2374,22 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blades-of-the-traitor",
+          "title": "Blades of the Traitor",
+          "releaseDate": "2015-02-07"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 910.M30",
@@ -1583,8 +2414,11 @@ window.WH40K_LORE_DATA = {
         "Ian St. Martin"
       ],
       "releaseDate": "2019-02-09",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 920.M30",
@@ -1609,8 +2443,11 @@ window.WH40K_LORE_DATA = {
         "Josh Reynolds"
       ],
       "releaseDate": "2017-11-04",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 925.M30",
@@ -1635,8 +2472,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2018-10-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 935.M30 (Carinae & Kiavahr)",
@@ -1661,12 +2501,17 @@ window.WH40K_LORE_DATA = {
         "Anthony Reynolds"
       ],
       "releaseDate": "2009-04-28",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "tales-of-heresy",
-        "title": "Tales of Heresy",
-        "releaseDate": "2009-04-28"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "tales-of-heresy",
+          "title": "Tales of Heresy",
+          "releaseDate": "2009-04-28"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 950.M30",
@@ -1691,8 +2536,11 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2022-04-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 960.M30 (Galaspar)",
@@ -1717,12 +2565,22 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2019-02-23",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "scions-of-the-emperor",
-        "title": "Scions of the Emperor",
-        "releaseDate": "2019-02-23"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "scions-of-the-emperor",
+          "title": "Scions of the Emperor",
+          "releaseDate": "2019-02-23"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 962.M30",
@@ -1747,8 +2605,11 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2010-10-26",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "964.M30 – 006.M31",
@@ -1775,8 +2636,11 @@ window.WH40K_LORE_DATA = {
         "David Guymer"
       ],
       "releaseDate": "2018-01-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 965.M30 (Gardinaal Compliance)",
@@ -1804,12 +2668,17 @@ window.WH40K_LORE_DATA = {
         "Robbie MacNiven"
       ],
       "releaseDate": "2018-11-17",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-lords-of-terra",
-        "title": "The Lords of Terra",
-        "releaseDate": "2018-11-17"
-      },
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-lords-of-terra",
+          "title": "The Lords of Terra",
+          "releaseDate": "2018-11-17"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 968.M30",
@@ -1834,8 +2703,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2016-12-03",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 970.M30",
@@ -1861,12 +2733,22 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2021-02-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "blood-of-the-emperor",
-        "title": "Blood of the Emperor",
-        "releaseDate": "2021-02-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blood-of-the-emperor",
+          "title": "Blood of the Emperor",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 971.M30",
@@ -1891,8 +2773,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2018-06-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 972.M30",
@@ -1920,12 +2805,17 @@ window.WH40K_LORE_DATA = {
         "Ian St. Martin"
       ],
       "releaseDate": "2018-11-17",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-lords-of-terra",
-        "title": "The Lords of Terra",
-        "releaseDate": "2018-11-17"
-      },
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-lords-of-terra",
+          "title": "The Lords of Terra",
+          "releaseDate": "2018-11-17"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 973.M30",
@@ -1950,8 +2840,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2017-01-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 975.M30",
@@ -1977,12 +2870,22 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2019-02-23",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "scions-of-the-emperor",
-        "title": "Scions of the Emperor",
-        "releaseDate": "2019-02-23"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "scions-of-the-emperor",
+          "title": "Scions of the Emperor",
+          "releaseDate": "2019-02-23"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 976.M30",
@@ -2007,12 +2910,22 @@ window.WH40K_LORE_DATA = {
         "David Guymer"
       ],
       "releaseDate": "2021-02-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "blood-of-the-emperor",
-        "title": "Blood of the Emperor",
-        "releaseDate": "2021-02-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blood-of-the-emperor",
+          "title": "Blood of the Emperor",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 977.M30",
@@ -2037,8 +2950,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2022-11-19",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 978.M30 (Occluda Noctis)",
@@ -2064,8 +2980,11 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2016-10-08",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 980.M30",
@@ -2091,12 +3010,22 @@ window.WH40K_LORE_DATA = {
         "Andy Clark"
       ],
       "releaseDate": "2021-02-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "blood-of-the-emperor",
-        "title": "Blood of the Emperor",
-        "releaseDate": "2021-02-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blood-of-the-emperor",
+          "title": "Blood of the Emperor",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 981.M30",
@@ -2121,12 +3050,22 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sons-of-the-emperor",
-        "title": "Sons of the Emperor",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sons-of-the-emperor",
+          "title": "Sons of the Emperor",
+          "releaseDate": "2018-02-24"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 982.M30",
@@ -2151,12 +3090,22 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sons-of-the-emperor",
-        "title": "Sons of the Emperor",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sons-of-the-emperor",
+          "title": "Sons of the Emperor",
+          "releaseDate": "2018-02-24"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 983.M30",
@@ -2182,12 +3131,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2009-04-28",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "tales-of-heresy",
-        "title": "Tales of Heresy",
-        "releaseDate": "2009-04-28"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "tales-of-heresy",
+          "title": "Tales of Heresy",
+          "releaseDate": "2009-04-28"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 985.M30",
@@ -2212,12 +3166,22 @@ window.WH40K_LORE_DATA = {
         "Ian St. Martin"
       ],
       "releaseDate": "2019-02-23",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "scions-of-the-emperor",
-        "title": "Scions of the Emperor",
-        "releaseDate": "2019-02-23"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "scions-of-the-emperor",
+          "title": "Scions of the Emperor",
+          "releaseDate": "2019-02-23"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 986.M30",
@@ -2242,12 +3206,22 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2019-02-23",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "scions-of-the-emperor",
-        "title": "Scions of the Emperor",
-        "releaseDate": "2019-02-23"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "scions-of-the-emperor",
+          "title": "Scions of the Emperor",
+          "releaseDate": "2019-02-23"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 987.M30",
@@ -2273,12 +3247,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2011-08-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "born-of-flame",
-        "title": "Born of Flame",
-        "releaseDate": "2018-07-31"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "born-of-flame",
+          "title": "Born of Flame",
+          "releaseDate": "2018-07-31"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 988.M30 (Compliance of Ibsen)",
@@ -2306,8 +3285,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2026-08-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 989.M30 (Great Crusade)",
@@ -2332,12 +3314,17 @@ window.WH40K_LORE_DATA = {
         "Mike Lee"
       ],
       "releaseDate": "2009-04-28",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "tales-of-heresy",
-        "title": "Tales of Heresy",
-        "releaseDate": "2009-04-28"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "tales-of-heresy",
+          "title": "Tales of Heresy",
+          "releaseDate": "2009-04-28"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 990.M30",
@@ -2363,12 +3350,22 @@ window.WH40K_LORE_DATA = {
         "Mike Brooks"
       ],
       "releaseDate": "2021-02-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "blood-of-the-emperor",
-        "title": "Blood of the Emperor",
-        "releaseDate": "2021-02-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blood-of-the-emperor",
+          "title": "Blood of the Emperor",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 991.M30",
@@ -2393,12 +3390,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2012-05-29",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "the-primarchs-anthology",
-        "title": "The Primarchs",
-        "releaseDate": "2012-05-29"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-primarchs-anthology",
+          "title": "The Primarchs",
+          "releaseDate": "2012-05-29"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 992.M30",
@@ -2424,12 +3426,22 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2021-02-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "blood-of-the-emperor",
-        "title": "Blood of the Emperor",
-        "releaseDate": "2021-02-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blood-of-the-emperor",
+          "title": "Blood of the Emperor",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 993.M30",
@@ -2454,12 +3466,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sons-of-the-emperor",
-        "title": "Sons of the Emperor",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sons-of-the-emperor",
+          "title": "Sons of the Emperor",
+          "releaseDate": "2018-02-24"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 994.M30",
@@ -2484,8 +3506,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2022-09-10",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 995.M30",
@@ -2510,8 +3535,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2022-05-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 996.M30 (Great Crusade)",
@@ -2538,8 +3566,11 @@ window.WH40K_LORE_DATA = {
         "David Guymer"
       ],
       "releaseDate": "2020-07-04",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 997.M30 (Muspel Compliance)",
@@ -2565,12 +3596,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2016-03-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 998.M30 (Battle of Gorro)",
@@ -2598,8 +3634,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2010-03-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "000–004.M31",
@@ -2626,8 +3665,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2011-01-04",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "000–004.M31",
@@ -2653,8 +3695,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2008-03-04",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 002.M31",
@@ -2681,12 +3726,23 @@ window.WH40K_LORE_DATA = {
         "Andy Smillie"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story",
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "death-and-defiance",
+          "title": "Death and Defiance",
+          "releaseDate": "2014-10-11"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 002.M31",
@@ -2711,8 +3767,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2006-04-25",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 003.M31",
@@ -2738,12 +3797,22 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-imperial-truth",
+          "title": "The Imperial Truth",
+          "releaseDate": "2013-05-18"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "c. 003.M31 (Molech)",
@@ -2769,8 +3838,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2006-06-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004.M31",
@@ -2797,12 +3869,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2015-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004.M31 (Davin)",
@@ -2827,12 +3904,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2012-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shadows-of-treachery",
-        "title": "Shadows of Treachery",
-        "releaseDate": "2012-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "shadows-of-treachery",
+          "title": "Shadows of Treachery",
+          "releaseDate": "2012-09-25"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004.M31 (Mars)",
@@ -2858,12 +3940,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2012-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shadows-of-treachery",
-        "title": "Shadows of Treachery",
-        "releaseDate": "2012-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "shadows-of-treachery",
+          "title": "Shadows of Treachery",
+          "releaseDate": "2012-09-25"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004.M31 (Aboard the Vengeful Spirit)",
@@ -2889,12 +3976,22 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "seditions-gate",
+          "title": "Sedition's Gate",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004.M31 (Davin)",
@@ -2919,12 +4016,17 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2009-04-28",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "tales-of-heresy",
-        "title": "Tales of Heresy",
-        "releaseDate": "2009-04-28"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "tales-of-heresy",
+          "title": "Tales of Heresy",
+          "releaseDate": "2009-04-28"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004.M31",
@@ -2949,12 +4051,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2016-05-31",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004.M31 (Terra)",
@@ -2980,12 +4087,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2016-03-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004.M31",
@@ -3011,12 +4123,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2012-12-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004–005.M31 (Chondax Campaign)",
@@ -3043,8 +4160,11 @@ window.WH40K_LORE_DATA = {
         "Mike Lee"
       ],
       "releaseDate": "2009-07-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "great-crusade",
       "inGameTime": {
         "display": "004–005.M31 (Diamat & Caliban)",
@@ -3071,8 +4191,11 @@ window.WH40K_LORE_DATA = {
         "Ben Counter"
       ],
       "releaseDate": "2006-10-31",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31 (Isstvan III Atrocity)",
@@ -3100,12 +4223,22 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-imperial-truth",
+          "title": "The Imperial Truth",
+          "releaseDate": "2013-05-18"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31 (Isstvan III)",
@@ -3130,12 +4263,23 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2013-02-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-scripts-vol-2",
+          "title": "The Horus Heresy: The Scripts: Volume II",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31 (Terra)",
@@ -3161,8 +4305,11 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2007-03-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3189,8 +4336,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2011-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005–006.M31 (Terra)",
@@ -3218,12 +4368,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2011-05-03",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "age-of-darkness",
-        "title": "Age of Darkness",
-        "releaseDate": "2011-05-03"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "age-of-darkness",
+          "title": "Age of Darkness",
+          "releaseDate": "2011-05-03"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3249,12 +4404,22 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-imperial-truth",
+          "title": "The Imperial Truth",
+          "releaseDate": "2013-05-18"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31 (Imperial Palace)",
@@ -3280,12 +4445,28 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2010-12-10",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "garro-anthology",
-        "title": "Garro",
-        "releaseDate": "2017-02-28"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-scripts-vol-1",
+          "title": "The Horus Heresy: The Scripts: Volume I",
+          "releaseDate": "2012-10-01"
+        },
+        {
+          "compilationId": "garro-anthology",
+          "title": "Garro",
+          "releaseDate": "2017-02-28"
+        },
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3311,12 +4492,22 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "death-and-defiance",
+          "title": "Death and Defiance",
+          "releaseDate": "2014-10-11"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31 (Terra)",
@@ -3342,12 +4533,18 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2013-07-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3373,12 +4570,27 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "seditions-gate",
+          "title": "Sedition's Gate",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31 (Nocturne)",
@@ -3403,12 +4615,18 @@ window.WH40K_LORE_DATA = {
         "C.Z. Dunn"
       ],
       "releaseDate": "2013-12-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3434,12 +4652,28 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2012-12-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-scripts-vol-2",
+          "title": "The Horus Heresy: The Scripts: Volume II",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        },
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31 (Caliban)",
@@ -3465,12 +4699,18 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2014-02-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3496,12 +4736,22 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2016-05-31",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3527,12 +4777,22 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2011-05-03",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "age-of-darkness",
-        "title": "Age of Darkness",
-        "releaseDate": "2011-05-03"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "age-of-darkness",
+          "title": "Age of Darkness",
+          "releaseDate": "2011-05-03"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31 (Ruins of Prospero)",
@@ -3558,12 +4818,17 @@ window.WH40K_LORE_DATA = {
         "Anthony Reynolds"
       ],
       "releaseDate": "2014-11-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3588,12 +4853,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2016-05-31",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3618,12 +4888,22 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2016-05-31",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005.M31",
@@ -3649,12 +4929,28 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2012-09-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "garro-anthology",
-        "title": "Garro",
-        "releaseDate": "2017-02-28"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-scripts-vol-2",
+          "title": "The Horus Heresy: The Scripts: Volume II",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "garro-anthology",
+          "title": "Garro",
+          "releaseDate": "2017-02-28"
+        },
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005–006.M31",
@@ -3680,8 +4976,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2007-07-31",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "005–006.M31 (Drop Site Massacre)",
@@ -3709,12 +5008,18 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2013-11-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Isstvan V)",
@@ -3740,12 +5045,22 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-imperial-truth",
+          "title": "The Imperial Truth",
+          "releaseDate": "2013-05-18"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Drop Site Massacre)",
@@ -3771,12 +5086,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2016-03-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Drop Site Massacre)",
@@ -3803,8 +5123,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2025-11-18",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Drop Site Massacre)",
@@ -3837,12 +5160,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2013-07-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "born-of-flame",
-        "title": "Born of Flame",
-        "releaseDate": "2018-07-31"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "born-of-flame",
+          "title": "Born of Flame",
+          "releaseDate": "2018-07-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Aftermath of Isstvan V)",
@@ -3868,12 +5196,18 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2013-12-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Isstvan V)",
@@ -3899,12 +5233,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2011-05-03",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "age-of-darkness",
-        "title": "Age of Darkness",
-        "releaseDate": "2011-05-03"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "age-of-darkness",
+          "title": "Age of Darkness",
+          "releaseDate": "2011-05-03"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Escape from Isstvan V)",
@@ -3930,12 +5269,27 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2017-04-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Isstvan V)",
@@ -3961,12 +5315,23 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2010-03-19",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "shadows-of-treachery",
-        "title": "Shadows of Treachery",
-        "releaseDate": "2012-09-25"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "shadows-of-treachery",
+          "title": "Shadows of Treachery",
+          "releaseDate": "2012-09-25"
+        },
+        {
+          "compilationId": "the-scripts-vol-1",
+          "title": "The Horus Heresy: The Scripts: Volume I",
+          "releaseDate": "2012-10-01"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -3992,12 +5357,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2012-05-29",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "the-primarchs-anthology",
-        "title": "The Primarchs",
-        "releaseDate": "2012-05-29"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-primarchs-anthology",
+          "title": "The Primarchs",
+          "releaseDate": "2012-05-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4023,12 +5393,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2011-10-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Post-Isstvan V & Eye of Terror Flashbacks)",
@@ -4055,8 +5430,11 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2013-08-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–008.M31",
@@ -4083,12 +5461,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2011-05-03",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "age-of-darkness",
-        "title": "Age of Darkness",
-        "releaseDate": "2011-05-03"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "age-of-darkness",
+          "title": "Age of Darkness",
+          "releaseDate": "2011-05-03"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4115,12 +5498,23 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2007-10-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "shadows-of-treachery",
-        "title": "Shadows of Treachery",
-        "releaseDate": "2012-09-25"
-      },
+      "mediums": [
+        "Short Story",
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "shadows-of-treachery",
+          "title": "Shadows of Treachery",
+          "releaseDate": "2012-09-25"
+        },
+        {
+          "compilationId": "the-scripts-vol-1",
+          "title": "The Horus Heresy: The Scripts: Volume I",
+          "releaseDate": "2012-10-01"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 006.M31",
@@ -4146,12 +5540,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2015-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4177,12 +5576,22 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2017-04-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4207,12 +5616,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2017-04-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4240,12 +5659,22 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2017-04-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4271,12 +5700,22 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2017-04-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4303,12 +5742,23 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2007-10-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "shadows-of-treachery",
-        "title": "Shadows of Treachery",
-        "releaseDate": "2012-09-25"
-      },
+      "mediums": [
+        "Short Story",
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "shadows-of-treachery",
+          "title": "Shadows of Treachery",
+          "releaseDate": "2012-09-25"
+        },
+        {
+          "compilationId": "the-scripts-vol-1",
+          "title": "The Horus Heresy: The Scripts: Volume I",
+          "releaseDate": "2012-10-01"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 006.M31",
@@ -4333,12 +5783,22 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2017-04-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4365,12 +5825,22 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2017-04-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4397,12 +5867,22 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2017-04-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4428,12 +5908,23 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2015-05-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31",
@@ -4461,12 +5952,22 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2017-04-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "meduson-anthology",
+          "title": "Meduson",
+          "releaseDate": "2015-05-16"
+        },
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31",
@@ -4492,12 +5993,18 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2013-04-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31",
@@ -4522,12 +6029,27 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "death-and-defiance",
+          "title": "Death and Defiance",
+          "releaseDate": "2014-10-11"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31",
@@ -4553,8 +6075,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2008-12-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31 (Schism of Mars)",
@@ -4581,12 +6106,17 @@ window.WH40K_LORE_DATA = {
         "Matthew Farrer"
       ],
       "releaseDate": "2016-03-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006.M31 (Blockade of Mars)",
@@ -4612,12 +6142,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31 (Mars)",
@@ -4643,12 +6178,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2015-08-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "the-burden-of-loyalty",
-        "title": "The Burden of Loyalty",
-        "releaseDate": "2018-02-27"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-burden-of-loyalty",
+          "title": "The Burden of Loyalty",
+          "releaseDate": "2018-02-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31 (Mars)",
@@ -4675,8 +6215,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2012-01-03",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31",
@@ -4702,8 +6245,11 @@ window.WH40K_LORE_DATA = {
         "Ben Counter"
       ],
       "releaseDate": "2008-08-26",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31",
@@ -4732,12 +6278,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2012-09-25",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "shadows-of-treachery",
-        "title": "Shadows of Treachery",
-        "releaseDate": "2012-09-25"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "shadows-of-treachery",
+          "title": "Shadows of Treachery",
+          "releaseDate": "2012-09-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31 (Battle of Phall)",
@@ -4763,12 +6314,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2012-05-29",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "the-primarchs-anthology",
-        "title": "The Primarchs",
-        "releaseDate": "2012-05-29"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-primarchs-anthology",
+          "title": "The Primarchs",
+          "releaseDate": "2012-05-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31",
@@ -4795,12 +6351,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2012-05-29",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "the-primarchs-anthology",
-        "title": "The Primarchs",
-        "releaseDate": "2012-05-29"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-primarchs-anthology",
+          "title": "The Primarchs",
+          "releaseDate": "2012-05-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31",
@@ -4825,12 +6386,22 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2011-05-03",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "age-of-darkness",
-        "title": "Age of Darkness",
-        "releaseDate": "2011-05-03"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "age-of-darkness",
+          "title": "Age of Darkness",
+          "releaseDate": "2011-05-03"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "006–007.M31",
@@ -4856,8 +6427,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2012-02-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Battle of Calth)",
@@ -4883,12 +6457,23 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2013-07-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-scripts-vol-2",
+          "title": "The Horus Heresy: The Scripts: Volume II",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Battle of Calth)",
@@ -4915,12 +6500,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2013-04-30",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "mark-of-calth",
-        "title": "Mark of Calth",
-        "releaseDate": "2013-04-30"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "mark-of-calth",
+          "title": "Mark of Calth",
+          "releaseDate": "2013-04-30"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Battle of Calth)",
@@ -4946,12 +6536,17 @@ window.WH40K_LORE_DATA = {
         "Anthony Reynolds"
       ],
       "releaseDate": "2013-04-30",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "mark-of-calth",
-        "title": "Mark of Calth",
-        "releaseDate": "2013-04-30"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "mark-of-calth",
+          "title": "Mark of Calth",
+          "releaseDate": "2013-04-30"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Battle of Calth)",
@@ -4978,12 +6573,17 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2013-04-30",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "mark-of-calth",
-        "title": "Mark of Calth",
-        "releaseDate": "2013-04-30"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "mark-of-calth",
+          "title": "Mark of Calth",
+          "releaseDate": "2013-04-30"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Underworld War)",
@@ -5011,8 +6611,11 @@ window.WH40K_LORE_DATA = {
         "Neil Roberts"
       ],
       "releaseDate": "2014-05-10",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Aftermath of Calth)",
@@ -5038,12 +6641,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2013-04-30",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "mark-of-calth",
-        "title": "Mark of Calth",
-        "releaseDate": "2013-04-30"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "mark-of-calth",
+          "title": "Mark of Calth",
+          "releaseDate": "2013-04-30"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Underworld War)",
@@ -5070,12 +6678,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2013-04-30",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "mark-of-calth",
-        "title": "Mark of Calth",
-        "releaseDate": "2013-04-30"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "mark-of-calth",
+          "title": "Mark of Calth",
+          "releaseDate": "2013-04-30"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Underworld War)",
@@ -5101,12 +6714,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2013-04-30",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "mark-of-calth",
-        "title": "Mark of Calth",
-        "releaseDate": "2013-04-30"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "mark-of-calth",
+          "title": "Mark of Calth",
+          "releaseDate": "2013-04-30"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Aftermath of Calth)",
@@ -5133,8 +6751,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2015-11-14",
-      "medium": "Novella",
-      "containedIn": null,
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "betrayal-at-calth-boxed",
+          "title": "Betrayal at Calth",
+          "releaseDate": "2015-11-14"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Battle of Calth)",
@@ -5160,8 +6787,17 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2015-11-14",
-      "medium": "Novella",
-      "containedIn": null,
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "betrayal-at-calth-boxed",
+          "title": "Betrayal at Calth",
+          "releaseDate": "2015-11-14"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Battle of Calth)",
@@ -5187,12 +6823,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2013-04-30",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "mark-of-calth",
-        "title": "Mark of Calth",
-        "releaseDate": "2013-04-30"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "mark-of-calth",
+          "title": "Mark of Calth",
+          "releaseDate": "2013-04-30"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Underworld War)",
@@ -5218,12 +6859,23 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2013-09-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-scripts-vol-2",
+          "title": "The Horus Heresy: The Scripts: Volume II",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Calth)",
@@ -5249,12 +6901,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2016-03-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Macragge)",
@@ -5279,12 +6936,22 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2011-05-03",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "age-of-darkness",
-        "title": "Age of Darkness",
-        "releaseDate": "2011-05-03"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "age-of-darkness",
+          "title": "Age of Darkness",
+          "releaseDate": "2011-05-03"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Siege of Schadenhold)",
@@ -5309,8 +6976,11 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2010-08-31",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Dagonet)",
@@ -5338,12 +7008,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2011-05-03",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "age-of-darkness",
-        "title": "Age of Darkness",
-        "releaseDate": "2011-05-03"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "age-of-darkness",
+          "title": "Age of Darkness",
+          "releaseDate": "2011-05-03"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -5368,12 +7043,22 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "death-and-defiance",
+          "title": "Death and Defiance",
+          "releaseDate": "2014-10-11"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -5399,12 +7084,28 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2011-04-15",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "garro-anthology",
-        "title": "Garro",
-        "releaseDate": "2017-02-28"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-scripts-vol-1",
+          "title": "The Horus Heresy: The Scripts: Volume I",
+          "releaseDate": "2012-10-01"
+        },
+        {
+          "compilationId": "garro-anthology",
+          "title": "Garro",
+          "releaseDate": "2017-02-28"
+        },
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -5430,12 +7131,28 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2012-12-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "garro-anthology",
-        "title": "Garro",
-        "releaseDate": "2017-02-28"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-scripts-vol-2",
+          "title": "The Horus Heresy: The Scripts: Volume II",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "garro-anthology",
+          "title": "Garro",
+          "releaseDate": "2017-02-28"
+        },
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Sol System)",
@@ -5463,12 +7180,23 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2014-05-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "garro-anthology",
-        "title": "Garro",
-        "releaseDate": "2017-02-28"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "garro-anthology",
+          "title": "Garro",
+          "releaseDate": "2017-02-28"
+        },
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Terra)",
@@ -5494,12 +7222,23 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2015-05-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "garro-anthology",
-        "title": "Garro",
-        "releaseDate": "2017-02-28"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "garro-anthology",
+          "title": "Garro",
+          "releaseDate": "2017-02-28"
+        },
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31 (Terra)",
@@ -5525,12 +7264,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2015-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Cavor Sarta)",
@@ -5557,12 +7301,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2014-12-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "shattered-legions",
-        "title": "Shattered Legions",
-        "releaseDate": "2017-04-25"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "shattered-legions",
+          "title": "Shattered Legions",
+          "releaseDate": "2017-04-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -5590,8 +7339,11 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2014-07-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Pythos)",
@@ -5619,8 +7371,11 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2012-08-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Signus Prime)",
@@ -5646,12 +7401,18 @@ window.WH40K_LORE_DATA = {
         "Andy Smillie"
       ],
       "releaseDate": "2016-03-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -5676,12 +7437,23 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2012-06-15",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-scripts-vol-1",
+          "title": "The Horus Heresy: The Scripts: Volume I",
+          "releaseDate": "2012-10-01"
+        },
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -5708,12 +7480,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2016-03-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Shadow Crusade)",
@@ -5740,8 +7517,11 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2013-03-26",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31 (Shadow Crusade)",
@@ -5768,12 +7548,18 @@ window.WH40K_LORE_DATA = {
         "Anthony Reynolds"
       ],
       "releaseDate": "2014-04-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31",
@@ -5799,12 +7585,18 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2014-08-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31",
@@ -5830,12 +7622,17 @@ window.WH40K_LORE_DATA = {
         "Anthony Reynolds"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31 (Eye of Terror)",
@@ -5861,12 +7658,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2015-05-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "corax-anthology",
-        "title": "Corax",
-        "releaseDate": "2016-10-25"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "corax-anthology",
+          "title": "Corax",
+          "releaseDate": "2016-10-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -5893,12 +7695,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2016-10-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "corax-anthology",
-        "title": "Corax",
-        "releaseDate": "2016-10-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "corax-anthology",
+          "title": "Corax",
+          "releaseDate": "2016-10-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -5924,12 +7731,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2016-10-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "corax-anthology",
-        "title": "Corax",
-        "releaseDate": "2016-10-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "corax-anthology",
+          "title": "Corax",
+          "releaseDate": "2016-10-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31",
@@ -5955,8 +7767,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2012-10-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31",
@@ -5983,12 +7798,18 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2013-11-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007.M31 (Alaxxes Nebula)",
@@ -6014,12 +7835,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2015-10-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "the-burden-of-loyalty",
-        "title": "The Burden of Loyalty",
-        "releaseDate": "2018-02-27"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-burden-of-loyalty",
+          "title": "The Burden of Loyalty",
+          "releaseDate": "2018-02-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31 (Alaxxes Nebula)",
@@ -6046,12 +7872,22 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2015-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31",
@@ -6077,12 +7913,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2011-05-03",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "age-of-darkness",
-        "title": "Age of Darkness",
-        "releaseDate": "2011-05-03"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "age-of-darkness",
+          "title": "Age of Darkness",
+          "releaseDate": "2011-05-03"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31 (Dwell)",
@@ -6109,12 +7955,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2016-03-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31 (Euphorus)",
@@ -6140,12 +7991,22 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "seditions-gate",
+          "title": "Sedition's Gate",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31 (Callistra Mundi)",
@@ -6171,12 +8032,22 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-imperial-truth",
+          "title": "The Imperial Truth",
+          "releaseDate": "2013-05-18"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31",
@@ -6202,8 +8073,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2014-03-25",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "007–008.M31",
@@ -6230,12 +8104,22 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2016-03-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31",
@@ -6260,12 +8144,22 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "seditions-gate",
+          "title": "Sedition's Gate",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31",
@@ -6291,12 +8185,27 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blades-of-the-traitor",
+          "title": "Blades of the Traitor",
+          "releaseDate": "2015-02-07"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31",
@@ -6322,12 +8231,18 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2013-11-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Planet of Sorcerers)",
@@ -6353,12 +8268,22 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2011-05-03",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "age-of-darkness",
-        "title": "Age of Darkness",
-        "releaseDate": "2011-05-03"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "age-of-darkness",
+          "title": "Age of Darkness",
+          "releaseDate": "2011-05-03"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Thramas Crusade)",
@@ -6384,12 +8309,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2012-09-25",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "shadows-of-treachery",
-        "title": "Shadows of Treachery",
-        "releaseDate": "2012-09-25"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "shadows-of-treachery",
+          "title": "Shadows of Treachery",
+          "releaseDate": "2012-09-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Thramas Crusade)",
@@ -6415,12 +8345,18 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2014-12-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Aboard the Invincible Reason)",
@@ -6446,12 +8382,22 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "death-and-defiance",
+          "title": "Death and Defiance",
+          "releaseDate": "2014-10-11"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31",
@@ -6476,12 +8422,18 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2014-03-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Planet of Sorcerers)",
@@ -6508,12 +8460,27 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blades-of-the-traitor",
+          "title": "Blades of the Traitor",
+          "releaseDate": "2015-02-07"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Eye of Terror)",
@@ -6538,12 +8505,23 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2016-12-13",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-burden-of-loyalty",
-        "title": "The Burden of Loyalty",
-        "releaseDate": "2018-02-27"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "echoes-of-revelation",
+          "title": "Echoes of Revelation",
+          "releaseDate": "2017-05-27"
+        },
+        {
+          "compilationId": "the-burden-of-loyalty",
+          "title": "The Burden of Loyalty",
+          "releaseDate": "2018-02-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Temporal Echoes: M2 – M25)",
@@ -6570,12 +8548,27 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "seditions-gate",
+          "title": "Sedition's Gate",
+          "releaseDate": "2014-05-17"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Ultramar)",
@@ -6600,8 +8593,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2013-10-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008–009.M31 (Imperium Secundus)",
@@ -6629,12 +8625,18 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2014-09-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008–009.M31 (Imperium Secundus)",
@@ -6660,12 +8662,18 @@ window.WH40K_LORE_DATA = {
         "Andy Smillie"
       ],
       "releaseDate": "2015-03-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008–009.M31 (Macragge)",
@@ -6691,8 +8699,11 @@ window.WH40K_LORE_DATA = {
         "Andy Smillie"
       ],
       "releaseDate": "2018-12-08",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 008.M31 (Ruins of Monarchia)",
@@ -6718,12 +8729,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2015-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Caliban)",
@@ -6749,12 +8765,18 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2014-05-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008–009.M31 (Caliban)",
@@ -6779,12 +8801,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2014-09-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "corax-anthology",
-        "title": "Corax",
-        "releaseDate": "2016-10-25"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "corax-anthology",
+          "title": "Corax",
+          "releaseDate": "2016-10-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Carinae)",
@@ -6810,12 +8837,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2015-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "legacies-of-betrayal",
-        "title": "Legacies of Betrayal",
-        "releaseDate": "2015-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "legacies-of-betrayal",
+          "title": "Legacies of Betrayal",
+          "releaseDate": "2015-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31",
@@ -6842,12 +8874,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2018-07-31",
-      "medium": "Novel",
-      "containedIn": {
-        "compilationId": "born-of-flame",
-        "title": "Born of Flame",
-        "releaseDate": "2018-07-31"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "born-of-flame",
+          "title": "Born of Flame",
+          "releaseDate": "2018-07-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008–009.M31",
@@ -6873,12 +8910,22 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-imperial-truth",
+          "title": "The Imperial Truth",
+          "releaseDate": "2013-05-18"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31",
@@ -6904,12 +8951,18 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2016-05-31",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "008.M31 (Terra)",
@@ -6935,8 +8988,11 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2015-11-03",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Voyage to Nocturne)",
@@ -6963,8 +9019,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2014-05-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Battle of Molech)",
@@ -6991,12 +9050,22 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blades-of-the-traitor",
+          "title": "Blades of the Traitor",
+          "releaseDate": "2015-02-07"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Post-Molech)",
@@ -7023,12 +9092,22 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2016-01-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "war-without-end",
-        "title": "War Without End",
-        "releaseDate": "2016-01-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "blades-of-the-traitor",
+          "title": "Blades of the Traitor",
+          "releaseDate": "2015-02-07"
+        },
+        {
+          "compilationId": "war-without-end",
+          "title": "War Without End",
+          "releaseDate": "2016-01-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Aboard the Vengeful Spirit)",
@@ -7054,12 +9133,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2017-08-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "tallarn-anthology",
-        "title": "Tallarn",
-        "releaseDate": "2017-08-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "tallarn-anthology",
+          "title": "Tallarn",
+          "releaseDate": "2017-08-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Battle of Tallarn)",
@@ -7085,12 +9169,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2013-11-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "tallarn-anthology",
-        "title": "Tallarn",
-        "releaseDate": "2017-08-29"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "tallarn-anthology",
+          "title": "Tallarn",
+          "releaseDate": "2017-08-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Battle of Tallarn)",
@@ -7116,12 +9205,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2017-08-29",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "tallarn-anthology",
-        "title": "Tallarn",
-        "releaseDate": "2017-08-29"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "tallarn-anthology",
+          "title": "Tallarn",
+          "releaseDate": "2017-08-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Battle of Tallarn)",
@@ -7148,12 +9242,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2015-04-01",
-      "medium": "Novel",
-      "containedIn": {
-        "compilationId": "tallarn-anthology",
-        "title": "Tallarn",
-        "releaseDate": "2017-08-29"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "tallarn-anthology",
+          "title": "Tallarn",
+          "releaseDate": "2017-08-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Climax of Tallarn)",
@@ -7181,12 +9280,18 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2014-11-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Tallarn Orbit)",
@@ -7212,12 +9317,18 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2015-04-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "eye-of-terra",
-        "title": "Eye of Terra",
-        "releaseDate": "2016-03-29"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eye-of-terra",
+          "title": "Eye of Terra",
+          "releaseDate": "2016-03-29"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Tallarn)",
@@ -7243,12 +9354,18 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2015-09-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "corax-anthology",
-        "title": "Corax",
-        "releaseDate": "2016-10-25"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "corax-anthology",
+          "title": "Corax",
+          "releaseDate": "2016-10-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31",
@@ -7273,12 +9390,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2016-10-25",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "corax-anthology",
-        "title": "Corax",
-        "releaseDate": "2016-10-25"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "corax-anthology",
+          "title": "Corax",
+          "releaseDate": "2016-10-25"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009–010.M31 (Battle of Yarant)",
@@ -7306,8 +9428,17 @@ window.WH40K_LORE_DATA = {
         "Josh Reynolds"
       ],
       "releaseDate": "2017-09-16",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 009.M31",
@@ -7334,8 +9465,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2015-12-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009–010.M31 (Battle of Sotha)",
@@ -7363,12 +9497,18 @@ window.WH40K_LORE_DATA = {
         "L.J. Goulding"
       ],
       "releaseDate": "2016-09-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-burden-of-loyalty",
-        "title": "The Burden of Loyalty",
-        "releaseDate": "2018-02-27"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-burden-of-loyalty",
+          "title": "The Burden of Loyalty",
+          "releaseDate": "2018-02-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009–010.M31 (Sotha)",
@@ -7396,12 +9536,17 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2016-05-31",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Titan / Sol)",
@@ -7427,12 +9572,17 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2016-05-31",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31",
@@ -7458,12 +9608,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2016-05-31",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31",
@@ -7489,12 +9644,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2016-05-31",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-silent-war",
-        "title": "The Silent War",
-        "releaseDate": "2016-05-31"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-silent-war",
+          "title": "The Silent War",
+          "releaseDate": "2016-05-31"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "009.M31 (Luna)",
@@ -7520,8 +9680,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2016-06-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "010.M31 (Macragge & Caliban)",
@@ -7549,8 +9712,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2016-04-26",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "010.M31",
@@ -7577,12 +9743,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "010.M31 (Terra)",
@@ -7610,8 +9781,17 @@ window.WH40K_LORE_DATA = {
         "Josh Reynolds"
       ],
       "releaseDate": "2018-05-19",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 010.M31",
@@ -7638,8 +9818,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2017-06-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "010–011.M31",
@@ -7666,8 +9849,11 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2019-01-19",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 010.M31",
@@ -7694,8 +9880,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2016-08-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "010–011.M31 (Battle of Pluto)",
@@ -7721,12 +9910,17 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2015-11-01",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "garro-anthology",
-        "title": "Garro",
-        "releaseDate": "2017-02-28"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "garro-anthology",
+          "title": "Garro",
+          "releaseDate": "2017-02-28"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "010–011.M31 (Terra)",
@@ -7753,12 +9947,18 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2017-01-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-burden-of-loyalty",
-        "title": "The Burden of Loyalty",
-        "releaseDate": "2018-02-27"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-burden-of-loyalty",
+          "title": "The Burden of Loyalty",
+          "releaseDate": "2018-02-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "010–011.M31 (Terra)",
@@ -7785,12 +9985,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2018-02-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-burden-of-loyalty",
-        "title": "The Burden of Loyalty",
-        "releaseDate": "2018-02-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-burden-of-loyalty",
+          "title": "The Burden of Loyalty",
+          "releaseDate": "2018-02-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "010–011.M31 (Webway War)",
@@ -7817,8 +10022,11 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2016-12-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "010–011.M31 (War in the Webway)",
@@ -7846,12 +10054,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "011.M31 (Terra)",
@@ -7877,8 +10090,17 @@ window.WH40K_LORE_DATA = {
         "Josh Reynolds"
       ],
       "releaseDate": "2019-07-20",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "errant-knights",
+          "title": "Errant Knights: The Horus Heresy Audio Collection",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 011.M31",
@@ -7905,12 +10127,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2018-02-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-burden-of-loyalty",
-        "title": "The Burden of Loyalty",
-        "releaseDate": "2018-02-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-burden-of-loyalty",
+          "title": "The Burden of Loyalty",
+          "releaseDate": "2018-02-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "011.M31 (Post-Webway War)",
@@ -7936,12 +10163,22 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2019-02-23",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "scions-of-the-emperor",
-        "title": "Scions of the Emperor",
-        "releaseDate": "2019-02-23"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "scions-of-the-emperor",
+          "title": "Scions of the Emperor",
+          "releaseDate": "2019-02-23"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 011.M31 (Imperial Palace)",
@@ -7967,8 +10204,11 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2017-10-31",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "011–012.M31",
@@ -7995,8 +10235,11 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2017-11-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "011–012.M31 (Nocturne to Terra)",
@@ -8024,8 +10267,11 @@ window.WH40K_LORE_DATA = {
         "Rich McCormick"
       ],
       "releaseDate": "2026-03-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 011–013.M31",
@@ -8051,12 +10297,18 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2016-05-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-burden-of-loyalty",
-        "title": "The Burden of Loyalty",
-        "releaseDate": "2018-02-27"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-burden-of-loyalty",
+          "title": "The Burden of Loyalty",
+          "releaseDate": "2018-02-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "012.M31",
@@ -8082,12 +10334,17 @@ window.WH40K_LORE_DATA = {
         "L.J. Goulding"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sons-of-the-emperor",
-        "title": "Sons of the Emperor",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sons-of-the-emperor",
+          "title": "Sons of the Emperor",
+          "releaseDate": "2018-02-24"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 012.M31",
@@ -8113,8 +10370,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2018-05-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "012.M31 (Battle of Trisolian)",
@@ -8140,12 +10400,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "012.M31",
@@ -8170,12 +10435,23 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "echoes-of-revelation",
+          "title": "Echoes of Revelation",
+          "releaseDate": "2017-05-27"
+        },
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "012–013.M31",
@@ -8201,8 +10477,11 @@ window.WH40K_LORE_DATA = {
         "Marc Collins"
       ],
       "releaseDate": "2024-10-12",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 012–013.M31",
@@ -8229,12 +10508,23 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2017-05-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "echoes-of-revelation",
+          "title": "Echoes of Revelation",
+          "releaseDate": "2017-05-27"
+        },
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "012–013.M31",
@@ -8260,12 +10550,22 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        },
+        {
+          "compilationId": "lupercals-war",
+          "title": "Lupercal's War",
+          "releaseDate": "2022-06-18"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "012–013.M31",
@@ -8291,12 +10591,18 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2017-08-01",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013.M31",
@@ -8322,8 +10628,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2018-08-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013.M31 (Muster of Ullanor)",
@@ -8351,12 +10660,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013.M31",
@@ -8382,8 +10696,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2018-12-25",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013.M31 (Battle of Beta-Garmon)",
@@ -8410,12 +10727,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013.M31 (Beta-Garmon)",
@@ -8441,12 +10763,17 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013.M31",
@@ -8472,12 +10799,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013.M31 (Terra)",
@@ -8503,12 +10835,17 @@ window.WH40K_LORE_DATA = {
         "L.J. Goulding"
       ],
       "releaseDate": "2018-11-17",
-      "medium": "Audio Drama",
-      "containedIn": {
-        "compilationId": "the-lords-of-terra",
-        "title": "The Lords of Terra",
-        "releaseDate": "2018-11-17"
-      },
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-lords-of-terra",
+          "title": "The Lords of Terra",
+          "releaseDate": "2018-11-17"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "c. 013.M31 (Terra)",
@@ -8534,12 +10871,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013.M31 (Imperial Palace)",
@@ -8564,12 +10906,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013.M31 (Imperial Palace)",
@@ -8595,8 +10942,11 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2019-02-26",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013–014.M31",
@@ -8624,12 +10974,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2018-11-27",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "heralds-of-the-siege",
-        "title": "Heralds of the Siege",
-        "releaseDate": "2018-11-27"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "heralds-of-the-siege",
+          "title": "Heralds of the Siege",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "horus-heresy",
       "inGameTime": {
         "display": "013–014.M31 (Sol System)",
@@ -8655,8 +11010,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2019-05-18",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Sol System)",
@@ -8683,8 +11041,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2019-10-12",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Bombardment)",
@@ -8712,8 +11073,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2020-03-07",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Lion’s Gate)",
@@ -8740,8 +11104,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2020-04-11",
-      "medium": "Novella",
-      "containedIn": null,
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-shattered-and-the-soulless",
+          "title": "The Shattered and the Soulless",
+          "releaseDate": "2026-01-27"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Luna)",
@@ -8767,8 +11140,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2020-06-13",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Saturnine Wall)",
@@ -8796,8 +11172,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2020-10-31",
-      "medium": "Novella",
-      "containedIn": null,
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-shattered-and-the-soulless",
+          "title": "The Shattered and the Soulless",
+          "releaseDate": "2026-01-27"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Inner Palace)",
@@ -8824,8 +11209,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2021-03-06",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Mercury Wall)",
@@ -8852,8 +11240,11 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2025-05-28",
-      "medium": "Animated Series",
-      "containedIn": null,
+      "mediums": [
+        "Animated Series"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Titan War)",
@@ -8879,8 +11270,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2021-10-09",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Recapture of Lion’s Gate)",
@@ -8907,8 +11301,11 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2022-09-10",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Eternity Gate)",
@@ -8935,8 +11332,11 @@ window.WH40K_LORE_DATA = {
         "James Swallow"
       ],
       "releaseDate": "2023-01-28",
-      "medium": "Novella",
-      "containedIn": null,
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: Final Days)",
@@ -8962,8 +11362,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2023-02-25",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: The Final Day — Part I)",
@@ -8992,8 +11395,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2023-11-04",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: The Final Day — Part II)",
@@ -9021,8 +11427,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2024-01-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Siege: The Final Day — Part III)",
@@ -9050,12 +11459,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2025-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "era-of-ruin",
-        "title": "Era of Ruin",
-        "releaseDate": "2025-06-01"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "era-of-ruin",
+          "title": "Era of Ruin",
+          "releaseDate": "2025-06-01"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Immediate Aftermath)",
@@ -9081,12 +11495,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2025-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "era-of-ruin",
-        "title": "Era of Ruin",
-        "releaseDate": "2025-06-01"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "era-of-ruin",
+          "title": "Era of Ruin",
+          "releaseDate": "2025-06-01"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Immediate Aftermath)",
@@ -9112,12 +11531,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2025-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "era-of-ruin",
-        "title": "Era of Ruin",
-        "releaseDate": "2025-06-01"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "era-of-ruin",
+          "title": "Era of Ruin",
+          "releaseDate": "2025-06-01"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Immediate Aftermath)",
@@ -9143,12 +11567,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2025-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "era-of-ruin",
-        "title": "Era of Ruin",
-        "releaseDate": "2025-06-01"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "era-of-ruin",
+          "title": "Era of Ruin",
+          "releaseDate": "2025-06-01"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Immediate Aftermath)",
@@ -9174,12 +11603,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2025-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "era-of-ruin",
-        "title": "Era of Ruin",
-        "releaseDate": "2025-06-01"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "era-of-ruin",
+          "title": "Era of Ruin",
+          "releaseDate": "2025-06-01"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Immediate Aftermath)",
@@ -9206,12 +11640,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2025-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "era-of-ruin",
-        "title": "Era of Ruin",
-        "releaseDate": "2025-06-01"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "era-of-ruin",
+          "title": "Era of Ruin",
+          "releaseDate": "2025-06-01"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Immediate Aftermath)",
@@ -9237,12 +11676,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2025-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "era-of-ruin",
-        "title": "Era of Ruin",
-        "releaseDate": "2025-06-01"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "era-of-ruin",
+          "title": "Era of Ruin",
+          "releaseDate": "2025-06-01"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Immediate Aftermath)",
@@ -9268,12 +11712,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2025-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "era-of-ruin",
-        "title": "Era of Ruin",
-        "releaseDate": "2025-06-01"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "era-of-ruin",
+          "title": "Era of Ruin",
+          "releaseDate": "2025-06-01"
+        }
+      ],
       "eraId": "siege-of-terra",
       "inGameTime": {
         "display": "014.M31 (Immediate Aftermath)",
@@ -9300,8 +11749,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2025-12-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "014.M31 (Dawn of the Scouring)",
@@ -9329,8 +11781,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2026-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "c. 015.M31 (Reclamation of Sol)",
@@ -9358,8 +11813,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2019-06-08",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "c. 025.M31 (The Scouring)",
@@ -9376,6 +11834,49 @@ window.WH40K_LORE_DATA = {
       "summary": "In his flesh-lined fortress on Tsagualsa, a mad Konrad Curze recounts his dark life to a corpse statue of the Emperor while awaiting his assassin."
     },
     {
+      "id": "fabius-bile-repairer-of-ruin",
+      "title": "Fabius Bile: Repairer of Ruin",
+      "seriesId": "fabius-bile",
+      "series": "Fabius Bile",
+      "seriesOrder": 0.5,
+      "authors": [
+        "Josh Reynolds"
+      ],
+      "releaseDate": "2014-12-01",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-chaos-space-marines-audio-collection",
+          "title": "The Chaos Space Marines Audio Collection",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "c. 775.M31 (Fall of Lupercalia)",
+        "millennium": 31,
+        "year": 775,
+        "sortYear": 30775,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien (originally released in the 2014 Black Library Advent Calendar); prequel to the Fabius Bile trilogy and The Talon of Horus set during the destruction of Lupercalia."
+      },
+      "factions": [
+        "Emperor's Children",
+        "Sons of Horus",
+        "World Eaters",
+        "Chaos Space Marines"
+      ],
+      "summary": "As rival Traitor Legions raze the Sons of Horus fortress of Lupercalia during the Legion Wars, Chief Apothecary Fabius Bile fights through the burning ruins to seize the fallen Warmaster’s corpse for his forbidden cloning project."
+    },
+    {
       "id": "talon-of-horus",
       "title": "The Talon of Horus",
       "seriesId": "black-legion",
@@ -9385,8 +11886,11 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2014-08-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "c. 780.M31 (Legion Wars)",
@@ -9413,8 +11917,11 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2017-08-19",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "781.M31 (1st Black Crusade)",
@@ -9440,8 +11947,11 @@ window.WH40K_LORE_DATA = {
         "Robert Rath"
       ],
       "releaseDate": "2020-10-17",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "c. M32 – M41 (Spans 10,000 Years)",
@@ -9469,12 +11979,22 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sons-of-the-emperor",
-        "title": "Sons of the Emperor",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sons-of-the-emperor",
+          "title": "Sons of the Emperor",
+          "releaseDate": "2018-02-24"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "c. M32 (Eye of Terror)",
@@ -9501,8 +12021,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2015-12-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-1",
+          "title": "The Beast Arises: Volume 1",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "544.M32 (War of the Beast)",
@@ -9528,8 +12057,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2016-01-05",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-1",
+          "title": "The Beast Arises: Volume 1",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "544.M32",
@@ -9556,8 +12094,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2016-02-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-1",
+          "title": "The Beast Arises: Volume 1",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "544.M32",
@@ -9584,8 +12131,17 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2016-04-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-1",
+          "title": "The Beast Arises: Volume 1",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "544.M32 (War of the Beast)",
@@ -9613,8 +12169,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2016-05-07",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-2",
+          "title": "The Beast Arises: Volume 2",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "544–545.M32 (War of the Beast)",
@@ -9642,8 +12207,17 @@ window.WH40K_LORE_DATA = {
         "David Guymer"
       ],
       "releaseDate": "2016-06-04",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-2",
+          "title": "The Beast Arises: Volume 2",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "545.M32 (War of the Beast)",
@@ -9671,8 +12245,17 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2016-07-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-2",
+          "title": "The Beast Arises: Volume 2",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "545.M32 (War of the Beast)",
@@ -9699,8 +12282,17 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2016-07-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-2",
+          "title": "The Beast Arises: Volume 2",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "545.M32 (First Invasion of Ullanor)",
@@ -9728,8 +12320,17 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2016-08-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-3",
+          "title": "The Beast Arises: Volume 3",
+          "releaseDate": "2018-12-25"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "545.M32 (Founding of the Deathwatch)",
@@ -9757,8 +12358,17 @@ window.WH40K_LORE_DATA = {
         "David Guymer"
       ],
       "releaseDate": "2016-09-24",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-3",
+          "title": "The Beast Arises: Volume 3",
+          "releaseDate": "2018-12-25"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "545.M32 (War of the Beast)",
@@ -9786,8 +12396,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2016-10-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-3",
+          "title": "The Beast Arises: Volume 3",
+          "releaseDate": "2018-12-25"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "545–546.M32 (Final Battle of Ullanor)",
@@ -9815,8 +12434,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2016-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-beast-arises-vol-3",
+          "title": "The Beast Arises: Volume 3",
+          "releaseDate": "2018-12-25"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "546.M32 (The Beheading)",
@@ -9843,8 +12471,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2011-05-31",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "war-of-the-fang",
+          "title": "War of the Fang",
+          "releaseDate": "2015-05-01"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "999.M32 (First Siege of the Fang)",
@@ -9870,8 +12507,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2013-06-25",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ahriman-omnibus",
+          "title": "Ahriman: The Omnibus",
+          "releaseDate": "2017-05-09"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "c. M32 – M33",
@@ -9888,6 +12534,58 @@ window.WH40K_LORE_DATA = {
       "summary": "Cast out by Magnus for the Rubric, Ahzek Ahriman emerges from hiding to reclaim his power and gather a cabal of sorcerers."
     },
     {
+      "id": "ahriman-the-first-prince",
+      "title": "Ahriman: The First Prince",
+      "seriesId": "ahriman",
+      "series": "Ahriman",
+      "seriesOrder": 1.5,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2014-10-01",
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ahriman-exodus",
+          "title": "Ahriman: Exodus",
+          "releaseDate": "2015-09-05"
+        },
+        {
+          "compilationId": "ahriman-omnibus",
+          "title": "Ahriman: The Omnibus",
+          "releaseDate": "2017-05-09"
+        },
+        {
+          "compilationId": "the-chaos-space-marines-audio-collection",
+          "title": "The Chaos Space Marines Audio Collection",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "scouring-and-beast",
+      "inGameTime": {
+        "display": "c. M33",
+        "millennium": 33,
+        "year": 175,
+        "sortYear": 32175,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; set chronologically between Ahriman: Exile and Ahriman: Sorcerer."
+      },
+      "factions": [
+        "Thousand Sons",
+        "Chaos Daemons"
+      ],
+      "summary": "When the soul of his daemonologist Ctesias is claimed in the Warp, Ahzek Ahriman enters a deadly game of wits and sorcery with Be’lakor—the First Daemon Prince—to win his servant back."
+    },
+    {
       "id": "ahriman-sorcerer",
       "title": "Ahriman: Sorcerer",
       "seriesId": "ahriman",
@@ -9897,8 +12595,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2014-11-25",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ahriman-omnibus",
+          "title": "Ahriman: The Omnibus",
+          "releaseDate": "2017-05-09"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "c. M33",
@@ -9924,8 +12631,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2015-11-24",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ahriman-omnibus",
+          "title": "Ahriman: The Omnibus",
+          "releaseDate": "2017-05-09"
+        }
+      ],
       "eraId": "scouring-and-beast",
       "inGameTime": {
         "display": "c. M33",
@@ -9951,8 +12667,17 @@ window.WH40K_LORE_DATA = {
         "Josh Reynolds"
       ],
       "releaseDate": "2016-12-03",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "fabius-bile-omnibus",
+          "title": "Fabius Bile: The Omnibus",
+          "releaseDate": "2022-08-30"
+        }
+      ],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. M34",
@@ -9979,8 +12704,17 @@ window.WH40K_LORE_DATA = {
         "Josh Reynolds"
       ],
       "releaseDate": "2017-12-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "fabius-bile-omnibus",
+          "title": "Fabius Bile: The Omnibus",
+          "releaseDate": "2022-08-30"
+        }
+      ],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. M35",
@@ -10006,8 +12740,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2021-03-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. M31 – M41 (Ten Millennia of Captivity)",
@@ -10033,8 +12770,17 @@ window.WH40K_LORE_DATA = {
         "Josh Reynolds"
       ],
       "releaseDate": "2020-06-20",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "fabius-bile-omnibus",
+          "title": "Fabius Bile: The Omnibus",
+          "releaseDate": "2022-08-30"
+        }
+      ],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. M36 – M37",
@@ -10061,12 +12807,22 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sons-of-the-emperor",
-        "title": "Sons of the Emperor",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sons-of-the-emperor",
+          "title": "Sons of the Emperor",
+          "releaseDate": "2018-02-24"
+        },
+        {
+          "compilationId": "heirs-of-the-emperor",
+          "title": "Heirs of the Emperor",
+          "releaseDate": "2022-12-10"
+        }
+      ],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. M38 (Ruins of Isstvan III)",
@@ -10084,6 +12840,42 @@ window.WH40K_LORE_DATA = {
       "summary": "After ten millennia waiting beneath the dead ash of Isstvan III with an unexploded virus bomb, Ancient Rylanor lures Fulgrim back for one final act of unyielding defiance."
     },
     {
+      "id": "ahriman-key-of-infinity",
+      "title": "Key of Infinity",
+      "seriesId": "ahriman",
+      "series": "Ahriman",
+      "seriesOrder": 3.5,
+      "authors": [
+        "John French"
+      ],
+      "releaseDate": "2017-12-05",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "age-of-imperium",
+      "inGameTime": {
+        "display": "c. M38 – M40",
+        "millennium": 38,
+        "year": 50,
+        "sortYear": 38050,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien (originally Day 5 of the 2017 Black Library Advent Calendar); set after Ahriman: Unchanged and leads directly into Ahriman: Eternal."
+      },
+      "factions": [
+        "Thousand Sons",
+        "Necrons"
+      ],
+      "summary": "Seeking a way to turn back time and undo the Rubric, Ahzek Ahriman interrogates a captured Necron Cryptek named Setekh aboard his flagship to unlock the chronomantic secrets of the Key of Infinity."
+    },
+    {
       "id": "ahriman-eternal",
       "title": "Ahriman: Eternal",
       "seriesId": "ahriman",
@@ -10093,8 +12885,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2022-05-14",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. M38 – M40",
@@ -10120,8 +12915,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2025-05-10",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. M38 – M40",
@@ -10148,8 +12946,11 @@ window.WH40K_LORE_DATA = {
         "Steve Lyons"
       ],
       "releaseDate": "2022-01-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "433.M40 & M41 (Dual-Era Narrative)",
@@ -10175,8 +12976,11 @@ window.WH40K_LORE_DATA = {
         "Robbie MacNiven"
       ],
       "releaseDate": "2017-01-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. M40",
@@ -10202,8 +13006,17 @@ window.WH40K_LORE_DATA = {
         "Nate Crowley"
       ],
       "releaseDate": "2021-10-16",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "twice-dead-king-omnibus",
+          "title": "The Twice-Dead King: The Omnibus",
+          "releaseDate": "2025-11-22"
+        }
+      ],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. Late M40 – M41",
@@ -10230,8 +13043,17 @@ window.WH40K_LORE_DATA = {
         "Nate Crowley"
       ],
       "releaseDate": "2022-01-22",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "twice-dead-king-omnibus",
+          "title": "The Twice-Dead King: The Omnibus",
+          "releaseDate": "2025-11-22"
+        }
+      ],
       "eraId": "age-of-imperium",
       "inGameTime": {
         "display": "c. Late M40 – M41",
@@ -10257,8 +13079,17 @@ window.WH40K_LORE_DATA = {
         "Gordon Rennie"
       ],
       "releaseDate": "2001-05-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gothic-war-omnibus",
+          "title": "The Gothic War",
+          "releaseDate": "2010-03-30"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "143.M41 (12th Black Crusade / Gothic War)",
@@ -10285,8 +13116,11 @@ window.WH40K_LORE_DATA = {
         "Tindalos Interactive"
       ],
       "releaseDate": "2016-04-21",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "139–160.M41 (12th Black Crusade)",
@@ -10314,8 +13148,17 @@ window.WH40K_LORE_DATA = {
         "Gordon Rennie"
       ],
       "releaseDate": "2003-04-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gothic-war-omnibus",
+          "title": "The Gothic War",
+          "releaseDate": "2010-03-30"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "151.M41 (Gothic War)",
@@ -10342,12 +13185,23 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-magos-anthology",
-        "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "thorn-and-talon",
+          "title": "Thorn and Talon",
+          "releaseDate": "2011-11-29"
+        },
+        {
+          "compilationId": "the-magos-anthology",
+          "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
+          "releaseDate": "2018-02-24"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "238.M41",
@@ -10372,8 +13226,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2001-09-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eisenhorn-omnibus",
+          "title": "Eisenhorn: The Omnibus",
+          "releaseDate": "2004-12-01"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "240–241.M41",
@@ -10400,12 +13263,27 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2001-12-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-magos-anthology",
-        "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eisenhorn-omnibus",
+          "title": "Eisenhorn: The Omnibus",
+          "releaseDate": "2004-12-01"
+        },
+        {
+          "compilationId": "let-the-galaxy-burn",
+          "title": "Let the Galaxy Burn",
+          "releaseDate": "2006-05-02"
+        },
+        {
+          "compilationId": "the-magos-anthology",
+          "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
+          "releaseDate": "2018-02-24"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "242.M41",
@@ -10431,8 +13309,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2001-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eisenhorn-omnibus",
+          "title": "Eisenhorn: The Omnibus",
+          "releaseDate": "2004-12-01"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "345.M41",
@@ -10459,12 +13346,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2002-10-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-magos-anthology",
-        "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "eisenhorn-omnibus",
+          "title": "Eisenhorn: The Omnibus",
+          "releaseDate": "2004-12-01"
+        },
+        {
+          "compilationId": "the-magos-anthology",
+          "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
+          "releaseDate": "2018-02-24"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "348.M41",
@@ -10489,12 +13386,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2010-10-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-magos-anthology",
-        "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-magos-anthology",
+          "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
+          "releaseDate": "2018-02-24"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "380.M41",
@@ -10519,8 +13421,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2002-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "eisenhorn-omnibus",
+          "title": "Eisenhorn: The Omnibus",
+          "releaseDate": "2004-12-01"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "386.M41",
@@ -10547,8 +13458,17 @@ window.WH40K_LORE_DATA = {
         "William King"
       ],
       "releaseDate": "2012-08-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "macharian-crusade-omnibus",
+          "title": "The Macharian Crusade",
+          "releaseDate": "2017-02-28"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "392.M41 (Macharian Crusade)",
@@ -10574,8 +13494,17 @@ window.WH40K_LORE_DATA = {
         "William King"
       ],
       "releaseDate": "2013-07-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "macharian-crusade-omnibus",
+          "title": "The Macharian Crusade",
+          "releaseDate": "2017-02-28"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "395.M41 (Macharian Crusade)",
@@ -10602,8 +13531,17 @@ window.WH40K_LORE_DATA = {
         "William King"
       ],
       "releaseDate": "2014-07-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "macharian-crusade-omnibus",
+          "title": "The Macharian Crusade",
+          "releaseDate": "2017-02-28"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "399.M41 (Macharian Crusade)",
@@ -10629,12 +13567,28 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2004-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-magos-anthology",
-        "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story",
+        "Audio Drama"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "ravenor-omnibus",
+          "title": "Ravenor: The Omnibus",
+          "releaseDate": "2009-08-25"
+        },
+        {
+          "compilationId": "thorn-and-talon",
+          "title": "Thorn and Talon",
+          "releaseDate": "2011-11-29"
+        },
+        {
+          "compilationId": "the-magos-anthology",
+          "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
+          "releaseDate": "2018-02-24"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "401.M41",
@@ -10659,8 +13613,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2004-08-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ravenor-omnibus",
+          "title": "Ravenor: The Omnibus",
+          "releaseDate": "2009-08-25"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "402.M41",
@@ -10686,12 +13649,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2006-06-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-magos-anthology",
-        "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "ravenor-omnibus",
+          "title": "Ravenor: The Omnibus",
+          "releaseDate": "2009-08-25"
+        },
+        {
+          "compilationId": "the-magos-anthology",
+          "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
+          "releaseDate": "2018-02-24"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "403.M41",
@@ -10716,8 +13689,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2005-10-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ravenor-omnibus",
+          "title": "Ravenor: The Omnibus",
+          "releaseDate": "2009-08-25"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "404.M41",
@@ -10743,8 +13725,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2007-06-05",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ravenor-omnibus",
+          "title": "Ravenor: The Omnibus",
+          "releaseDate": "2009-08-25"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "405.M41",
@@ -10771,8 +13762,11 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2012-05-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "444.M41 (First War for Armageddon)",
@@ -10800,12 +13794,23 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2009-10-01",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-magos-anthology",
-        "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "thorn-and-talon",
+          "title": "Thorn and Talon",
+          "releaseDate": "2011-11-29"
+        },
+        {
+          "compilationId": "the-magos-anthology",
+          "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
+          "releaseDate": "2018-02-24"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 470.M41",
@@ -10830,12 +13835,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2018-02-24",
-      "medium": "Novel",
-      "containedIn": {
-        "compilationId": "the-magos-anthology",
-        "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
-        "releaseDate": "2018-02-24"
-      },
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-magos-anthology",
+          "title": "The Magos: The Definitive Casebook of Gregor Eisenhorn",
+          "releaseDate": "2018-02-24"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "477.M41",
@@ -10862,8 +13872,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2012-10-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 500.M41",
@@ -10890,8 +13903,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2021-02-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 501.M41",
@@ -10919,8 +13935,11 @@ window.WH40K_LORE_DATA = {
         "Phil Kelly"
       ],
       "releaseDate": "2017-07-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "742.M41 (Damocles Gulf Crusade)",
@@ -10947,8 +13966,11 @@ window.WH40K_LORE_DATA = {
         "Phil Kelly"
       ],
       "releaseDate": "2020-02-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "745.M41 (Arthas Moloch)",
@@ -10975,8 +13997,11 @@ window.WH40K_LORE_DATA = {
         "Phil Kelly"
       ],
       "releaseDate": "2025-04-12",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 746–760.M41 (Farsight Enclaves)",
@@ -11004,8 +14029,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "1999-08-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-founding",
+          "title": "Gaunt's Ghosts: The Founding",
+          "releaseDate": "2007-01-30"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "765.M41 (Sabbat Worlds Crusade)",
@@ -11031,8 +14065,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2000-07-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-founding",
+          "title": "Gaunt's Ghosts: The Founding",
+          "releaseDate": "2007-01-30"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "765–767.M41 (Monthax)",
@@ -11059,8 +14102,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2022-05-14",
-      "medium": "Novella",
-      "containedIn": null,
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "766.M41",
@@ -11086,8 +14132,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2000-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-founding",
+          "title": "Gaunt's Ghosts: The Founding",
+          "releaseDate": "2007-01-30"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "769.M41 (Siege of Vervunhive)",
@@ -11113,8 +14168,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2001-08-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-saint",
+          "title": "Gaunt's Ghosts: The Saint",
+          "releaseDate": "2007-08-07"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "771.M41 (Hagia)",
@@ -11140,8 +14204,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2002-04-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-saint",
+          "title": "Gaunt's Ghosts: The Saint",
+          "releaseDate": "2007-08-07"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "771.M41 (Phantine)",
@@ -11167,8 +14240,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2002-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-saint",
+          "title": "Gaunt's Ghosts: The Saint",
+          "releaseDate": "2007-08-07"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "772.M41 (Aexe Cardinal)",
@@ -11194,8 +14276,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2003-08-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-saint",
+          "title": "Gaunt's Ghosts: The Saint",
+          "releaseDate": "2007-08-07"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "773.M41 (Herodor)",
@@ -11221,12 +14312,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2010-10-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-worlds-anthology",
-        "title": "Sabbat Worlds",
-        "releaseDate": "2010-10-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-worlds-anthology",
+          "title": "Sabbat Worlds",
+          "releaseDate": "2010-10-26"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 773.M41 (Sabbat Worlds Crusade)",
@@ -11252,8 +14348,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2004-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "773.M41 (Enothis Air War)",
@@ -11279,8 +14378,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2004-08-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-lost",
+          "title": "Gaunt's Ghosts: The Lost",
+          "releaseDate": "2010-03-30"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "774.M41 (Gereon)",
@@ -11306,12 +14414,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2010-10-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-worlds-anthology",
-        "title": "Sabbat Worlds",
-        "releaseDate": "2010-10-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-worlds-anthology",
+          "title": "Sabbat Worlds",
+          "releaseDate": "2010-10-26"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 774.M41 (Sabbat Worlds Crusade)",
@@ -11337,12 +14450,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2010-10-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-worlds-anthology",
-        "title": "Sabbat Worlds",
-        "releaseDate": "2010-10-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-worlds-anthology",
+          "title": "Sabbat Worlds",
+          "releaseDate": "2010-10-26"
+        },
+        {
+          "compilationId": "gaunts-ghosts-the-victory-1",
+          "title": "Gaunt's Ghosts: The Victory: Part One",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 774.M41 (Sabbat Worlds Crusade)",
@@ -11367,8 +14490,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2005-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-lost",
+          "title": "Gaunt's Ghosts: The Lost",
+          "releaseDate": "2010-03-30"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "775.M41 (Ancreon Sextus)",
@@ -11394,12 +14526,17 @@ window.WH40K_LORE_DATA = {
         "Nik Vincent"
       ],
       "releaseDate": "2010-10-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-worlds-anthology",
-        "title": "Sabbat Worlds",
-        "releaseDate": "2010-10-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-worlds-anthology",
+          "title": "Sabbat Worlds",
+          "releaseDate": "2010-10-26"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 775.M41 (Sabbat Worlds Crusade)",
@@ -11425,12 +14562,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2010-10-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-worlds-anthology",
-        "title": "Sabbat Worlds",
-        "releaseDate": "2010-10-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-worlds-anthology",
+          "title": "Sabbat Worlds",
+          "releaseDate": "2010-10-26"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 775.M41 (Sabbat Worlds Crusade)",
@@ -11456,8 +14598,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2006-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-lost",
+          "title": "Gaunt's Ghosts: The Lost",
+          "releaseDate": "2010-03-30"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "776.M41 (Liberation of Gereon)",
@@ -11483,12 +14634,17 @@ window.WH40K_LORE_DATA = {
         "Matthew Farrer"
       ],
       "releaseDate": "2010-10-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-worlds-anthology",
-        "title": "Sabbat Worlds",
-        "releaseDate": "2010-10-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-worlds-anthology",
+          "title": "Sabbat Worlds",
+          "releaseDate": "2010-10-26"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 776.M41 (Sabbat Worlds Crusade)",
@@ -11514,12 +14670,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2010-10-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-worlds-anthology",
-        "title": "Sabbat Worlds",
-        "releaseDate": "2010-10-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-worlds-anthology",
+          "title": "Sabbat Worlds",
+          "releaseDate": "2010-10-26"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 776.M41 (Sabbat Worlds Crusade)",
@@ -11545,8 +14706,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2007-11-06",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-lost",
+          "title": "Gaunt's Ghosts: The Lost",
+          "releaseDate": "2010-03-30"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "777.M41 (Jago / Hinzerhaus)",
@@ -11572,12 +14742,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2010-10-26",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-worlds-anthology",
-        "title": "Sabbat Worlds",
-        "releaseDate": "2010-10-26"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-lost",
+          "title": "Gaunt's Ghosts: The Lost",
+          "releaseDate": "2010-03-30"
+        },
+        {
+          "compilationId": "sabbat-worlds-anthology",
+          "title": "Sabbat Worlds",
+          "releaseDate": "2010-10-26"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "777.M41 (Aftermath of Jago)",
@@ -11602,12 +14782,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        },
+        {
+          "compilationId": "gaunts-ghosts-the-victory-1",
+          "title": "Gaunt's Ghosts: The Victory: Part One",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 778.M41 (Balhaut)",
@@ -11632,8 +14822,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2008-10-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "778.M41 (Orestes)",
@@ -11660,12 +14853,17 @@ window.WH40K_LORE_DATA = {
         "Matthew Farrer"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 778.M41 (Sabbat Worlds Crusade)",
@@ -11691,12 +14889,17 @@ window.WH40K_LORE_DATA = {
         "Rob Sanders"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 778.M41 (Sabbat Worlds Crusade)",
@@ -11722,8 +14925,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2009-10-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-victory-1",
+          "title": "Gaunt's Ghosts: The Victory: Part One",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "778.M41 (Balhaut)",
@@ -11749,12 +14961,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 779.M41 (Sabbat Worlds Crusade)",
@@ -11780,12 +14997,17 @@ window.WH40K_LORE_DATA = {
         "Nik Vincent"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 779.M41 (Sabbat Worlds Crusade)",
@@ -11811,12 +15033,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 779.M41 (Sabbat Worlds Crusade)",
@@ -11842,12 +15069,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 780.M41 (Sabbat Worlds Crusade)",
@@ -11873,12 +15105,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 780.M41 (Sabbat Worlds Crusade)",
@@ -11903,12 +15140,17 @@ window.WH40K_LORE_DATA = {
         "David Annandale"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 781.M41 (Sabbat Worlds Crusade)",
@@ -11934,12 +15176,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        },
+        {
+          "compilationId": "gaunts-ghosts-the-victory-1",
+          "title": "Gaunt's Ghosts: The Victory: Part One",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 782.M41 (Sabbat Worlds Crusade)",
@@ -11964,12 +15216,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 783.M41 (Sabbat Worlds Crusade)",
@@ -11995,12 +15252,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2014-12-09",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-crusade-anthology",
-        "title": "Sabbat Crusade",
-        "releaseDate": "2014-12-09"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-crusade-anthology",
+          "title": "Sabbat Crusade",
+          "releaseDate": "2014-12-09"
+        },
+        {
+          "compilationId": "gaunts-ghosts-the-victory-1",
+          "title": "Gaunt's Ghosts: The Victory: Part One",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 786.M41 (Pre-Salvation’s Reach)",
@@ -12026,8 +15293,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2011-09-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-victory-1",
+          "title": "Gaunt's Ghosts: The Victory: Part One",
+          "releaseDate": "2018-11-27"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "787.M41",
@@ -12054,8 +15330,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2017-12-09",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-victory-2",
+          "title": "Gaunt's Ghosts: The Victory: Part Two",
+          "releaseDate": "2022-11-25"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "791.M41 (Urdesh)",
@@ -12081,8 +15366,17 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2019-01-19",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "gaunts-ghosts-the-victory-2",
+          "title": "Gaunt's Ghosts: The Victory: Part Two",
+          "releaseDate": "2022-11-25"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "792.M41 (Urdesh)",
@@ -12108,12 +15402,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        },
+        {
+          "compilationId": "gaunts-ghosts-the-victory-2",
+          "title": "Gaunt's Ghosts: The Victory: Part Two",
+          "releaseDate": "2022-11-25"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "792.M41 (Aftermath of Urdesh)",
@@ -12138,12 +15442,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 792.M41 (Sabbat Worlds Crusade)",
@@ -12169,12 +15478,17 @@ window.WH40K_LORE_DATA = {
         "Robert Rath"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 792.M41 (Sabbat Worlds Crusade)",
@@ -12200,12 +15514,17 @@ window.WH40K_LORE_DATA = {
         "Marc Collins"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 792.M41 (Sabbat Worlds Crusade)",
@@ -12231,12 +15550,17 @@ window.WH40K_LORE_DATA = {
         "Matthew Farrer"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 792.M41 (Sabbat Worlds Crusade)",
@@ -12262,12 +15586,17 @@ window.WH40K_LORE_DATA = {
         "Justin D. Hill"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 792.M41 (Sabbat Worlds Crusade)",
@@ -12293,12 +15622,17 @@ window.WH40K_LORE_DATA = {
         "Edoardo Albert"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 792.M41 (Sabbat Worlds Crusade)",
@@ -12324,12 +15658,17 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 792.M41 (Sabbat Worlds Crusade)",
@@ -12355,12 +15694,17 @@ window.WH40K_LORE_DATA = {
         "Rachel Harrison"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 792.M41 (Sabbat Worlds Crusade)",
@@ -12386,8 +15730,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2025-02-22",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "c. 793.M41 (Vesperus)",
@@ -12413,12 +15760,22 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sabbat-war-anthology",
-        "title": "Sabbat War",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sabbat-war-anthology",
+          "title": "Sabbat War",
+          "releaseDate": "2021-08-21"
+        },
+        {
+          "compilationId": "gaunts-ghosts-the-victory-2",
+          "title": "Gaunt's Ghosts: The Victory: Part Two",
+          "releaseDate": "2022-11-25"
+        }
+      ],
       "eraId": "early-mid-m41",
       "inGameTime": {
         "display": "793.M41 (Post-Urdesh)",
@@ -12443,8 +15800,11 @@ window.WH40K_LORE_DATA = {
         "Steve Lyons"
       ],
       "releaseDate": "2024-05-11",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "813–830.M41 (Siege of Vraks)",
@@ -12471,8 +15831,27 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2002-11-01",
-      "medium": "Short Story",
-      "containedIn": null,
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "let-the-galaxy-burn",
+          "title": "Let the Galaxy Burn",
+          "releaseDate": "2006-05-02"
+        },
+        {
+          "compilationId": "ciaphas-cain-hero",
+          "title": "Ciaphas Cain: Hero of the Imperium",
+          "releaseDate": "2007-05-08"
+        },
+        {
+          "compilationId": "ciaphas-cain-anthology",
+          "title": "Ciaphas Cain: The Anthology",
+          "releaseDate": "2023-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "919.M41 (Desolatia IV)",
@@ -12498,8 +15877,22 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2004-06-01",
-      "medium": "Short Story",
-      "containedIn": null,
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-hero",
+          "title": "Ciaphas Cain: Hero of the Imperium",
+          "releaseDate": "2007-05-08"
+        },
+        {
+          "compilationId": "ciaphas-cain-anthology",
+          "title": "Ciaphas Cain: The Anthology",
+          "releaseDate": "2023-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "921.M41 (Interitus Prime)",
@@ -12526,8 +15919,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2006-05-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-defender",
+          "title": "Ciaphas Cain: Defender of the Imperium",
+          "releaseDate": "2010-12-09"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "922.M41 (First Siege of Perlia)",
@@ -12553,8 +15955,22 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2003-08-01",
-      "medium": "Short Story",
-      "containedIn": null,
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-hero",
+          "title": "Ciaphas Cain: Hero of the Imperium",
+          "releaseDate": "2007-05-08"
+        },
+        {
+          "compilationId": "ciaphas-cain-anthology",
+          "title": "Ciaphas Cain: The Anthology",
+          "releaseDate": "2023-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 924.M41 (Slawkenberg)",
@@ -12581,8 +15997,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2003-07-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-hero",
+          "title": "Ciaphas Cain: Hero of the Imperium",
+          "releaseDate": "2007-05-08"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "928.M41 (Gravalax)",
@@ -12609,8 +16034,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2004-06-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-hero",
+          "title": "Ciaphas Cain: Hero of the Imperium",
+          "releaseDate": "2007-05-08"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "929.M41 (Simia Orichalcae)",
@@ -12637,8 +16071,22 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2005-09-01",
-      "medium": "Short Story",
-      "containedIn": null,
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-defender",
+          "title": "Ciaphas Cain: Defender of the Imperium",
+          "releaseDate": "2010-12-09"
+        },
+        {
+          "compilationId": "ciaphas-cain-anthology",
+          "title": "Ciaphas Cain: The Anthology",
+          "releaseDate": "2023-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 930.M41",
@@ -12664,8 +16112,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2005-05-03",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-hero",
+          "title": "Ciaphas Cain: Hero of the Imperium",
+          "releaseDate": "2007-05-08"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "931.M41 (Adumbria)",
@@ -12692,8 +16149,22 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2009-09-01",
-      "medium": "Short Story",
-      "containedIn": null,
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-defender",
+          "title": "Ciaphas Cain: Defender of the Imperium",
+          "releaseDate": "2010-12-09"
+        },
+        {
+          "compilationId": "ciaphas-cain-anthology",
+          "title": "Ciaphas Cain: The Anthology",
+          "releaseDate": "2023-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 932.M41",
@@ -12719,8 +16190,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2007-05-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-defender",
+          "title": "Ciaphas Cain: Defender of the Imperium",
+          "releaseDate": "2010-12-09"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "933.M41 (Periremunda)",
@@ -12747,8 +16227,11 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2011-05-01",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 934.M41",
@@ -12774,8 +16257,22 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2012-03-01",
-      "medium": "Short Story",
-      "containedIn": null,
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-saviour",
+          "title": "Ciaphas Cain: Saviour of the Imperium",
+          "releaseDate": "2018-09-18"
+        },
+        {
+          "compilationId": "ciaphas-cain-anthology",
+          "title": "Ciaphas Cain: The Anthology",
+          "releaseDate": "2023-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 934.M41",
@@ -12801,8 +16298,22 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2012-06-01",
-      "medium": "Short Story",
-      "containedIn": null,
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-saviour",
+          "title": "Ciaphas Cain: Saviour of the Imperium",
+          "releaseDate": "2018-09-18"
+        },
+        {
+          "compilationId": "ciaphas-cain-anthology",
+          "title": "Ciaphas Cain: The Anthology",
+          "releaseDate": "2023-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 935.M41",
@@ -12827,8 +16338,22 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2012-08-01",
-      "medium": "Short Story",
-      "containedIn": null,
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-saviour",
+          "title": "Ciaphas Cain: Saviour of the Imperium",
+          "releaseDate": "2018-09-18"
+        },
+        {
+          "compilationId": "ciaphas-cain-anthology",
+          "title": "Ciaphas Cain: The Anthology",
+          "releaseDate": "2023-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 935.M41",
@@ -12854,8 +16379,22 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2012-06-01",
-      "medium": "Novella",
-      "containedIn": null,
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-saviour",
+          "title": "Ciaphas Cain: Saviour of the Imperium",
+          "releaseDate": "2018-09-18"
+        },
+        {
+          "compilationId": "ciaphas-cain-anthology",
+          "title": "Ciaphas Cain: The Anthology",
+          "releaseDate": "2023-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 936.M41 (Perlia)",
@@ -12882,8 +16421,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2010-08-31",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-saviour",
+          "title": "Ciaphas Cain: Saviour of the Imperium",
+          "releaseDate": "2018-09-18"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "937.M41 (Viridia)",
@@ -12911,8 +16459,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2012-02-28",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-saviour",
+          "title": "Ciaphas Cain: Saviour of the Imperium",
+          "releaseDate": "2018-09-18"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "938.M41 (Nusquam Fundumentibus)",
@@ -12939,8 +16496,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2013-02-26",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-saviour",
+          "title": "Ciaphas Cain: Saviour of the Imperium",
+          "releaseDate": "2018-09-18"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "939.M41 (Quadravidia)",
@@ -12967,8 +16533,11 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2014-06-01",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 940.M41",
@@ -12994,12 +16563,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "hammer-and-bolter-anthology",
-        "title": "Hammer and Bolter",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "hammer-and-bolter-anthology",
+          "title": "Hammer and Bolter",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "941.M41 (Second War for Armageddon)",
@@ -13025,8 +16599,11 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2018-09-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 941.M41 (Drechia & Ironfound)",
@@ -13054,8 +16631,11 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2023-08-26",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 942.M41 (Forge World Desesperado)",
@@ -13082,8 +16662,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2007-08-07",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 950–980.M41",
@@ -13111,8 +16694,17 @@ window.WH40K_LORE_DATA = {
         "William King"
       ],
       "releaseDate": "1999-07-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "space-wolf-omnibus-1",
+          "title": "Space Wolf: The First Omnibus",
+          "releaseDate": "2007-02-06"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 980.M41",
@@ -13138,8 +16730,17 @@ window.WH40K_LORE_DATA = {
         "William King"
       ],
       "releaseDate": "2000-09-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "space-wolf-omnibus-1",
+          "title": "Space Wolf: The First Omnibus",
+          "releaseDate": "2007-02-06"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 982.M41",
@@ -13165,8 +16766,17 @@ window.WH40K_LORE_DATA = {
         "William King"
       ],
       "releaseDate": "2002-01-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "space-wolf-omnibus-1",
+          "title": "Space Wolf: The First Omnibus",
+          "releaseDate": "2007-02-06"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 985.M41",
@@ -13192,8 +16802,11 @@ window.WH40K_LORE_DATA = {
         "Random Games"
       ],
       "releaseDate": "1998-10-31",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 985.M41",
@@ -13219,8 +16832,17 @@ window.WH40K_LORE_DATA = {
         "William King"
       ],
       "releaseDate": "2003-04-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "space-wolf-omnibus-2",
+          "title": "Space Wolf: The Second Omnibus",
+          "releaseDate": "2009-01-27"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 988.M41",
@@ -13246,8 +16868,17 @@ window.WH40K_LORE_DATA = {
         "Steve Parker"
       ],
       "releaseDate": "2010-02-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "war-for-rynns-world",
+          "title": "The War for Rynn's World",
+          "releaseDate": "2014-08-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "989.M41 (Invasion of Rynn’s World)",
@@ -13273,8 +16904,17 @@ window.WH40K_LORE_DATA = {
         "Mitchel Scanlon"
       ],
       "releaseDate": "2005-03-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "imperial-guard-omnibus-1",
+          "title": "Imperial Guard Omnibus: Volume One",
+          "releaseDate": "2008-11-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 990.M41 (Broucheroc)",
@@ -13300,8 +16940,17 @@ window.WH40K_LORE_DATA = {
         "Lee Lightner"
       ],
       "releaseDate": "2007-01-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "space-wolf-omnibus-2",
+          "title": "Space Wolf: The Second Omnibus",
+          "releaseDate": "2009-01-27"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 990.M41",
@@ -13328,8 +16977,22 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2017-02-18",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-xenos-audio-collection",
+          "title": "The Xenos Audio Collection",
+          "releaseDate": "2020-02-29"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 990.M41",
@@ -13337,13 +17000,55 @@ window.WH40K_LORE_DATA = {
         "year": 990,
         "sortYear": 40990.4,
         "isApproximate": true,
-        "notes": "Companion audio drama to Gav Thorpe’s Phoenix Lords novels; follows Asurmen intervening on an Imperial world to preserve an Aeldari prophecy."
+        "notes": "Unpacked from The Traitor and the Alien; companion audio drama to Gav Thorpe’s Phoenix Lords novels following Asurmen intervening on an Imperial world to preserve an Aeldari prophecy."
       },
       "factions": [
         "Aeldari",
         "Imperium of Man"
       ],
       "summary": "Appearing like a mythic specter on a beleaguered human world, Phoenix Lord Asurmen walks a razor-thin path of bloodshed and mercy to avert a distant Craftworld disaster."
+    },
+    {
+      "id": "howl-of-the-banshee",
+      "title": "Howl of the Banshee",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2014-02-01",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-xenos-audio-collection",
+          "title": "The Xenos Audio Collection",
+          "releaseDate": "2020-02-29"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 990.M41 (Lanimayesh)",
+        "millennium": 41,
+        "year": 990,
+        "sortYear": 40990.5,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; standalone Craftworld Biel-Tan audio drama set in Late M41."
+      },
+      "factions": [
+        "Aeldari",
+        "Khorne",
+        "Chaos Daemons"
+      ],
+      "summary": "Exarch Clyona leads the Howling Banshees of Craftworld Biel-Tan’s Deathly Wail Shrine onto the Chaos-tainted wreck of Craftworld Lanimayesh to purge daemons of Khorne and protect their kin."
     },
     {
       "id": "fire-warrior-game",
@@ -13355,8 +17060,11 @@ window.WH40K_LORE_DATA = {
         "Kuju Entertainment"
       ],
       "releaseDate": "2003-10-10",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 991.M41",
@@ -13375,6 +17083,47 @@ window.WH40K_LORE_DATA = {
       "summary": "Over a single harrowing twenty-four-hour battle, T’au Fire Warrior Shas’la Kais rescues an Ethereal from Imperial captivity and confronts a Greater Daemon."
     },
     {
+      "id": "the-path-forsaken",
+      "title": "The Path Forsaken",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Rob Sanders"
+      ],
+      "releaseDate": "2013-06-01",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-xenos-audio-collection",
+          "title": "The Xenos Audio Collection",
+          "releaseDate": "2020-02-29"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 991.M41 (Ephraeleon)",
+        "millennium": 41,
+        "year": 991,
+        "sortYear": 40991.5,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; standalone Craftworld Iyanden / Exodite audio drama set in Late M41."
+      },
+      "factions": [
+        "Aeldari",
+        "Tyranids"
+      ],
+      "summary": "As a Tyranid swarm descends upon the Exodite world of Ephraeleon, Craftworld Iyanden Outcast Ranger Una Belphoebe races against the encroaching hive fleet to orchestrate a desperate rescue."
+    },
+    {
       "id": "dead-men-walking",
       "title": "Dead Men Walking",
       "seriesId": null,
@@ -13384,8 +17133,11 @@ window.WH40K_LORE_DATA = {
         "Steve Lyons"
       ],
       "releaseDate": "2010-08-31",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 992.M41 (Hieronymo Sondar)",
@@ -13411,8 +17163,17 @@ window.WH40K_LORE_DATA = {
         "Lee Lightner"
       ],
       "releaseDate": "2008-03-25",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "space-wolf-omnibus-2",
+          "title": "Space Wolf: The Second Omnibus",
+          "releaseDate": "2009-01-27"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 992.M41",
@@ -13429,6 +17190,49 @@ window.WH40K_LORE_DATA = {
       "summary": "Hunting his Thousand Sons nemesis Madox to recover the stolen Spear of Russ, Ragnar Blackmane risks everything to reclaim his honor and defend Fenris."
     },
     {
+      "id": "perfection-audio-drama",
+      "title": "Perfection",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Nick Kyme"
+      ],
+      "releaseDate": "2012-09-01",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-chaos-space-marines-audio-collection",
+          "title": "The Chaos Space Marines Audio Collection",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 992.M41 (Vardask)",
+        "millennium": 41,
+        "year": 992,
+        "sortYear": 40992.4,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; standalone Chaos Space Marine audio drama set during the siege of Vardask in Late M41."
+      },
+      "factions": [
+        "Emperor's Children",
+        "World Eaters",
+        "Slaanesh",
+        "Khorne"
+      ],
+      "summary": "When champions of the Slaaneshi Incarnadine Host begin turning up murdered during an uneasy siege alliance with the World Eaters on Vardask, suspicion threatens to ignite fratricidal slaughter."
+    },
+    {
       "id": "warhammer-crime-bloodlines",
       "title": "Bloodlines",
       "seriesId": "warhammer-crime",
@@ -13438,8 +17242,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2020-08-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 993.M41 (Varangantua)",
@@ -13464,12 +17271,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2020-08-15",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "no-good-men",
-        "title": "No Good Men",
-        "releaseDate": "2020-08-15"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "no-good-men",
+          "title": "No Good Men",
+          "releaseDate": "2020-08-15"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 993.M41 (Varangantua)",
@@ -13494,12 +17306,17 @@ window.WH40K_LORE_DATA = {
         "Darius Hinks"
       ],
       "releaseDate": "2020-08-15",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "no-good-men",
-        "title": "No Good Men",
-        "releaseDate": "2020-08-15"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "no-good-men",
+          "title": "No Good Men",
+          "releaseDate": "2020-08-15"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 993.M41 (Varangantua)",
@@ -13524,12 +17341,17 @@ window.WH40K_LORE_DATA = {
         "Gareth Hanrahan"
       ],
       "releaseDate": "2020-08-15",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "no-good-men",
-        "title": "No Good Men",
-        "releaseDate": "2020-08-15"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "no-good-men",
+          "title": "No Good Men",
+          "releaseDate": "2020-08-15"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 993.M41 (Varangantua)",
@@ -13554,12 +17376,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2020-08-15",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "no-good-men",
-        "title": "No Good Men",
-        "releaseDate": "2020-08-15"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "no-good-men",
+          "title": "No Good Men",
+          "releaseDate": "2020-08-15"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 993.M41 (Varangantua)",
@@ -13584,12 +17411,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2020-08-15",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "no-good-men",
-        "title": "No Good Men",
-        "releaseDate": "2020-08-15"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "no-good-men",
+          "title": "No Good Men",
+          "releaseDate": "2020-08-15"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 993.M41 (Varangantua)",
@@ -13614,12 +17446,17 @@ window.WH40K_LORE_DATA = {
         "Marc Collins"
       ],
       "releaseDate": "2020-08-15",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "no-good-men",
-        "title": "No Good Men",
-        "releaseDate": "2020-08-15"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "no-good-men",
+          "title": "No Good Men",
+          "releaseDate": "2020-08-15"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 993.M41 (Varangantua)",
@@ -13644,12 +17481,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2020-08-15",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "no-good-men",
-        "title": "No Good Men",
-        "releaseDate": "2020-08-15"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "no-good-men",
+          "title": "No Good Men",
+          "releaseDate": "2020-08-15"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 993.M41 (Varangantua)",
@@ -13674,8 +17516,11 @@ window.WH40K_LORE_DATA = {
         "Alec Worley"
       ],
       "releaseDate": "2020-08-15",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 993.M41 (Varangantua)",
@@ -13691,6 +17536,48 @@ window.WH40K_LORE_DATA = {
       "summary": "Ex-Imperial Guard deserters Baggit and Clodde take a shady smuggling job through the sump-tunnels of Varangantua—and walk straight into gang warfare."
     },
     {
+      "id": "chosen-of-khorne",
+      "title": "Chosen of Khorne",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Anthony Reynolds"
+      ],
+      "releaseDate": "2012-09-01",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-chaos-space-marines-audio-collection",
+          "title": "The Chaos Space Marines Audio Collection",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 993.M41 (Eye of Terror)",
+        "millennium": 41,
+        "year": 993,
+        "sortYear": 40993.6,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; standalone Khârn the Betrayer audio drama set in the Eye of Terror prior to the 13th Black Crusade."
+      },
+      "factions": [
+        "World Eaters",
+        "Khorne",
+        "Chaos Space Marines"
+      ],
+      "summary": "Seeking the Blood God’s favor to break a warband deadlock in the Eye of Terror, World Eaters champion Argus Brond summons Khârn the Betrayer—only to learn that Khorne’s mortal champion answers to no warlord."
+    },
+    {
       "id": "warhammer-crime-flesh-and-steel",
       "title": "Flesh and Steel",
       "seriesId": "warhammer-crime",
@@ -13700,8 +17587,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2020-09-12",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Varangantua)",
@@ -13727,12 +17617,17 @@ window.WH40K_LORE_DATA = {
         "Robert Rath"
       ],
       "releaseDate": "2021-08-14",
-      "medium": "Novella",
-      "containedIn": {
-        "compilationId": "broken-city",
-        "title": "Broken City",
-        "releaseDate": "2021-08-14"
-      },
+      "mediums": [
+        "Novella"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "broken-city",
+          "title": "Broken City",
+          "releaseDate": "2021-08-14"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Varangantua)",
@@ -13757,12 +17652,17 @@ window.WH40K_LORE_DATA = {
         "Gary Kloster"
       ],
       "releaseDate": "2021-08-14",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "broken-city",
-        "title": "Broken City",
-        "releaseDate": "2021-08-14"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "broken-city",
+          "title": "Broken City",
+          "releaseDate": "2021-08-14"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Varangantua)",
@@ -13787,12 +17687,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2021-08-14",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "broken-city",
-        "title": "Broken City",
-        "releaseDate": "2021-08-14"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "broken-city",
+          "title": "Broken City",
+          "releaseDate": "2021-08-14"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Varangantua)",
@@ -13817,12 +17722,17 @@ window.WH40K_LORE_DATA = {
         "Jonathan D. Beer"
       ],
       "releaseDate": "2021-08-14",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "broken-city",
-        "title": "Broken City",
-        "releaseDate": "2021-08-14"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "broken-city",
+          "title": "Broken City",
+          "releaseDate": "2021-08-14"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Varangantua)",
@@ -13847,12 +17757,17 @@ window.WH40K_LORE_DATA = {
         "Gareth Hanrahan"
       ],
       "releaseDate": "2021-08-14",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "broken-city",
-        "title": "Broken City",
-        "releaseDate": "2021-08-14"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "broken-city",
+          "title": "Broken City",
+          "releaseDate": "2021-08-14"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Varangantua)",
@@ -13877,12 +17792,17 @@ window.WH40K_LORE_DATA = {
         "Noah Van Nguyen"
       ],
       "releaseDate": "2021-08-14",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "broken-city",
-        "title": "Broken City",
-        "releaseDate": "2021-08-14"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "broken-city",
+          "title": "Broken City",
+          "releaseDate": "2021-08-14"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Varangantua)",
@@ -13907,8 +17827,17 @@ window.WH40K_LORE_DATA = {
         "Peter Fehervari"
       ],
       "releaseDate": "2013-04-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "dark-coil-damnation",
+          "title": "The Dark Coil: Damnation",
+          "releaseDate": "2025-02-22"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Phaedra)",
@@ -13935,12 +17864,17 @@ window.WH40K_LORE_DATA = {
         "J.C. Stearns"
       ],
       "releaseDate": "2021-08-14",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "broken-city",
-        "title": "Broken City",
-        "releaseDate": "2021-08-14"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "broken-city",
+          "title": "Broken City",
+          "releaseDate": "2021-08-14"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Varangantua)",
@@ -13967,8 +17901,11 @@ window.WH40K_LORE_DATA = {
         "Wayne Reynolds"
       ],
       "releaseDate": "2000-06-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 994.M41 (Necromunda)",
@@ -13994,8 +17931,11 @@ window.WH40K_LORE_DATA = {
         "Marc Collins"
       ],
       "releaseDate": "2021-09-18",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14021,8 +17961,11 @@ window.WH40K_LORE_DATA = {
         "Martyn Pick"
       ],
       "releaseDate": "2010-11-29",
-      "medium": "Movie",
-      "containedIn": null,
+      "mediums": [
+        "Movie"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Mithron)",
@@ -14049,12 +17992,17 @@ window.WH40K_LORE_DATA = {
         "Mike Brooks"
       ],
       "releaseDate": "2021-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sanction-and-sin",
-        "title": "Sanction & Sin",
-        "releaseDate": "2021-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sanction-and-sin",
+          "title": "Sanction & Sin",
+          "releaseDate": "2021-09-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14079,12 +18027,17 @@ window.WH40K_LORE_DATA = {
         "Danie Ware"
       ],
       "releaseDate": "2021-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sanction-and-sin",
-        "title": "Sanction & Sin",
-        "releaseDate": "2021-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sanction-and-sin",
+          "title": "Sanction & Sin",
+          "releaseDate": "2021-09-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14109,12 +18062,17 @@ window.WH40K_LORE_DATA = {
         "J.S. Collyer"
       ],
       "releaseDate": "2021-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sanction-and-sin",
-        "title": "Sanction & Sin",
-        "releaseDate": "2021-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sanction-and-sin",
+          "title": "Sanction & Sin",
+          "releaseDate": "2021-09-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14139,12 +18097,17 @@ window.WH40K_LORE_DATA = {
         "Denny Flowers"
       ],
       "releaseDate": "2021-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sanction-and-sin",
-        "title": "Sanction & Sin",
-        "releaseDate": "2021-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sanction-and-sin",
+          "title": "Sanction & Sin",
+          "releaseDate": "2021-09-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14169,8 +18132,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2012-07-31",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "forges-of-mars-omnibus",
+          "title": "Forges of Mars: The Omnibus",
+          "releaseDate": "2017-03-28"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41",
@@ -14198,12 +18170,17 @@ window.WH40K_LORE_DATA = {
         "Jude Reid"
       ],
       "releaseDate": "2021-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sanction-and-sin",
-        "title": "Sanction & Sin",
-        "releaseDate": "2021-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sanction-and-sin",
+          "title": "Sanction & Sin",
+          "releaseDate": "2021-09-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14228,12 +18205,17 @@ window.WH40K_LORE_DATA = {
         "Darius Hinks"
       ],
       "releaseDate": "2021-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sanction-and-sin",
-        "title": "Sanction & Sin",
-        "releaseDate": "2021-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sanction-and-sin",
+          "title": "Sanction & Sin",
+          "releaseDate": "2021-09-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14258,12 +18240,17 @@ window.WH40K_LORE_DATA = {
         "Gary Kloster"
       ],
       "releaseDate": "2021-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sanction-and-sin",
-        "title": "Sanction & Sin",
-        "releaseDate": "2021-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sanction-and-sin",
+          "title": "Sanction & Sin",
+          "releaseDate": "2021-09-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14288,12 +18275,17 @@ window.WH40K_LORE_DATA = {
         "Victoria Hayward"
       ],
       "releaseDate": "2021-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sanction-and-sin",
-        "title": "Sanction & Sin",
-        "releaseDate": "2021-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sanction-and-sin",
+          "title": "Sanction & Sin",
+          "releaseDate": "2021-09-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14318,12 +18310,17 @@ window.WH40K_LORE_DATA = {
         "Jonathan D. Beer"
       ],
       "releaseDate": "2021-09-25",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "sanction-and-sin",
-        "title": "Sanction & Sin",
-        "releaseDate": "2021-09-25"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "sanction-and-sin",
+          "title": "Sanction & Sin",
+          "releaseDate": "2021-09-25"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41 (Varangantua)",
@@ -14339,6 +18336,49 @@ window.WH40K_LORE_DATA = {
       "summary": "Beneath the polite facade of a noble household’s staff in Varangantua, quiet servitude hides lethal ambition."
     },
     {
+      "id": "the-embrace-of-pain",
+      "title": "The Embrace of Pain",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Ian St. Martin"
+      ],
+      "releaseDate": "2016-12-12",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-chaos-space-marines-audio-collection",
+          "title": "The Chaos Space Marines Audio Collection",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 995.M41 (Eye of Terror)",
+        "millennium": 41,
+        "year": 995,
+        "sortYear": 40995.55,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien (originally Day 12 of the 2016 Black Library Advent Calendar); precursor audio drama to Lucius: The Faultless Blade."
+      },
+      "factions": [
+        "Emperor's Children",
+        "Death Guard",
+        "Slaanesh",
+        "Nurgle"
+      ],
+      "summary": "Aboard the pleasure-ship Diadem in the Eye of Terror, immortal Slaaneshi swordsman Lucius the Eternal accepts a lethal duel against a Nurgle-blessed champion of the Death Guard."
+    },
+    {
       "id": "dark-coil-requiem-infernal",
       "title": "Requiem Infernal",
       "seriesId": "dark-coil",
@@ -14348,8 +18388,17 @@ window.WH40K_LORE_DATA = {
         "Peter Fehervari"
       ],
       "releaseDate": "2019-06-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "dark-coil-ascension",
+          "title": "The Dark Coil: Ascension",
+          "releaseDate": "2025-11-01"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 995.M41",
@@ -14376,8 +18425,11 @@ window.WH40K_LORE_DATA = {
         "Alec Worley"
       ],
       "releaseDate": "2022-08-13",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Varangantua)",
@@ -14403,8 +18455,11 @@ window.WH40K_LORE_DATA = {
         "Syama Pedersen"
       ],
       "releaseDate": "2018-03-19",
-      "medium": "Animated Series",
-      "containedIn": null,
+      "mediums": [
+        "Animated Series"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41",
@@ -14431,12 +18486,17 @@ window.WH40K_LORE_DATA = {
         "Jude Reid"
       ],
       "releaseDate": "2022-09-17",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-vorbis-conspiracy",
-        "title": "The Vorbis Conspiracy",
-        "releaseDate": "2022-09-17"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-vorbis-conspiracy",
+          "title": "The Vorbis Conspiracy",
+          "releaseDate": "2022-09-17"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Varangantua — Korsk Crash)",
@@ -14461,8 +18521,11 @@ window.WH40K_LORE_DATA = {
         "Relic Entertainment"
       ],
       "releaseDate": "2004-09-20",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Tartarus)",
@@ -14490,12 +18553,17 @@ window.WH40K_LORE_DATA = {
         "Noah Van Nguyen"
       ],
       "releaseDate": "2022-09-17",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-vorbis-conspiracy",
-        "title": "The Vorbis Conspiracy",
-        "releaseDate": "2022-09-17"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-vorbis-conspiracy",
+          "title": "The Vorbis Conspiracy",
+          "releaseDate": "2022-09-17"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Varangantua — Korsk Crash)",
@@ -14520,12 +18588,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2022-09-17",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-vorbis-conspiracy",
-        "title": "The Vorbis Conspiracy",
-        "releaseDate": "2022-09-17"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-vorbis-conspiracy",
+          "title": "The Vorbis Conspiracy",
+          "releaseDate": "2022-09-17"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Varangantua — Korsk Crash)",
@@ -14551,8 +18624,11 @@ window.WH40K_LORE_DATA = {
         "Relic Entertainment"
       ],
       "releaseDate": "2011-09-06",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Forge World Graia)",
@@ -14580,12 +18656,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2022-09-17",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-vorbis-conspiracy",
-        "title": "The Vorbis Conspiracy",
-        "releaseDate": "2022-09-17"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-vorbis-conspiracy",
+          "title": "The Vorbis Conspiracy",
+          "releaseDate": "2022-09-17"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Varangantua — Korsk Crash)",
@@ -14610,12 +18691,17 @@ window.WH40K_LORE_DATA = {
         "Darius Hinks"
       ],
       "releaseDate": "2022-09-17",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-vorbis-conspiracy",
-        "title": "The Vorbis Conspiracy",
-        "releaseDate": "2022-09-17"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-vorbis-conspiracy",
+          "title": "The Vorbis Conspiracy",
+          "releaseDate": "2022-09-17"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Varangantua — Korsk Crash)",
@@ -14641,8 +18727,17 @@ window.WH40K_LORE_DATA = {
         "Kev Walker"
       ],
       "releaseDate": "1999-05-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "daemonifuge-20th-anniversary",
+          "title": "Daemonifuge: 20th Anniversary Edition",
+          "releaseDate": "2020-07-09"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41",
@@ -14669,12 +18764,17 @@ window.WH40K_LORE_DATA = {
         "Alec Worley"
       ],
       "releaseDate": "2022-09-17",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-vorbis-conspiracy",
-        "title": "The Vorbis Conspiracy",
-        "releaseDate": "2022-09-17"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-vorbis-conspiracy",
+          "title": "The Vorbis Conspiracy",
+          "releaseDate": "2022-09-17"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Varangantua — Korsk Crash)",
@@ -14700,8 +18800,17 @@ window.WH40K_LORE_DATA = {
         "Kev Walker"
       ],
       "releaseDate": "2002-04-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "daemonifuge-20th-anniversary",
+          "title": "Daemonifuge: 20th Anniversary Edition",
+          "releaseDate": "2020-07-09"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41",
@@ -14728,12 +18837,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2022-09-17",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "the-vorbis-conspiracy",
-        "title": "The Vorbis Conspiracy",
-        "releaseDate": "2022-09-17"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-vorbis-conspiracy",
+          "title": "The Vorbis Conspiracy",
+          "releaseDate": "2022-09-17"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41 (Varangantua — Korsk Crash)",
@@ -14760,8 +18874,11 @@ window.WH40K_LORE_DATA = {
         "Lui Antonio"
       ],
       "releaseDate": "2006-12-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41",
@@ -14778,6 +18895,43 @@ window.WH40K_LORE_DATA = {
       "summary": "Intertwines the stories of a Neophyte, a Sword Brother, and an ancient Dreadnought of the Black Templars during a relentless crusade."
     },
     {
+      "id": "heart-of-decay",
+      "title": "Heart of Decay",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Ben Counter"
+      ],
+      "releaseDate": "2017-12-11",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 996.M41",
+        "millennium": 41,
+        "year": 996,
+        "sortYear": 40996.5,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien (originally Day 11 of the 2017 Black Library Advent Calendar); chronicles the radical Relictors Chapter delving into Death Guard corruption."
+      },
+      "factions": [
+        "Space Marines",
+        "Death Guard",
+        "Nurgle"
+      ],
+      "summary": "Obsessed with turning the weapons of Chaos against the Archenemy, Relictors Captain Vidarna and Apothecary Achaon interrogate a captured Death Guard Plague Marine—risking Nurgle’s creeping rot for forbidden knowledge."
+    },
+    {
       "id": "forges-of-mars-2",
       "title": "Lords of Mars",
       "seriesId": "forges-of-mars",
@@ -14787,8 +18941,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2013-07-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "forges-of-mars-omnibus",
+          "title": "Forges of Mars: The Omnibus",
+          "releaseDate": "2017-03-28"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41",
@@ -14815,12 +18978,17 @@ window.WH40K_LORE_DATA = {
         "William King"
       ],
       "releaseDate": "2006-05-02",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "let-the-galaxy-burn",
-        "title": "Let the Galaxy Burn",
-        "releaseDate": "2006-05-02"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "let-the-galaxy-burn",
+          "title": "Let the Galaxy Burn",
+          "releaseDate": "2006-05-02"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41",
@@ -14846,8 +19014,17 @@ window.WH40K_LORE_DATA = {
         "Peter Fehervari"
       ],
       "releaseDate": "2020-10-10",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "dark-coil-ascension",
+          "title": "The Dark Coil: Ascension",
+          "releaseDate": "2025-11-01"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 996.M41",
@@ -14873,8 +19050,11 @@ window.WH40K_LORE_DATA = {
         "Jonathan D. Beer"
       ],
       "releaseDate": "2023-07-22",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Varangantua)",
@@ -14900,8 +19080,11 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2026-12-18",
-      "medium": "Animated Series",
-      "containedIn": null,
+      "mediums": [
+        "Animated Series"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Space Hulk)",
@@ -14930,8 +19113,11 @@ window.WH40K_LORE_DATA = {
         "Relic Entertainment"
       ],
       "releaseDate": "2005-09-23",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Lorn V)",
@@ -14960,12 +19146,17 @@ window.WH40K_LORE_DATA = {
         "Jonathan D. Beer"
       ],
       "releaseDate": "2023-10-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "once-a-killer",
-        "title": "Once a Killer",
-        "releaseDate": "2023-10-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "once-a-killer",
+          "title": "Once a Killer",
+          "releaseDate": "2023-10-21"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Varangantua)",
@@ -14990,8 +19181,11 @@ window.WH40K_LORE_DATA = {
         "Auroch Digital"
       ],
       "releaseDate": "2023-05-23",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Return to Graia)",
@@ -15018,12 +19212,17 @@ window.WH40K_LORE_DATA = {
         "Mike Brooks"
       ],
       "releaseDate": "2023-10-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "once-a-killer",
-        "title": "Once a Killer",
-        "releaseDate": "2023-10-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "once-a-killer",
+          "title": "Once a Killer",
+          "releaseDate": "2023-10-21"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Varangantua)",
@@ -15048,8 +19247,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2002-04-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ultramarines-omnibus-1",
+          "title": "The Ultramarines Omnibus",
+          "releaseDate": "2006-06-06"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "997.M41 (Pavonis)",
@@ -15076,12 +19284,17 @@ window.WH40K_LORE_DATA = {
         "Victoria Hayward"
       ],
       "releaseDate": "2023-10-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "once-a-killer",
-        "title": "Once a Killer",
-        "releaseDate": "2023-10-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "once-a-killer",
+          "title": "Once a Killer",
+          "releaseDate": "2023-10-21"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Varangantua)",
@@ -15106,12 +19319,17 @@ window.WH40K_LORE_DATA = {
         "Denny Flowers"
       ],
       "releaseDate": "2023-10-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "once-a-killer",
-        "title": "Once a Killer",
-        "releaseDate": "2023-10-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "once-a-killer",
+          "title": "Once a Killer",
+          "releaseDate": "2023-10-21"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Varangantua)",
@@ -15136,8 +19354,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2003-04-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ultramarines-omnibus-1",
+          "title": "The Ultramarines Omnibus",
+          "releaseDate": "2006-06-06"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "997.M41 (Tarsis Ultra)",
@@ -15164,12 +19391,17 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2023-10-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "once-a-killer",
-        "title": "Once a Killer",
-        "releaseDate": "2023-10-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "once-a-killer",
+          "title": "Once a Killer",
+          "releaseDate": "2023-10-21"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Varangantua)",
@@ -15194,12 +19426,17 @@ window.WH40K_LORE_DATA = {
         "Mitchel Scanlon"
       ],
       "releaseDate": "2023-10-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "once-a-killer",
-        "title": "Once a Killer",
-        "releaseDate": "2023-10-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "once-a-killer",
+          "title": "Once a Killer",
+          "releaseDate": "2023-10-21"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Varangantua)",
@@ -15224,8 +19461,17 @@ window.WH40K_LORE_DATA = {
         "Anthony Reynolds"
       ],
       "releaseDate": "2007-10-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "word-bearers-omnibus",
+          "title": "Word Bearers: The Omnibus",
+          "releaseDate": "2012-01-31"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Tanakreg)",
@@ -15252,12 +19498,17 @@ window.WH40K_LORE_DATA = {
         "Gareth Hanrahan"
       ],
       "releaseDate": "2023-10-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "once-a-killer",
-        "title": "Once a Killer",
-        "releaseDate": "2023-10-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "once-a-killer",
+          "title": "Once a Killer",
+          "releaseDate": "2023-10-21"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Varangantua)",
@@ -15282,12 +19533,17 @@ window.WH40K_LORE_DATA = {
         "Jude Reid"
       ],
       "releaseDate": "2023-10-21",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "once-a-killer",
-        "title": "Once a Killer",
-        "releaseDate": "2023-10-21"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "once-a-killer",
+          "title": "Once a Killer",
+          "releaseDate": "2023-10-21"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Varangantua)",
@@ -15313,8 +19569,17 @@ window.WH40K_LORE_DATA = {
         "Colin MacNeil"
       ],
       "releaseDate": "1999-10-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "bloodquest-complete",
+          "title": "Bloodquest: The Eye of Terror Trilogy",
+          "releaseDate": "2005-03-01"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41",
@@ -15342,8 +19607,17 @@ window.WH40K_LORE_DATA = {
         "Colin MacNeil"
       ],
       "releaseDate": "2000-11-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "bloodquest-complete",
+          "title": "Bloodquest: The Eye of Terror Trilogy",
+          "releaseDate": "2005-03-01"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41",
@@ -15371,8 +19645,17 @@ window.WH40K_LORE_DATA = {
         "Colin MacNeil"
       ],
       "releaseDate": "2003-02-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "bloodquest-complete",
+          "title": "Bloodquest: The Eye of Terror Trilogy",
+          "releaseDate": "2005-03-01"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41",
@@ -15399,8 +19682,17 @@ window.WH40K_LORE_DATA = {
         "Anthony Williams"
       ],
       "releaseDate": "2000-09-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "titan-complete",
+          "title": "Titan: The Complete Graphic Novel",
+          "releaseDate": "2004-09-01"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41",
@@ -15427,8 +19719,17 @@ window.WH40K_LORE_DATA = {
         "Anthony Williams"
       ],
       "releaseDate": "2001-10-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "titan-complete",
+          "title": "Titan: The Complete Graphic Novel",
+          "releaseDate": "2004-09-01"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41",
@@ -15454,8 +19755,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2014-08-26",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "forges-of-mars-omnibus",
+          "title": "Forges of Mars: The Omnibus",
+          "releaseDate": "2017-03-28"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41",
@@ -15473,6 +19783,47 @@ window.WH40K_LORE_DATA = {
       "summary": "As Archmagos Telok activates a star-draining cosmic engine that threatens reality itself, the Speranza’s crew makes a final alliance with the Eldar."
     },
     {
+      "id": "the-kauyon",
+      "title": "The Kauyon",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Andy Smillie"
+      ],
+      "releaseDate": "2014-03-01",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-xenos-audio-collection",
+          "title": "The Xenos Audio Collection",
+          "releaseDate": "2020-02-29"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 997.M41 (Third Sphere Expansion)",
+        "millennium": 41,
+        "year": 997,
+        "sortYear": 40997.68,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; standalone T’au Empire audio drama set amid Imperial–T’au border warfare in Late M41."
+      },
+      "factions": [
+        "T'au Empire",
+        "Imperium of Man"
+      ],
+      "summary": "The sole survivor of a T’au Pathfinder squad slaughtered by Imperial troops, Kal’va suppresses his thirst for vengeance to embrace the disciplined ambush doctrine of the Kauyon—the Patient Hunter."
+    },
+    {
       "id": "dawn-of-war-dark-crusade",
       "title": "Dawn of War: Dark Crusade",
       "seriesId": "dawn-of-war",
@@ -15482,8 +19833,11 @@ window.WH40K_LORE_DATA = {
         "Relic Entertainment"
       ],
       "releaseDate": "2006-10-09",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Kronus)",
@@ -15514,8 +19868,17 @@ window.WH40K_LORE_DATA = {
         "Anthony Reynolds"
       ],
       "releaseDate": "2008-12-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "word-bearers-omnibus",
+          "title": "Word Bearers: The Omnibus",
+          "releaseDate": "2012-01-31"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41 (Perdus Skylla)",
@@ -15542,12 +19905,17 @@ window.WH40K_LORE_DATA = {
         "Jonathan Curran"
       ],
       "releaseDate": "2006-05-02",
-      "medium": "Short Story",
-      "containedIn": {
-        "compilationId": "let-the-galaxy-burn",
-        "title": "Let the Galaxy Burn",
-        "releaseDate": "2006-05-02"
-      },
+      "mediums": [
+        "Short Story"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "let-the-galaxy-burn",
+          "title": "Let the Galaxy Burn",
+          "releaseDate": "2006-05-02"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 997.M41",
@@ -15573,8 +19941,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2010-04-27",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "war-for-armageddon-omnibus",
+          "title": "War for Armageddon: The Omnibus",
+          "releaseDate": "2018-07-28"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "998.M41 (Third War for Armageddon)",
@@ -15603,8 +19980,11 @@ window.WH40K_LORE_DATA = {
         "Paul Jeacock"
       ],
       "releaseDate": "2004-05-01",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998.M41",
@@ -15629,8 +20009,11 @@ window.WH40K_LORE_DATA = {
         "Nate Crowley"
       ],
       "releaseDate": "2021-10-09",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998.M41 (Spans Urk to Armageddon)",
@@ -15647,6 +20030,47 @@ window.WH40K_LORE_DATA = {
       "summary": "Captured by the Inquisition, the eternally reborn grot banner-bearer Makari narrates the savage rise of Ghazghkull Mag Uruk Thraka."
     },
     {
+      "id": "klaw-of-mork",
+      "title": "Klaw of Mork",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2014-08-01",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-xenos-audio-collection",
+          "title": "The Xenos Audio Collection",
+          "releaseDate": "2020-02-29"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "998.M41 (Sanctus Reach / Red Waaagh!)",
+        "millennium": 41,
+        "year": 998,
+        "sortYear": 40998.18,
+        "isApproximate": false,
+        "notes": "Unpacked from The Traitor and the Alien; Sanctus Reach audio drama set on Alaric Prime during Warboss Grukk Face-Rippa’s Red Waaagh!."
+      },
+      "factions": [
+        "Orks",
+        "Imperium of Man"
+      ],
+      "summary": "Amid the Red Waaagh! tearing across Alaric Prime during the Sanctus Reach campaign, cunning Big Mek Mogrok plots to outmaneuver Warboss Grukk Face-Rippa and unleash his deadliest war-machines."
+    },
+    {
       "id": "ultramarines-dead-sky-black-sun",
       "title": "Dead Sky, Black Sun",
       "seriesId": "ultramarines",
@@ -15656,8 +20080,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2004-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ultramarines-omnibus-1",
+          "title": "The Ultramarines Omnibus",
+          "releaseDate": "2006-06-06"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "998.M41 (Medrengard)",
@@ -15683,8 +20116,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2002-08-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "iron-warriors-omnibus",
+          "title": "Iron Warriors: The Omnibus",
+          "releaseDate": "2012-02-28"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998.M41 (Hydra Cordatus)",
@@ -15711,8 +20153,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2008-02-05",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ultramarines-omnibus-2",
+          "title": "Ultramarines: The Second Omnibus",
+          "releaseDate": "2012-05-22"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "998.M41 (Salinas)",
@@ -15738,8 +20189,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2009-02-03",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ultramarines-omnibus-2",
+          "title": "Ultramarines: The Second Omnibus",
+          "releaseDate": "2012-05-22"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "998.M41 (Pavonis)",
@@ -15765,8 +20225,17 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2010-06-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ultramarines-omnibus-2",
+          "title": "Ultramarines: The Second Omnibus",
+          "releaseDate": "2012-05-22"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "998.M41 (Invasion of Ultramar)",
@@ -15793,8 +20262,17 @@ window.WH40K_LORE_DATA = {
         "Anthony Reynolds"
       ],
       "releaseDate": "2010-01-05",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "word-bearers-omnibus",
+          "title": "Word Bearers: The Omnibus",
+          "releaseDate": "2012-01-31"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998.M41 (Boros Gate)",
@@ -15821,8 +20299,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2010-03-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "night-lords-omnibus",
+          "title": "Night Lords: The Omnibus",
+          "releaseDate": "2014-05-22"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998.M41 (Crythe)",
@@ -15840,6 +20327,54 @@ window.WH40K_LORE_DATA = {
       "summary": "Plagued by his Primarch’s fatalistic visions, Apothecary Talos Valcoran and First Claw raid an Imperial world under Abaddon’s reluctant banner."
     },
     {
+      "id": "night-lords-throne-of-lies",
+      "title": "Throne of Lies",
+      "seriesId": "night-lords",
+      "series": "Night Lords",
+      "seriesOrder": 1.5,
+      "authors": [
+        "Aaron Dembski-Bowden"
+      ],
+      "releaseDate": "2011-03-01",
+      "mediums": [
+        "Audio Drama",
+        "Short Story"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "night-lords-omnibus",
+          "title": "Night Lords: The Omnibus",
+          "releaseDate": "2014-05-22"
+        },
+        {
+          "compilationId": "the-chaos-space-marines-audio-collection",
+          "title": "The Chaos Space Marines Audio Collection",
+          "releaseDate": "2021-02-27"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "late-m41",
+      "inGameTime": {
+        "display": "c. 998.M41",
+        "millennium": 41,
+        "year": 998,
+        "sortYear": 40998.54,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; Night Lords audio drama set directly between Soul Hunter and Blood Reaver."
+      },
+      "factions": [
+        "Night Lords",
+        "Officio Assassinorum",
+        "Imperium of Man"
+      ],
+      "summary": "Set between Soul Hunter and Blood Reaver, Talos Valcoran and First Claw raid a frozen Callidus Assassin sanctuary to reclaim an ancient pict-recording of Primarch Konrad Curze’s final moments."
+    },
+    {
       "id": "night-lords-blood-reaver",
       "title": "Blood Reaver",
       "seriesId": "night-lords",
@@ -15849,8 +20384,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2011-05-31",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "night-lords-omnibus",
+          "title": "Night Lords: The Omnibus",
+          "releaseDate": "2014-05-22"
+        }
+      ],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998.M41 (Ghorstangrad)",
@@ -15878,8 +20422,11 @@ window.WH40K_LORE_DATA = {
         "Relic Entertainment"
       ],
       "releaseDate": "2008-03-04",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998.M41 (Kaurava System)",
@@ -15908,8 +20455,11 @@ window.WH40K_LORE_DATA = {
         "Relic Entertainment"
       ],
       "releaseDate": "2009-02-19",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998.M41 (Sub-sector Aurelia)",
@@ -15938,8 +20488,11 @@ window.WH40K_LORE_DATA = {
         "Ben Counter"
       ],
       "releaseDate": "2018-11-15",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998.M41 (Silva Tenebris)",
@@ -15965,8 +20518,11 @@ window.WH40K_LORE_DATA = {
         "Owlcat Games"
       ],
       "releaseDate": "2023-12-07",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "late-m41",
       "inGameTime": {
         "display": "c. 998–999.M41 (Koronus Expanse)",
@@ -15996,8 +20552,17 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2012-05-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "night-lords-omnibus",
+          "title": "Night Lords: The Omnibus",
+          "releaseDate": "2014-05-22"
+        }
+      ],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Tsagualsa)",
@@ -16024,8 +20589,11 @@ window.WH40K_LORE_DATA = {
         "Relic Entertainment"
       ],
       "releaseDate": "2010-03-11",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "c. 999.M41 (Aurelia)",
@@ -16052,8 +20620,11 @@ window.WH40K_LORE_DATA = {
         "Relic Entertainment"
       ],
       "releaseDate": "2011-03-01",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "c. 999.M41 (Sub-sector Aurelia)",
@@ -16083,8 +20654,11 @@ window.WH40K_LORE_DATA = {
         "Relic Entertainment"
       ],
       "releaseDate": "2017-04-27",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "c. 999.M41 (Acheron)",
@@ -16112,8 +20686,17 @@ window.WH40K_LORE_DATA = {
         "Sandy Mitchell"
       ],
       "releaseDate": "2008-05-06",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "ciaphas-cain-defender",
+          "title": "Ciaphas Cain: Defender of the Imperium",
+          "releaseDate": "2010-12-09"
+        }
+      ],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (13th Black Crusade / Perlia)",
@@ -16139,8 +20722,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2017-04-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "vaults-of-terra-omnibus",
+          "title": "Vaults of Terra: The Omnibus",
+          "releaseDate": "2026-01-27"
+        }
+      ],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Terra, Eve of the Rift)",
@@ -16167,8 +20759,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2019-07-06",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "vaults-of-terra-omnibus",
+          "title": "Vaults of Terra: The Omnibus",
+          "releaseDate": "2026-01-27"
+        }
+      ],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Noctis Aeterna on Terra)",
@@ -16195,8 +20796,17 @@ window.WH40K_LORE_DATA = {
         "Justin D. Hill"
       ],
       "releaseDate": "2017-12-09",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "minka-lesk-last-whiteshield",
+          "title": "Minka Lesk: The Last Whiteshield",
+          "releaseDate": "2023-07-29"
+        }
+      ],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Fall of Cadia)",
@@ -16222,8 +20832,11 @@ window.WH40K_LORE_DATA = {
         "Robert Rath"
       ],
       "releaseDate": "2023-11-18",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Fall of Cadia)",
@@ -16252,12 +20865,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2021-11-24",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "hammer-and-bolter-anthology",
-        "title": "Hammer and Bolter",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "hammer-and-bolter-anthology",
+          "title": "Hammer and Bolter",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Aftermath of Cadia)",
@@ -16283,8 +20901,17 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2022-06-18",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "vaults-of-terra-omnibus",
+          "title": "Vaults of Terra: The Omnibus",
+          "releaseDate": "2026-01-27"
+        }
+      ],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Commorragh)",
@@ -16311,8 +20938,11 @@ window.WH40K_LORE_DATA = {
         "Tindalos Interactive"
       ],
       "releaseDate": "2019-01-24",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 – 001.M42",
@@ -16341,8 +20971,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2017-09-09",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Battle of Lion’s Gate)",
@@ -16370,8 +21003,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2019-02-23",
-      "medium": "Audio Drama",
-      "containedIn": null,
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Ophelia VII)",
@@ -16399,8 +21035,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2017-03-11",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "lords-of-blood-omnibus",
+          "title": "Lords of Blood: A Blood Angels Omnibus",
+          "releaseDate": "2023-07-26"
+        }
+      ],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (With 1,500-Year Flashbacks)",
@@ -16426,8 +21071,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2017-11-11",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "lords-of-blood-omnibus",
+          "title": "Lords of Blood: A Blood Angels Omnibus",
+          "releaseDate": "2023-07-26"
+        }
+      ],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Siege of Baal)",
@@ -16455,8 +21109,11 @@ window.WH40K_LORE_DATA = {
         "Black Lab Games"
       ],
       "releaseDate": "2021-07-22",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "fall-of-cadia",
       "inGameTime": {
         "display": "999.M41 (Baal Secundus Purge)",
@@ -16483,8 +21140,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2020-02-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 001.M42 (Hexarchy Crisis)",
@@ -16511,8 +21171,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2020-07-25",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 001.M42 (Launch of Indomitus Crusade)",
@@ -16530,6 +21193,49 @@ window.WH40K_LORE_DATA = {
       "summary": "Roboute Guilliman unveils Belisarius Cawl’s Primaris Space Marines and launches the monumental Indomitus Crusade to save a sundered galaxy."
     },
     {
+      "id": "hand-of-darkness",
+      "title": "Hand of Darkness",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2017-05-27",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-xenos-audio-collection",
+          "title": "The Xenos Audio Collection",
+          "releaseDate": "2020-02-29"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "era-indomitus",
+      "inGameTime": {
+        "display": "c. 001.M42 (Post-Gathering Storm)",
+        "millennium": 42,
+        "year": 1,
+        "sortYear": 41001.6,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien (originally released during Black Library Audio Week 2017); set in the wake of Gathering Storm as Guilliman dispatches the Ynnari against Mortarion."
+      },
+      "factions": [
+        "Aeldari",
+        "Ultramarines",
+        "Death Guard",
+        "Nurgle"
+      ],
+      "summary": "At Roboute Guilliman’s urgent behest after the Gathering Storm, Yvraine and a Ynnari strike force brave the Black Library and the Garden of Nurgle to steal the Hand of Darkness from Mortarion’s Plague Planet."
+    },
+    {
       "id": "dawn-of-fire-2",
       "title": "The Gate of Bones",
       "seriesId": "dawn-of-fire",
@@ -16539,8 +21245,11 @@ window.WH40K_LORE_DATA = {
         "Andy Clark"
       ],
       "releaseDate": "2021-01-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 002.M42 (Gathalamor)",
@@ -16568,8 +21277,17 @@ window.WH40K_LORE_DATA = {
         "Justin D. Hill"
       ],
       "releaseDate": "2019-06-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "minka-lesk-last-whiteshield",
+          "title": "Minka Lesk: The Last Whiteshield",
+          "releaseDate": "2023-07-29"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 002.M42 (Potence)",
@@ -16595,8 +21313,11 @@ window.WH40K_LORE_DATA = {
         "Gav Thorpe"
       ],
       "releaseDate": "2021-10-23",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 003.M42 (Fenris)",
@@ -16623,8 +21344,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2022-04-02",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 004.M42",
@@ -16642,6 +21366,78 @@ window.WH40K_LORE_DATA = {
       "summary": "As a mysterious psychic beacon heralding the Star Child flickers across the Imperium, Word Bearers and Imperial fleets race to claim its bearer."
     },
     {
+      "id": "heirs-of-the-laughing-god-a-deadly-wit",
+      "title": "Heirs of the Laughing God: A Deadly Wit",
+      "seriesId": "heirs-of-the-laughing-god",
+      "series": "Heirs of the Laughing God",
+      "seriesOrder": 1,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2018-02-01",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "era-indomitus",
+      "inGameTime": {
+        "display": "c. 004.M42",
+        "millennium": 42,
+        "year": 4,
+        "sortYear": 41004.4,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; Book 1 of Gav Thorpe’s Heirs of the Laughing God Harlequin audio drama series."
+      },
+      "factions": [
+        "Aeldari",
+        "Orks"
+      ],
+      "summary": "Great Harlequin Duruthiel and the Masque of the Fading Dawn stage a lethal, theatrical raid against an Ork warlord’s stronghold—concealing a deeper web of Aeldari prophecy beneath their deadly performance."
+    },
+    {
+      "id": "heirs-of-the-laughing-god-deaths-mercy",
+      "title": "Heirs of the Laughing God: Death's Mercy",
+      "seriesId": "heirs-of-the-laughing-god",
+      "series": "Heirs of the Laughing God",
+      "seriesOrder": 2,
+      "authors": [
+        "Gav Thorpe"
+      ],
+      "releaseDate": "2019-06-01",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "era-indomitus",
+      "inGameTime": {
+        "display": "c. 004.M42",
+        "millennium": 42,
+        "year": 4,
+        "sortYear": 41004.6,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; Book 2 of Gav Thorpe’s Heirs of the Laughing God Harlequin audio drama series."
+      },
+      "factions": [
+        "Aeldari",
+        "Imperium of Man"
+      ],
+      "summary": "Following the Masque of the Fading Dawn into an audacious strike against human invaders, Death Jester Adroniel Bladewish confronts a moral reckoning that tests her lethal devotion to Cegorach."
+    },
+    {
       "id": "dawn-of-fire-5",
       "title": "The Iron Kingdom",
       "seriesId": "dawn-of-fire",
@@ -16651,8 +21447,11 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2023-01-21",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 005.M42 (Kamidar)",
@@ -16678,8 +21477,17 @@ window.WH40K_LORE_DATA = {
         "Justin D. Hill"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "minka-lesk-last-whiteshield",
+          "title": "Minka Lesk: The Last Whiteshield",
+          "releaseDate": "2023-07-29"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 005.M42 (Maldrax)",
@@ -16705,12 +21513,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "hammer-and-bolter-anthology",
-        "title": "Hammer and Bolter",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "hammer-and-bolter-anthology",
+          "title": "Hammer and Bolter",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 005.M42",
@@ -16726,6 +21539,46 @@ window.WH40K_LORE_DATA = {
       "summary": "Forewarned by the Emperor’s Tarot that his death is imminent, a ruthless Inquisitor races to outmaneuver an assassin from within his own retinue."
     },
     {
+      "id": "prophets-of-waaagh",
+      "title": "Prophets of Waaagh!",
+      "seriesId": null,
+      "series": null,
+      "seriesOrder": null,
+      "authors": [
+        "Guy Haley"
+      ],
+      "releaseDate": "2018-10-27",
+      "mediums": [
+        "Audio Drama"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "the-xenos-audio-collection",
+          "title": "The Xenos Audio Collection",
+          "releaseDate": "2020-02-29"
+        },
+        {
+          "compilationId": "the-traitor-and-the-alien",
+          "title": "The Traitor and the Alien",
+          "releaseDate": "2021-11-26"
+        }
+      ],
+      "eraId": "era-indomitus",
+      "inGameTime": {
+        "display": "c. 005.M42 (Post-Great Rift)",
+        "millennium": 42,
+        "year": 5,
+        "sortYear": 41005.7,
+        "isApproximate": true,
+        "notes": "Unpacked from The Traitor and the Alien; Guy Haley’s Red Sunz Ork audio drama set after the opening of the Cicatrix Maledictum."
+      },
+      "factions": [
+        "Orks"
+      ],
+      "summary": "Stranded on a barren world beneath the blazing scar of the Cicatrix Maledictum, a fractious Red Sunz Mek mob schemes, fights, and scavenges their way through a chaotic \"False Waaagh!\"."
+    },
+    {
       "id": "dawn-of-fire-6",
       "title": "The Martyr's Tomb",
       "seriesId": "dawn-of-fire",
@@ -16735,8 +21588,11 @@ window.WH40K_LORE_DATA = {
         "Marc Collins"
       ],
       "releaseDate": "2023-07-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 006.M42",
@@ -16763,8 +21619,11 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2018-11-17",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 006.M42 (Imperium Nihilus)",
@@ -16791,12 +21650,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2021-08-21",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "hammer-and-bolter-anthology",
-        "title": "Hammer and Bolter",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "hammer-and-bolter-anthology",
+          "title": "Hammer and Bolter",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 006.M42",
@@ -16822,8 +21686,11 @@ window.WH40K_LORE_DATA = {
         "Chris Wraight"
       ],
       "releaseDate": "2023-10-14",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 007.M42",
@@ -16849,8 +21716,11 @@ window.WH40K_LORE_DATA = {
         "Nick Kyme"
       ],
       "releaseDate": "2024-09-21",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 008.M42",
@@ -16877,8 +21747,11 @@ window.WH40K_LORE_DATA = {
         "Justin D. Hill"
       ],
       "releaseDate": "2023-07-08",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 008.M42 (Era Indomitus)",
@@ -16904,8 +21777,17 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2019-11-30",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [
+        {
+          "compilationId": "lords-of-blood-omnibus",
+          "title": "Lords of Blood: A Blood Angels Omnibus",
+          "releaseDate": "2023-07-26"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 008.M42 (Imperium Nihilus)",
@@ -16932,12 +21814,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2021-09-29",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "hammer-and-bolter-anthology",
-        "title": "Hammer and Bolter",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "hammer-and-bolter-anthology",
+          "title": "Hammer and Bolter",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 008.M42",
@@ -16963,8 +21850,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2025-07-05",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 009.M42 (Pariah Nexus Escalation)",
@@ -16991,12 +21881,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2021-10-27",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "hammer-and-bolter-anthology",
-        "title": "Hammer and Bolter",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "hammer-and-bolter-anthology",
+          "title": "Hammer and Bolter",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 009.M42 (Fenris)",
@@ -17021,8 +21916,11 @@ window.WH40K_LORE_DATA = {
         "Graham McNeill"
       ],
       "releaseDate": "2021-02-20",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 010.M42 (Sycorax)",
@@ -17048,12 +21946,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2021-11-10",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "hammer-and-bolter-anthology",
-        "title": "Hammer and Bolter",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "hammer-and-bolter-anthology",
+          "title": "Hammer and Bolter",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 010.M42",
@@ -17079,8 +21982,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2019-10-12",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 011.M42 (Sotha)",
@@ -17108,8 +22014,11 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2022-07-06",
-      "medium": "Animated Series",
-      "containedIn": null,
+      "mediums": [
+        "Animated Series"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 011.M42",
@@ -17136,8 +22045,11 @@ window.WH40K_LORE_DATA = {
         "Justin D. Hill"
       ],
       "releaseDate": "2025-03-29",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 011.M42 (Alioth)",
@@ -17163,12 +22075,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2022-08-31",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "hammer-and-bolter-anthology",
-        "title": "Hammer and Bolter",
-        "releaseDate": "2021-08-21"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "hammer-and-bolter-anthology",
+          "title": "Hammer and Bolter",
+          "releaseDate": "2021-08-21"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 011.M42",
@@ -17194,8 +22111,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2017-06-17",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 012.M42 (Plague Wars)",
@@ -17222,8 +22142,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2018-10-13",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 012.M42 (Parmeno)",
@@ -17250,8 +22173,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2021-05-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 012.M42 (Iax)",
@@ -17280,8 +22206,11 @@ window.WH40K_LORE_DATA = {
         "Jacen Burrows"
       ],
       "releaseDate": "2020-10-14",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 012.M42 (With Childhood Flashbacks)",
@@ -17309,8 +22238,11 @@ window.WH40K_LORE_DATA = {
         "Edgar Salazar"
       ],
       "releaseDate": "2021-08-18",
-      "medium": "Comic / Graphic Novel",
-      "containedIn": null,
+      "mediums": [
+        "Comic / Graphic Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 012.M42 (Siscia)",
@@ -17338,8 +22270,11 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2021-08-25",
-      "medium": "Animated Series",
-      "containedIn": null,
+      "mediums": [
+        "Animated Series"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 012.M42 (Niades)",
@@ -17365,8 +22300,11 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2022-02-16",
-      "medium": "Animated Series",
-      "containedIn": null,
+      "mediums": [
+        "Animated Series"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 012.M42",
@@ -17393,8 +22331,11 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2022-04-18",
-      "medium": "Animated Series",
-      "containedIn": null,
+      "mediums": [
+        "Animated Series"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 012.M42",
@@ -17421,8 +22362,11 @@ window.WH40K_LORE_DATA = {
         "Aaron Dembski-Bowden"
       ],
       "releaseDate": "2022-05-05",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 013.M42 (Tyrtaeus Sector)",
@@ -17450,8 +22394,11 @@ window.WH40K_LORE_DATA = {
         "NeocoreGames"
       ],
       "releaseDate": "2018-06-05",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 013.M42 (Caligari Sector)",
@@ -17480,8 +22427,11 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2023-03-01",
-      "medium": "Animated Short",
-      "containedIn": null,
+      "mediums": [
+        "Animated Short"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 013.M42",
@@ -17509,8 +22459,11 @@ window.WH40K_LORE_DATA = {
         "Dan Abnett"
       ],
       "releaseDate": "2022-11-30",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 014.M42 (Hive Tertium, Atoma Prime)",
@@ -17537,8 +22490,11 @@ window.WH40K_LORE_DATA = {
         "Mike Brooks"
       ],
       "releaseDate": "2020-09-12",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 014.M42 (Hephaesto)",
@@ -17565,8 +22521,11 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2024-03-13",
-      "medium": "Animated Short",
-      "containedIn": null,
+      "mediums": [
+        "Animated Short"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 014.M42",
@@ -17592,8 +22551,11 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2023-09-13",
-      "medium": "Animated Series",
-      "containedIn": null,
+      "mediums": [
+        "Animated Series"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 015.M42 (Pariah Nexus)",
@@ -17621,12 +22583,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2024-09-04",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "the-tithes-anthology",
-        "title": "The Tithes",
-        "releaseDate": "2024-09-04"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-tithes-anthology",
+          "title": "The Tithes",
+          "releaseDate": "2024-09-04"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 015.M42 (Pariah Nexus)",
@@ -17653,12 +22620,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2024-09-11",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "the-tithes-anthology",
-        "title": "The Tithes",
-        "releaseDate": "2024-09-04"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-tithes-anthology",
+          "title": "The Tithes",
+          "releaseDate": "2024-09-04"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 015.M42",
@@ -17686,12 +22658,17 @@ window.WH40K_LORE_DATA = {
         "Warhammer Animation"
       ],
       "releaseDate": "2024-09-18",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "the-tithes-anthology",
-        "title": "The Tithes",
-        "releaseDate": "2024-09-04"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "the-tithes-anthology",
+          "title": "The Tithes",
+          "releaseDate": "2024-09-04"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 015.M42",
@@ -17718,8 +22695,11 @@ window.WH40K_LORE_DATA = {
         "Robert Rath"
       ],
       "releaseDate": "2022-05-14",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 015.M42 (Dominion)",
@@ -17745,8 +22725,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2023-10-21",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 016.M42",
@@ -17773,8 +22756,11 @@ window.WH40K_LORE_DATA = {
         "Mike Brooks"
       ],
       "releaseDate": "2024-02-24",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 016.M42 (Commorragh)",
@@ -17800,8 +22786,11 @@ window.WH40K_LORE_DATA = {
         "Mike Brooks"
       ],
       "releaseDate": "2023-04-15",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 017.M42 (Imperium Nihilus)",
@@ -17828,8 +22817,11 @@ window.WH40K_LORE_DATA = {
         "Darius Hinks"
       ],
       "releaseDate": "2023-06-24",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 018.M42 (Fourth Tyrannic War)",
@@ -17855,8 +22847,11 @@ window.WH40K_LORE_DATA = {
         "Saber Interactive"
       ],
       "releaseDate": "2024-09-09",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 018.M42 (Fourth Tyrannic War / Recidious System)",
@@ -17886,12 +22881,17 @@ window.WH40K_LORE_DATA = {
         "J.T. Petty"
       ],
       "releaseDate": "2024-12-10",
-      "medium": "Animated Episode",
-      "containedIn": {
-        "compilationId": "secret-level-s1",
-        "title": "Secret Level (Season 1)",
-        "releaseDate": "2024-12-10"
-      },
+      "mediums": [
+        "Animated Episode"
+      ],
+      "standaloneRelease": false,
+      "containedIn": [
+        {
+          "compilationId": "secret-level-s1",
+          "title": "Secret Level (Season 1)",
+          "releaseDate": "2024-12-10"
+        }
+      ],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 018.M42 (Zsah’uj)",
@@ -17919,8 +22919,11 @@ window.WH40K_LORE_DATA = {
         "John French"
       ],
       "releaseDate": "2026-12-03",
-      "medium": "Video Game",
-      "containedIn": null,
+      "mediums": [
+        "Video Game"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 018.M42 (Return to Kronus)",
@@ -17948,8 +22951,11 @@ window.WH40K_LORE_DATA = {
         "Jude Reid"
       ],
       "releaseDate": "2025-04-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 018.M42 (Crucible)",
@@ -17976,8 +22982,11 @@ window.WH40K_LORE_DATA = {
         "Mike Brooks"
       ],
       "releaseDate": "2025-10-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 018.M42",
@@ -18003,8 +23012,11 @@ window.WH40K_LORE_DATA = {
         "Guy Haley"
       ],
       "releaseDate": "2025-11-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 019.M42 (Attilan Gap)",
@@ -18031,8 +23043,11 @@ window.WH40K_LORE_DATA = {
         "Jonathan D. Beer"
       ],
       "releaseDate": "2026-06-01",
-      "medium": "Novel",
-      "containedIn": null,
+      "mediums": [
+        "Novel"
+      ],
+      "standaloneRelease": true,
+      "containedIn": [],
       "eraId": "era-indomitus",
       "inGameTime": {
         "display": "c. 019.M42",

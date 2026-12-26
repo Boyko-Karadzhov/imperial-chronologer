@@ -106,10 +106,10 @@
         </div>
 
         <div class="field-group">
-          <label for="compilation-filter">Compilation / Anthology</label>
+          <label for="compilation-filter">Compilation / Omnibus</label>
           <select id="compilation-filter">
             <option value="all">All Sources</option>
-            <option value="__compiled_only__">Unpacked Anthology Stories Only</option>
+            <option value="__compiled_only__">All Compiled Works (Anthology / Omnibus)</option>
           </select>
         </div>
 
@@ -224,9 +224,9 @@
   <dialog id="entry-dialog" class="dossier-dialog" closedby="any" aria-labelledby="dossier-title">
     <div class="dossier-chrome">
       <header class="dossier-header">
-        <div class="dossier-header-meta">
+        <div class="dossier-header-meta" id="dossier-header-meta">
           <span class="dossier-era-tag" id="dossier-era"></span>
-          <span class="dossier-medium-tag" id="dossier-medium"></span>
+          <span class="dossier-mediums-wrap" id="dossier-mediums"></span>
         </div>
         <button type="button" class="dossier-close-btn" id="dossier-close-top" aria-label="Close dossier">&times;</button>
       </header>

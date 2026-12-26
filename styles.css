@@ -950,20 +950,36 @@ input[type="search"]:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.3rem;
+  gap: 0.25rem;
   font-family: var(--font-mono);
   font-size: 0.61rem;
   color: var(--gold-imperial);
 }
 
+.node-date-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.node-medium-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.16rem;
+  flex-shrink: 0;
+}
+
 .node-medium-code {
-  padding: 0.05rem 0.28rem;
-  background: color-mix(in srgb, var(--node-color, var(--gold-imperial)) 20%, #0d0b09);
-  color: var(--node-color, var(--gold-bright));
-  border: 1px solid color-mix(in srgb, var(--node-color, var(--gold-imperial)) 45%, transparent);
+  padding: 0.05rem 0.24rem;
+  background: color-mix(in srgb, var(--badge-color, var(--node-color, var(--gold-imperial))) 20%, #0d0b09);
+  color: var(--badge-color, var(--node-color, var(--gold-bright)));
+  border: 1px solid color-mix(in srgb, var(--badge-color, var(--node-color, var(--gold-imperial))) 45%, transparent);
   font-weight: 700;
-  letter-spacing: 0.04em;
+  font-size: 0.56rem;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .node-title {
@@ -1377,6 +1393,12 @@ input[type="search"]:hover {
   color: var(--text-secondary);
 }
 
+.ledger-medium-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+}
+
 .medium-pill-inline {
   display: inline-block;
   font-family: var(--font-mono);
@@ -1508,11 +1530,19 @@ dialog.dossier-dialog::backdrop {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.45rem;
+}
+
+.dossier-mediums-wrap {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
 }
 
 .dossier-era-tag,
-.dossier-medium-tag {
+.dossier-medium-tag,
+.dossier-release-tag {
   font-family: var(--font-mono);
   font-size: 0.69rem;
   font-weight: 700;
@@ -1521,6 +1551,12 @@ dialog.dossier-dialog::backdrop {
   padding: 0.2rem 0.55rem;
   border: 1px solid var(--brass-border);
   background: rgba(10, 9, 8, 0.7);
+}
+
+.dossier-release-tag {
+  color: var(--cog-cyan);
+  border-color: rgba(87, 169, 201, 0.55);
+  background: rgba(87, 169, 201, 0.12);
 }
 
 .dossier-close-btn {
@@ -1638,9 +1674,53 @@ dialog.dossier-dialog::backdrop {
   background: rgba(87, 169, 201, 0.1);
   border: 1px solid rgba(87, 169, 201, 0.4);
   border-left: 4px solid var(--cog-cyan);
-  padding: 0.6rem 0.85rem;
+  padding: 0.65rem 0.85rem;
   font-size: 0.83rem;
   color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.dossier-comp-heading {
+  color: var(--cog-cyan);
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+}
+
+.dossier-comp-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.dossier-comp-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  padding-top: 0.3rem;
+  border-top: 1px solid rgba(87, 169, 201, 0.22);
+}
+
+.dossier-comp-item:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.dossier-comp-title {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.dossier-comp-meta {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
 }
 
 .dossier-section h2 {

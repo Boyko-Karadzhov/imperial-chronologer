@@ -16,6 +16,19 @@ if (!Array.isArray(parsed.entries)) {
   throw new Error('wh40k-lore.json must contain an "entries" array.');
 }
 
+// Validate Schema v2.0.0 entry invariants (mediums array, containedIn array, standaloneRelease boolean)
+for (const entry of parsed.entries) {
+  if (!Array.isArray(entry.mediums) || entry.mediums.length === 0) {
+    throw new Error(`Entry "${entry.id}" must have a non-empty "mediums" array.`);
+  }
+  if (!Array.isArray(entry.containedIn)) {
+    throw new Error(`Entry "${entry.id}" must have a "containedIn" array.`);
+  }
+  if (typeof entry.standaloneRelease !== 'boolean') {
+    throw new Error(`Entry "${entry.id}" must have a boolean "standaloneRelease" field.`);
+  }
+}
+
 parsed.entries.sort((a, b) => (a.inGameTime?.sortYear ?? 0) - (b.inGameTime?.sortYear ?? 0));
 const formatted = JSON.stringify(parsed, null, 2);
 

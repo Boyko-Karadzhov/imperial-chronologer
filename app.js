@@ -119,7 +119,7 @@
     dialog: document.getElementById('entry-dialog'),
     dossierCloseTop: document.getElementById('dossier-close-top'),
     dossierEra: document.getElementById('dossier-era'),
-    dossierMedium: document.getElementById('dossier-medium'),
+    dossierMediums: document.getElementById('dossier-mediums'),
     dossierTitle: document.getElementById('dossier-title'),
     dossierSeriesSubtitle: document.getElementById('dossier-series-subtitle'),
     dossierFacts: document.getElementById('dossier-facts'),
@@ -145,6 +145,45 @@
      ======================================================================== */
   function mediumInfo(medium) {
     return MEDIUM_CONFIG[medium] || { color: '#c9a24b', short: String(medium || 'LORE').toUpperCase().slice(0, 8) };
+  }
+
+  function normalizeEntry(raw) {
+    const mediums = Array.isArray(raw.mediums) && raw.mediums.length > 0
+      ? [...new Set(raw.mediums.filter(Boolean))]
+      : raw.medium
+        ? [raw.medium]
+        : ['Novel'];
+
+    let containedIn = [];
+    if (Array.isArray(raw.containedIn)) {
+      containedIn = raw.containedIn.filter((c) => c && c.compilationId);
+    } else if (raw.containedIn && raw.containedIn.compilationId) {
+      containedIn = [raw.containedIn];
+    }
+
+    const standaloneRelease =
+      typeof raw.standaloneRelease === 'boolean' ? raw.standaloneRelease : containedIn.length === 0;
+
+    return {
+      ...raw,
+      mediums,
+      containedIn,
+      standaloneRelease
+    };
+  }
+
+  function primaryMedium(item) {
+    return item.mediums[0];
+  }
+
+  function formatMediumsList(item) {
+    return item.mediums.join(' · ');
+  }
+
+  function releaseStatusLabel(item) {
+    if (item.standaloneRelease && item.containedIn.length > 0) return 'Standalone + Compiled';
+    if (item.standaloneRelease) return 'Standalone Release';
+    return 'Compilation-Exclusive';
   }
 
   function formatReleaseDate(iso) {
@@ -178,9 +217,9 @@
       throw new Error('Invalid archive JSON: missing "entries" array.');
     }
 
-    const sortedEntries = [...rawData.entries].sort(
-      (a, b) => (a.inGameTime?.sortYear ?? 0) - (b.inGameTime?.sortYear ?? 0)
-    );
+    const sortedEntries = rawData.entries
+      .map(normalizeEntry)
+      .sort((a, b) => (a.inGameTime?.sortYear ?? 0) - (b.inGameTime?.sortYear ?? 0));
 
     const eras = Array.isArray(rawData.eras)
       ? [...rawData.eras].sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
@@ -270,30 +309,67 @@
 
     // Compilations dropdown
     clearEl(dom.compilationFilter);
-    const allCompOpt = document.createElement('option');
-    allCompOpt.value = 'all';
-    allCompOpt.textContent = 'All Sources';
-    dom.compilationFilter.appendChild(allCompOpt);
-
-    const onlyCompOpt = document.createElement('option');
-    onlyCompOpt.value = '__compiled_only__';
-    onlyCompOpt.textContent = 'Unpacked Anthology / Compilation Stories Only';
-    dom.compilationFilter.appendChild(onlyCompOpt);
-
-    for (const comp of state.data.compilations) {
-      const count = state.data.entries.filter((e) => e.containedIn?.compilationId === comp.id).length;
-      if (count === 0) continue;
+    const baseCompOpts = [
+      ['all', 'All Sources'],
+      ['__compiled_only__', 'All Compiled Works (Anthology / Omnibus)'],
+      ['__standalone_and_compiled__', 'Standalone + Compiled Only'],
+      ['__compilation_exclusive__', 'Compilation-Exclusive Only'],
+      ['__multi_compiled__', 'Compiled in Multiple Books'],
+      ['__standalone_only__', 'Standalone-Only (Never Compiled)']
+    ];
+    for (const [val, label] of baseCompOpts) {
       const opt = document.createElement('option');
-      opt.value = comp.id;
-      opt.textContent = `${comp.title} (${count} stories)`;
+      opt.value = val;
+      opt.textContent = label;
       dom.compilationFilter.appendChild(opt);
     }
 
-    // Medium Filter Chips
+    const compGroups = [
+      { label: 'Anthologies & Short Fiction Collections', match: (m) => m === 'Anthology' || m === 'Script Collection' },
+      { label: 'Omnibuses & Boxed Sets', match: (m) => m === 'Omnibus' || m === 'Boxed Set' || m === 'Graphic Novel Omnibus' },
+      { label: 'Audio & Animated Anthologies', match: (m) => m === 'Audio Anthology' || m === 'Animated Anthology' }
+    ];
+
+    const usedCompIds = new Set();
+    for (const group of compGroups) {
+      const optgroup = document.createElement('optgroup');
+      optgroup.label = group.label;
+      const items = state.data.compilations
+        .filter((c) => group.match(c.medium))
+        .map((c) => ({
+          comp: c,
+          count: state.data.entries.filter((e) => e.containedIn.some((x) => x.compilationId === c.id)).length
+        }))
+        .filter((x) => x.count > 0);
+      if (items.length === 0) continue;
+      for (const { comp, count } of items) {
+        usedCompIds.add(comp.id);
+        const opt = document.createElement('option');
+        opt.value = comp.id;
+        opt.textContent = `${comp.title} (${count})`;
+        optgroup.appendChild(opt);
+      }
+      dom.compilationFilter.appendChild(optgroup);
+    }
+
+    // Any other compilation mediums fallback
+    for (const comp of state.data.compilations) {
+      if (usedCompIds.has(comp.id)) continue;
+      const count = state.data.entries.filter((e) => e.containedIn.some((x) => x.compilationId === comp.id)).length;
+      if (count === 0) continue;
+      const opt = document.createElement('option');
+      opt.value = comp.id;
+      opt.textContent = `${comp.title} (${count})`;
+      dom.compilationFilter.appendChild(opt);
+    }
+
+    // Medium Filter Chips (counts entries that include each medium in their mediums array)
     clearEl(dom.mediumChips);
     const mediumCounts = new Map();
     for (const e of state.data.entries) {
-      mediumCounts.set(e.medium, (mediumCounts.get(e.medium) || 0) + 1);
+      for (const med of e.mediums) {
+        mediumCounts.set(med, (mediumCounts.get(med) || 0) + 1);
+      }
     }
     const mediums = [...mediumCounts.keys()].sort();
     for (const med of mediums) {
@@ -343,21 +419,34 @@
         return false;
       }
 
-      if (compilationId === '__compiled_only__' && !item.containedIn) return false;
-      else if (compilationId !== 'all' && compilationId !== '__compiled_only__' && item.containedIn?.compilationId !== compilationId) {
+      if (compilationId === '__compiled_only__' && item.containedIn.length === 0) return false;
+      else if (compilationId === '__standalone_and_compiled__' && !(item.standaloneRelease && item.containedIn.length > 0)) return false;
+      else if (compilationId === '__compilation_exclusive__' && !(!item.standaloneRelease && item.containedIn.length > 0)) return false;
+      else if (compilationId === '__multi_compiled__' && item.containedIn.length < 2) return false;
+      else if (compilationId === '__standalone_only__' && !(item.standaloneRelease && item.containedIn.length === 0)) return false;
+      else if (
+        compilationId !== 'all' &&
+        !compilationId.startsWith('__') &&
+        !item.containedIn.some((c) => c.compilationId === compilationId)
+      ) {
         return false;
       }
 
-      if (mediums.size > 0 && !mediums.has(item.medium)) return false;
+      if (mediums.size > 0 && !item.mediums.some((m) => mediums.has(m))) return false;
 
       if (q) {
+        const compTexts = item.containedIn.flatMap((c) => {
+          const full = state.compilationsById.get(c.compilationId);
+          return [c.title, full?.medium || ''];
+        });
         const haystack = [
           item.title,
           item.series || '',
           ...(item.authors || []),
-          item.medium,
+          ...item.mediums,
+          releaseStatusLabel(item),
           item.inGameTime?.display || '',
-          item.containedIn?.title || '',
+          ...compTexts,
           ...(item.factions || []),
           item.summary || ''
         ]
@@ -371,7 +460,7 @@
 
     // Update header stats
     const visibleSeries = new Set(state.filteredEntries.filter((e) => e.seriesId).map((e) => e.seriesId));
-    const visibleMediums = new Set(state.filteredEntries.map((e) => e.medium));
+    const visibleMediums = new Set(state.filteredEntries.flatMap((e) => e.mediums));
     dom.statVisible.textContent = String(state.filteredEntries.length);
     dom.statSeries.textContent = String(visibleSeries.size);
     dom.statMediums.textContent = String(visibleMediums.size);
@@ -489,13 +578,15 @@
 
     for (const item of entries) {
       const pos = state.nodeLayout.get(item.id);
-      const med = mediumInfo(item.medium);
+      const med = mediumInfo(primaryMedium(item));
 
       const li = document.createElement('li');
       li.className = 'timeline-node-item';
       li.dataset.entryId = item.id;
       if (item.seriesId) li.dataset.seriesId = item.seriesId;
-      if (item.containedIn) li.dataset.compilationId = item.containedIn.compilationId;
+      if (item.containedIn.length > 0) {
+        li.dataset.compilationIds = item.containedIn.map((c) => c.compilationId).join(',');
+      }
       li.style.left = `${pos.x}px`;
       li.style.setProperty('--node-color', med.color);
 
@@ -522,22 +613,34 @@
       btn.type = 'button';
       btn.className = 'node-btn';
       btn.style.top = `${spineY + pos.laneOffset}px`;
+      const compAria =
+        item.containedIn.length > 0
+          ? `, compiled in ${item.containedIn.map((c) => c.title).join(', ')}`
+          : '';
       btn.setAttribute(
         'aria-label',
-        `${item.title}, ${item.medium}, ${item.inGameTime.display}${item.series ? `, series: ${item.series}` : ''}`
+        `${item.title}, ${formatMediumsList(item)}, ${item.inGameTime.display}${item.series ? `, series: ${item.series}` : ''}${compAria}`
       );
 
       const topMeta = document.createElement('div');
       topMeta.className = 'node-top-meta';
 
       const dateSpan = document.createElement('span');
+      dateSpan.className = 'node-date-text';
       dateSpan.textContent = compactDate(item.inGameTime.display);
 
-      const medBadge = document.createElement('span');
-      medBadge.className = 'node-medium-code';
-      medBadge.textContent = med.short;
+      const medWrap = document.createElement('span');
+      medWrap.className = 'node-medium-badges';
+      for (const mName of item.mediums) {
+        const mInfo = mediumInfo(mName);
+        const medBadge = document.createElement('span');
+        medBadge.className = 'node-medium-code';
+        medBadge.style.setProperty('--badge-color', mInfo.color);
+        medBadge.textContent = mInfo.short;
+        medWrap.appendChild(medBadge);
+      }
 
-      topMeta.append(dateSpan, medBadge);
+      topMeta.append(dateSpan, medWrap);
 
       const titleSpan = document.createElement('span');
       titleSpan.className = 'node-title';
@@ -547,9 +650,13 @@
       subSpan.className = 'node-series-tag';
       if (item.series) {
         subSpan.textContent = item.series;
-      } else if (item.containedIn) {
+      } else if (item.containedIn.length === 1) {
+        const cMeta = state.compilationsById.get(item.containedIn[0].compilationId);
         subSpan.className = 'node-compiled-pip';
-        subSpan.textContent = `Anthology: ${item.containedIn.title}`;
+        subSpan.textContent = `${cMeta?.medium || 'Compiled'}: ${item.containedIn[0].title}`;
+      } else if (item.containedIn.length > 1) {
+        subSpan.className = 'node-compiled-pip';
+        subSpan.textContent = `In ${item.containedIn.length} books: ${item.containedIn[0].title}…`;
       } else {
         subSpan.textContent = item.authors.join(', ');
       }
@@ -683,9 +790,12 @@
   function refreshHighlights() {
     const hoveredItem = state.hoveredEntryId ? state.entriesById.get(state.hoveredEntryId) : null;
 
-    // Determine active highlight target: hovered item's series > pinned series > hovered compilation > hovered standalone
+    // Determine active highlight target: hovered item's series > pinned series > hovered compilation(s) > hovered standalone
     let targetSeriesId = hoveredItem?.seriesId || state.pinnedSeriesId || null;
-    let targetCompilationId = !targetSeriesId && hoveredItem?.containedIn ? hoveredItem.containedIn.compilationId : null;
+    let targetCompilationIds =
+      !targetSeriesId && hoveredItem && hoveredItem.containedIn.length > 0
+        ? new Set(hoveredItem.containedIn.map((c) => c.compilationId))
+        : null;
 
     const highlightedEntries = [];
     const highlightedIds = new Set();
@@ -697,9 +807,9 @@
           highlightedIds.add(e.id);
         }
       }
-    } else if (targetCompilationId) {
+    } else if (targetCompilationIds && targetCompilationIds.size > 0) {
       for (const e of state.filteredEntries) {
-        if (e.containedIn?.compilationId === targetCompilationId) {
+        if (e.containedIn.some((c) => targetCompilationIds.has(c.compilationId))) {
           highlightedEntries.push(e);
           highlightedIds.add(e.id);
         }
@@ -710,7 +820,7 @@
     }
 
     const hasHighlight = highlightedIds.size > 0;
-    const isCompilationMode = Boolean(targetCompilationId);
+    const isCompilationMode = Boolean(targetCompilationIds && targetCompilationIds.size > 0);
 
     // Update Timeline Nodes + Minimap Pins
     if (state.viewMode === 'timeline') {
@@ -741,7 +851,7 @@
     }
 
     // Update Telemetry Ribbon
-    updateTelemetry(hoveredItem, targetSeriesId, targetCompilationId, highlightedEntries);
+    updateTelemetry(hoveredItem, targetSeriesId, targetCompilationIds, highlightedEntries);
   }
 
   function drawSeriesArcs(highlightedEntries, isCompilationMode) {
@@ -773,7 +883,7 @@
     dom.seriesArcsLayer.appendChild(frag);
   }
 
-  function updateTelemetry(hoveredItem, targetSeriesId, targetCompilationId, highlightedEntries) {
+  function updateTelemetry(hoveredItem, targetSeriesId, targetCompilationIds, highlightedEntries) {
     if (!hoveredItem && !state.pinnedSeriesId) {
       resetTelemetry();
       return;
@@ -784,8 +894,14 @@
       dom.telemetryMode.textContent = hoveredItem.inGameTime.display;
       dom.telemetryTitle.textContent = hoveredItem.title;
 
-      const compText = hoveredItem.containedIn ? ` • Unpacked from "${hoveredItem.containedIn.title}"` : '';
-      dom.telemetryMeta.textContent = `${hoveredItem.medium} • ${hoveredItem.authors.join(', ')} • Released ${formatReleaseDate(hoveredItem.releaseDate)}${compText}`;
+      let compText = '';
+      if (hoveredItem.containedIn.length > 0) {
+        const titles = hoveredItem.containedIn.map((c) => `"${c.title}"`).join(', ');
+        compText = hoveredItem.standaloneRelease
+          ? ` • Standalone + In ${titles}`
+          : ` • Compiled in ${titles}`;
+      }
+      dom.telemetryMeta.textContent = `${formatMediumsList(hoveredItem)} • ${hoveredItem.authors.join(', ')} • Released ${formatReleaseDate(hoveredItem.releaseDate)}${compText}`;
 
       if (targetSeriesId) {
         const sObj = state.seriesById.get(targetSeriesId);
@@ -793,11 +909,15 @@
         dom.telemetrySeriesBox.hidden = false;
         dom.telemetrySeriesName.textContent = `SERIES: ${sObj ? sObj.name : hoveredItem.series}`;
         dom.telemetrySeriesCount.textContent = `#${posInSeries} of ${highlightedEntries.length} visible`;
-      } else if (targetCompilationId) {
-        const cObj = state.compilationsById.get(targetCompilationId);
+      } else if (targetCompilationIds && targetCompilationIds.size > 0) {
+        const firstComp = hoveredItem.containedIn[0];
+        const compLabel =
+          hoveredItem.containedIn.length === 1
+            ? `COMPILATION: ${firstComp.title}`
+            : `IN ${hoveredItem.containedIn.length} COMPILATIONS: ${firstComp.title} +${hoveredItem.containedIn.length - 1}`;
         dom.telemetrySeriesBox.hidden = false;
-        dom.telemetrySeriesName.textContent = `COMPILATION: ${cObj ? cObj.title : hoveredItem.containedIn.title}`;
-        dom.telemetrySeriesCount.textContent = `${highlightedEntries.length} stories visible`;
+        dom.telemetrySeriesName.textContent = compLabel;
+        dom.telemetrySeriesCount.textContent = `${highlightedEntries.length} related visible`;
       } else {
         dom.telemetrySeriesBox.hidden = false;
         dom.telemetrySeriesName.textContent = 'STANDALONE CHRONICLE';
@@ -830,7 +950,7 @@
      ======================================================================== */
   function showHoverCard(item, clientX, clientY) {
     dom.hcDate.textContent = item.inGameTime.display;
-    dom.hcMedium.textContent = item.medium;
+    dom.hcMedium.textContent = formatMediumsList(item);
     dom.hcTitle.textContent = item.title;
     dom.hcAuthor.textContent = `By ${item.authors.join(', ')}`;
 
@@ -843,8 +963,11 @@
       dom.hcSeries.hidden = false;
     }
 
-    if (item.containedIn) {
-      dom.hcCompilation.textContent = `Compiled in: ${item.containedIn.title}`;
+    if (item.containedIn.length > 0) {
+      const prefix = item.standaloneRelease ? 'Standalone + In: ' : 'Compiled in: ';
+      const shown = item.containedIn.slice(0, 3).map((c) => c.title).join(' • ');
+      const extra = item.containedIn.length > 3 ? ` (+${item.containedIn.length - 3} more)` : '';
+      dom.hcCompilation.textContent = `${prefix}${shown}${extra}`;
       dom.hcCompilation.hidden = false;
     } else {
       dom.hcCompilation.hidden = true;
@@ -944,7 +1067,6 @@
 
       const tbody = document.createElement('tbody');
       for (const item of eraItems) {
-        const med = mediumInfo(item.medium);
         const tr = document.createElement('tr');
         tr.className = 'ledger-row';
 
@@ -958,7 +1080,7 @@
         tdDate.className = 'mono-cell';
         tdDate.textContent = item.inGameTime.display;
 
-        // Title + Compilation note
+        // Title + Compilation note(s)
         const tdTitle = document.createElement('td');
         const titleBtn = document.createElement('button');
         titleBtn.type = 'button';
@@ -971,10 +1093,11 @@
         });
         tdTitle.appendChild(titleBtn);
 
-        if (item.containedIn) {
+        if (item.containedIn.length > 0) {
           const compNote = document.createElement('span');
           compNote.className = 'ledger-comp-note';
-          compNote.textContent = `Compiled in: ${item.containedIn.title}`;
+          const prefix = item.standaloneRelease ? 'Standalone + In: ' : 'Compiled in: ';
+          compNote.textContent = `${prefix}${item.containedIn.map((c) => c.title).join(' · ')}`;
           tdTitle.appendChild(compNote);
         }
 
@@ -982,13 +1105,19 @@
         const tdSeries = document.createElement('td');
         tdSeries.textContent = item.series || 'Standalone';
 
-        // Medium
+        // Medium(s)
         const tdMed = document.createElement('td');
-        const medPill = document.createElement('span');
-        medPill.className = 'medium-pill-inline';
-        medPill.style.setProperty('--med-color', med.color);
-        medPill.textContent = item.medium;
-        tdMed.appendChild(medPill);
+        const medGroup = document.createElement('div');
+        medGroup.className = 'ledger-medium-group';
+        for (const mName of item.mediums) {
+          const med = mediumInfo(mName);
+          const medPill = document.createElement('span');
+          medPill.className = 'medium-pill-inline';
+          medPill.style.setProperty('--med-color', med.color);
+          medPill.textContent = mName;
+          medGroup.appendChild(medPill);
+        }
+        tdMed.appendChild(medGroup);
 
         // Authors
         const tdAuth = document.createElement('td');
@@ -1025,14 +1154,26 @@
     state.activeDialogEntryId = entryId;
 
     const era = state.erasById.get(item.eraId);
-    const med = mediumInfo(item.medium);
 
     dom.dossierEra.textContent = era ? era.name : item.eraId;
     dom.dossierEra.style.borderColor = era?.color || 'var(--gold-imperial)';
 
-    dom.dossierMedium.textContent = item.medium;
-    dom.dossierMedium.style.color = med.color;
-    dom.dossierMedium.style.borderColor = med.color;
+    clearEl(dom.dossierMediums);
+    for (const mName of item.mediums) {
+      const med = mediumInfo(mName);
+      const tag = document.createElement('span');
+      tag.className = 'dossier-medium-tag';
+      tag.textContent = mName;
+      tag.style.color = med.color;
+      tag.style.borderColor = med.color;
+      dom.dossierMediums.appendChild(tag);
+    }
+    if (item.standaloneRelease && item.containedIn.length > 0) {
+      const statusTag = document.createElement('span');
+      statusTag.className = 'dossier-release-tag';
+      statusTag.textContent = 'Standalone + Compiled';
+      dom.dossierMediums.appendChild(statusTag);
+    }
 
     dom.dossierTitle.textContent = item.title;
     dom.dossierSeriesSubtitle.textContent = item.series
@@ -1045,7 +1186,8 @@
       ['In-Game Time', `${item.inGameTime.display}${item.inGameTime.isApproximate ? ' (Approx.)' : ''}`],
       ['Real-World Release', formatReleaseDate(item.releaseDate)],
       ['Author(s) / Creator', item.authors.join(', ')],
-      ['Medium', item.medium]
+      [item.mediums.length > 1 ? 'Mediums' : 'Medium', item.mediums.join(' / ')],
+      ['Release Format', releaseStatusLabel(item)]
     ];
     for (const [label, value] of facts) {
       const wrap = document.createElement('div');
@@ -1058,21 +1200,56 @@
       dom.dossierFacts.appendChild(wrap);
     }
 
-    // Compilation banner (if unpacked from a compilation/anthology)
-    if (item.containedIn) {
-      const siblings = state.data.entries.filter(
-        (e) => e.containedIn?.compilationId === item.containedIn.compilationId && e.id !== item.id
-      );
+    // Compilation banner (if contained in 1+ anthologies/omnibuses/collections)
+    if (item.containedIn.length > 0) {
       dom.dossierCompilationBanner.hidden = false;
       clearEl(dom.dossierCompilationBanner);
 
+      const heading = document.createElement('div');
+      heading.className = 'dossier-comp-heading';
       const strong = document.createElement('strong');
-      strong.textContent = `Unpacked from Compilation: ${item.containedIn.title} `;
-      const span = document.createElement('span');
-      span.textContent = `(Published ${formatReleaseDate(item.containedIn.releaseDate)}). Placed independently at its in-universe chronological position.${
-        siblings.length > 0 ? ` ${siblings.length} other story entries from this anthology are also plotted on the timeline.` : ''
-      }`;
-      dom.dossierCompilationBanner.append(strong, span);
+      if (item.standaloneRelease) {
+        strong.textContent =
+          item.containedIn.length === 1
+            ? 'Standalone Release — Also Compiled In:'
+            : `Standalone Release — Also Compiled In ${item.containedIn.length} Books / Collections:`;
+      } else {
+        strong.textContent =
+          item.containedIn.length === 1
+            ? 'Unpacked from Compilation:'
+            : `Compiled Across ${item.containedIn.length} Books / Collections:`;
+      }
+      heading.appendChild(strong);
+
+      const ul = document.createElement('ul');
+      ul.className = 'dossier-comp-list';
+      ul.setAttribute('role', 'list');
+
+      for (const cRef of item.containedIn) {
+        const compMeta = state.compilationsById.get(cRef.compilationId);
+        const siblingCount = state.data.entries.filter(
+          (e) => e.id !== item.id && e.containedIn.some((x) => x.compilationId === cRef.compilationId)
+        ).length;
+
+        const li = document.createElement('li');
+        li.className = 'dossier-comp-item';
+
+        const titleEl = document.createElement('span');
+        titleEl.className = 'dossier-comp-title';
+        titleEl.textContent = cRef.title;
+
+        const metaEl = document.createElement('span');
+        metaEl.className = 'dossier-comp-meta';
+        const compType = compMeta?.medium || 'Compilation';
+        metaEl.textContent = `${compType} · Published ${formatReleaseDate(cRef.releaseDate)}${
+          siblingCount > 0 ? ` · ${siblingCount} other plotted ${siblingCount === 1 ? 'entry' : 'entries'}` : ''
+        }`;
+
+        li.append(titleEl, metaEl);
+        ul.appendChild(li);
+      }
+
+      dom.dossierCompilationBanner.append(heading, ul);
     } else {
       dom.dossierCompilationBanner.hidden = true;
     }
@@ -1115,11 +1292,17 @@
         btn.className = `series-thread-item-btn${se.id === item.id ? ' is-current' : ''}`;
 
         const left = document.createElement('span');
-        left.textContent = `${idx + 1}. ${se.title}${se.containedIn ? ' [Anthology Story]' : ''}`;
+        const compTag =
+          se.containedIn.length > 0
+            ? se.standaloneRelease
+              ? ' [Standalone + Compiled]'
+              : ' [Compiled]'
+            : '';
+        left.textContent = `${idx + 1}. ${se.title}${compTag}`;
 
         const right = document.createElement('span');
         right.className = 'series-thread-date';
-        right.textContent = `${compactDate(se.inGameTime.display)} · ${se.medium}`;
+        right.textContent = `${compactDate(se.inGameTime.display)} · ${formatMediumsList(se)}`;
 
         btn.append(left, right);
         btn.addEventListener('click', () => openEntryDialog(se.id));

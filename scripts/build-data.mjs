@@ -3,6 +3,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getHhSotAdditions } from './hh-sot-additions.mjs';
 import { getTier1GapAdditions } from './tier1-gap-additions.mjs';
+import { getAudioAnthologyAdditions } from './audio-anthology-additions.mjs';
+import { getAdditionalCompilations, applyReleaseEnrichments } from './release-enrichment.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -308,7 +310,7 @@ const compilations = [
     seriesOrder: 19,
     editors: ['Black Library'],
     releaseDate: '2018-11-17',
-    medium: 'Anthology'
+    medium: 'Audio Anthology'
   },
   {
     id: 'scions-of-the-emperor',
@@ -431,6 +433,16 @@ const compilations = [
     medium: 'Anthology'
   },
   {
+    id: 'the-traitor-and-the-alien',
+    title: 'The Traitor and the Alien',
+    seriesId: null,
+    series: null,
+    seriesOrder: null,
+    editors: ['Black Library'],
+    releaseDate: '2021-11-26',
+    medium: 'Audio Anthology'
+  },
+  {
     id: 'hammer-and-bolter-anthology',
     title: 'Hammer and Bolter',
     seriesId: 'hammer-and-bolter',
@@ -459,13 +471,15 @@ const compilations = [
     editors: ['Tim Miller', 'Blur Studio'],
     releaseDate: '2024-12-10',
     medium: 'Animated Anthology'
-  }
+  },
+  ...getAdditionalCompilations()
 ];
 
 const series = [
   { id: 'codex-necrons', name: 'Codex: Necrons (War in Heaven Lore)', category: 'Codices & Sourcebooks', description: 'Primary Games Workshop Necron codices chronicling the Old Ones, the Necrontyr, the C’tan Star Gods, Biotransference, the War in Heaven, and the Great Sleep.' },
   { id: 'codex-aeldari', name: 'Codex: Eldar / Aeldari Lore', category: 'Codices & Sourcebooks', description: 'Core Aeldari codices detailing the War in Heaven myths, the rise of the Eldar Empire, and the Fall that birthed Slaanesh.' },
   { id: 'phoenix-lords', name: 'The Phoenix Lords', category: 'Aeldari', description: 'Gav Thorpe’s novels following the first Aspect Warriors through the Fall of the Aeldari and the founding of the Craftworld Paths.' },
+  { id: 'heirs-of-the-laughing-god', name: 'Heirs of the Laughing God', category: 'Aeldari', description: 'Gav Thorpe’s Harlequin audio drama series following Great Harlequin Duruthiel, Death Jester Adroniel, and the Masque of the Fading Dawn.' },
   { id: 'horus-heresy', name: 'The Horus Heresy', category: 'Age of Darkness', description: 'The foundational 31st Millennium civil war that shattered the Imperium and divided the Legiones Astartes.' },
   { id: 'horus-heresy-primarchs', name: 'Horus Heresy: The Primarchs', category: 'Age of Darkness', description: 'Character-focused novels and anthologies chronicling the Primarchs during the Great Crusade, Heresy, and Scouring.' },
   { id: 'horus-heresy-characters', name: 'Horus Heresy: Characters', category: 'Age of Darkness', description: 'Character-focused novels exploring pivotal non-Primarch champions of the Age of Darkness—Valdor, Luther, Sigismund, Eidolon, Zardu Layak, and Raldoron.' },
@@ -513,7 +527,7 @@ const series = [
   { id: 'titan-comic', name: 'Titan', category: 'Comics', description: 'Princeps Hekate and the Warlord Titan Imperius Dictatio.' }
 ];
 
-// Helper to construct clean entries concisely
+// Helper to construct clean entries concisely (Schema v2.0.0)
 function entry({
   id,
   title,
@@ -522,7 +536,10 @@ function entry({
   authors,
   releaseDate,
   medium,
+  mediums = null,
   compilationId = null,
+  compilationIds = null,
+  standaloneRelease = null,
   eraId,
   display,
   millennium,
@@ -537,14 +554,43 @@ function entry({
   if (seriesId && !sObj) {
     throw new Error(`Unknown seriesId "${seriesId}" on entry "${id}"`);
   }
-  const cObj = compilationId ? compilations.find((c) => c.id === compilationId) : null;
-  if (compilationId && !cObj) {
-    throw new Error(`Unknown compilationId "${compilationId}" on entry "${id}"`);
+
+  const normalizedMediums = [
+    ...new Set(
+      (Array.isArray(mediums) && mediums.length > 0 ? mediums : medium ? [medium] : []).filter(Boolean)
+    )
+  ];
+  if (normalizedMediums.length === 0) {
+    throw new Error(`Entry "${id}" must specify at least one medium`);
   }
+
+  const rawCompIds = [
+    ...(Array.isArray(compilationIds) ? compilationIds : []),
+    ...(compilationId ? [compilationId] : [])
+  ];
+  const uniqueCompIds = [...new Set(rawCompIds)];
+  const containedIn = uniqueCompIds
+    .map((cid) => {
+      const cObj = compilations.find((c) => c.id === cid);
+      if (!cObj) {
+        throw new Error(`Unknown compilationId "${cid}" on entry "${id}"`);
+      }
+      return {
+        compilationId: cObj.id,
+        title: cObj.title,
+        releaseDate: cObj.releaseDate
+      };
+    })
+    .sort((a, b) => String(a.releaseDate).localeCompare(String(b.releaseDate)));
+
   const eObj = eras.find((e) => e.id === eraId);
   if (!eObj) {
     throw new Error(`Unknown eraId "${eraId}" on entry "${id}"`);
   }
+
+  const isStandalone =
+    typeof standaloneRelease === 'boolean' ? standaloneRelease : containedIn.length === 0;
+
   return {
     id,
     title,
@@ -553,14 +599,9 @@ function entry({
     seriesOrder,
     authors,
     releaseDate,
-    medium,
-    containedIn: cObj
-      ? {
-          compilationId: cObj.id,
-          title: cObj.title,
-          releaseDate: cObj.releaseDate
-        }
-      : null,
+    mediums: normalizedMediums,
+    standaloneRelease: isStandalone,
+    containedIn,
     eraId,
     inGameTime: {
       display,
@@ -5726,10 +5767,19 @@ const entries = [
     summary: 'Delves into the awakening horrors and ancient dynastic machinations lurking beneath a Necron Tomb World during the turbulent Era Indomitus.'
   }),
   ...getHhSotAdditions(entry),
-  ...getTier1GapAdditions(entry)
+  ...getTier1GapAdditions(entry),
+  ...getAudioAnthologyAdditions(entry)
 ];
 
-// Validate uniqueness & chronological sort
+// Validate uniqueness across compilations and entries
+const seenCompIds = new Set();
+for (const comp of compilations) {
+  if (seenCompIds.has(comp.id)) {
+    throw new Error(`Duplicate compilation id detected: ${comp.id}`);
+  }
+  seenCompIds.add(comp.id);
+}
+
 const seenIds = new Set();
 for (const item of entries) {
   if (seenIds.has(item.id)) {
@@ -5738,22 +5788,34 @@ for (const item of entries) {
   seenIds.add(item.id);
 }
 
+// Apply audited multi-medium, multi-compilation, and standalone-release metadata
+applyReleaseEnrichments(entries, compilations);
+
 entries.sort((a, b) => a.inGameTime.sortYear - b.inGameTime.sortYear);
 
 // Compute quick metadata stats for the archive
-const mediums = [...new Set(entries.map((e) => e.medium))].sort();
+const mediums = [...new Set(entries.flatMap((e) => e.mediums))].sort();
+const multiMediumEntries = entries.filter((e) => e.mediums.length > 1).length;
+const multiCompilationEntries = entries.filter((e) => e.containedIn.length > 1).length;
+const standaloneAndCompiledEntries = entries.filter(
+  (e) => e.standaloneRelease && e.containedIn.length > 0
+).length;
+
 const dataset = {
-  schemaVersion: '1.0.0',
+  schemaVersion: '2.0.0',
   title: 'Imperial Chronologer — Canon Warhammer 40,000 Lore Archive',
   description:
-    'Chronologically ordered canon Warhammer 40,000 archive spanning novels, novellas, short stories (with anthology compilations unpacked into individual timeline entries), audio dramas, comics, graphic novels, animated series, standalone episodes, films, and video games.',
-  lastUpdated: '2026-12-24',
+    'Chronologically ordered canon Warhammer 40,000 archive spanning novels, novellas, short stories, audio dramas, comics, graphic novels, animated series, standalone episodes, films, and video games — supporting multi-medium releases, standalone + omnibus/anthology editions, and works compiled across multiple volumes.',
+  lastUpdated: '2026-12-26',
   stats: {
     totalEntries: entries.length,
     totalEras: eras.length,
     totalSeries: series.length,
     totalCompilations: compilations.length,
-    mediums
+    mediums,
+    multiMediumEntries,
+    multiCompilationEntries,
+    standaloneAndCompiledEntries
   },
   eras,
   compilations,
